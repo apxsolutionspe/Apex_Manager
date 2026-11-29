@@ -1,6 +1,6 @@
 {
   "schema": "apex-prioritized-v1",
-  "generated_at": "2026-11-28T19:59:39.102Z",
+  "generated_at": "2026-11-29T07:23:27.122Z",
   "declaration": "Investigación pública no vinculante. Un issue abierto o una recompensa anunciada NO garantizan elegibilidad, titularidad, pago ni disponibilidad presupuestal. Sin cobros ni transferencias.",
   "methodology": {
     "version": 1,
@@ -12,12 +12,34 @@
   "summary": {
     "total_evaluated": 1200,
     "investigar": 0,
-    "informativa": 1158,
-    "descartar": 42,
+    "informativa": 1159,
+    "descartar": 41,
     "verified_payouts": 0,
     "verified_income_usd": 0
   },
   "items": [
+    {
+      "source": "github",
+      "title": "[API Integration Bounty] Autonomous Multi-Endpoint Risk Sentinel & Institutional Stress Engine Demo ($25 USDC)",
+      "url": "https://github.com/Ayush441-python/AUREN/issues/448",
+      "source_created_at": "2026-11-29T06:43:14Z",
+      "first_seen_at": "2026-11-29T07:23:26.305Z",
+      "last_seen_at": "2026-11-29T07:23:26.305Z",
+      "status": "informativa",
+      "priority": 90,
+      "reasons": [
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 25,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
     {
       "source": "github",
       "title": "[bounty] stdlib.bitflags tutorial: type-safe protocol & permission bitmasks",
@@ -265,6 +287,80 @@
         "payment": false
       },
       "published_amount_usd": 10,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[bounty] bug-report: struct patterns accept unrelated dataclasses with matching fields",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/1258",
+      "source_created_at": "2026-11-29T05:23:08Z",
+      "first_seen_at": "2026-11-29T07:23:26.305Z",
+      "last_seen_at": "2026-11-29T07:23:26.305Z",
+      "status": "informativa",
+      "priority": 85,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "🎯 Bounty Alert: 7 New Opportunityies found",
+      "url": "https://github.com/freedom-winds/BountyScout/issues/1465",
+      "source_created_at": "2026-11-29T02:48:41Z",
+      "first_seen_at": "2026-11-29T07:23:26.305Z",
+      "last_seen_at": "2026-11-29T07:23:26.305Z",
+      "status": "informativa",
+      "priority": 85,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "Noticia o recopilación, no una oferta directa",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "🎯 Bounty Alert: 18 New Opportunityies found",
+      "url": "https://github.com/Rohank143/BountyScout/issues/157",
+      "source_created_at": "2026-11-29T00:17:09Z",
+      "first_seen_at": "2026-11-29T07:23:26.305Z",
+      "last_seen_at": "2026-11-29T07:23:26.305Z",
+      "status": "informativa",
+      "priority": 85,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "Noticia o recopilación, no una oferta directa",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
       "monetary_value_received": 0,
       "verified_payment": false
     },
@@ -1541,6 +1637,29 @@
     },
     {
       "source": "github",
+      "title": "[bounty] stdlib.datetime tutorial: leap years and date arithmetic",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/1259",
+      "source_created_at": "2026-11-29T05:29:18Z",
+      "first_seen_at": "2026-11-29T07:23:26.305Z",
+      "last_seen_at": "2026-11-29T07:23:26.305Z",
+      "status": "informativa",
+      "priority": 82,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 25,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
       "title": "[bounty] stdlib.event tutorial: one-shot and persistent listeners",
       "url": "https://github.com/bad-antics/lateralus-lang/issues/1241",
       "source_created_at": "2026-11-28T17:26:15Z",
@@ -2618,236 +2737,6 @@
     },
     {
       "source": "github",
-      "title": "[Bounty] [Bounty $550] feat(cli): add JSON sequence gap serializer in src/cli/format_repo",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4255",
-      "source_created_at": "2026-11-07T20:24:50Z",
-      "first_seen_at": "2026-11-07T21:48:41.781Z",
-      "last_seen_at": "2026-11-07T21:48:41.781Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 550,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[Bounty] [Bounty $350] docs(validator): add docstring usage examples for verify_sequence_",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4253",
-      "source_created_at": "2026-11-07T20:24:49Z",
-      "first_seen_at": "2026-11-07T21:48:41.781Z",
-      "last_seen_at": "2026-11-07T21:48:41.781Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 350,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[Bounty] [Bounty $650] test(validator): verify path normalization for \\ancestors\\archive\\",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4252",
-      "source_created_at": "2026-11-07T20:24:48Z",
-      "first_seen_at": "2026-11-07T21:48:41.781Z",
-      "last_seen_at": "2026-11-07T21:48:41.781Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 650,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[Bounty] [Bounty $850] ci(workflow): synchronize contributor check job IDs across GitHub",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4251",
-      "source_created_at": "2026-11-07T20:24:48Z",
-      "first_seen_at": "2026-11-07T21:48:41.781Z",
-      "last_seen_at": "2026-11-07T21:48:41.781Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 850,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[Bounty] [Bounty $950] feat(validator): enforce CANONICAL_GAP_CONTRACT in verify_sequence",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4249",
-      "source_created_at": "2026-11-07T20:24:47Z",
-      "first_seen_at": "2026-11-07T21:48:41.781Z",
-      "last_seen_at": "2026-11-07T21:48:41.781Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 950,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[Bounty] [Bounty $900] perf(validator): replace floor division with bitwise mask in compu",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4250",
-      "source_created_at": "2026-11-07T20:24:47Z",
-      "first_seen_at": "2026-11-07T21:48:41.781Z",
-      "last_seen_at": "2026-11-07T21:48:41.781Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 900,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[Bounty] [Bounty $1,000] fix(validator): correct checkpoint boundary calculation for seq=",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4248",
-      "source_created_at": "2026-11-07T20:24:46Z",
-      "first_seen_at": "2026-11-07T21:48:41.781Z",
-      "last_seen_at": "2026-11-07T21:48:41.781Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 1000,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[Bounty] [Bounty $800] refactor(validator): handle legacy sequence key alias in verify_se",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4247",
-      "source_created_at": "2026-11-07T20:24:45Z",
-      "first_seen_at": "2026-11-07T21:48:41.781Z",
-      "last_seen_at": "2026-11-07T21:48:41.781Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 800,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[Bounty] [Bounty $1,200] security(validator): reject float and bool sequence inputs in co",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4246",
-      "source_created_at": "2026-11-07T20:24:45Z",
-      "first_seen_at": "2026-11-07T21:48:41.781Z",
-      "last_seen_at": "2026-11-07T21:48:41.781Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 1200,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[Bounty] [Bounty $1,100] test(validator): add boundary regression test for seq=63 and seq",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4245",
-      "source_created_at": "2026-11-07T20:24:44Z",
-      "first_seen_at": "2026-11-07T21:48:41.781Z",
-      "last_seen_at": "2026-11-07T21:48:41.781Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 1100,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
       "title": "[New] RedStone Settle Smart Contracts, API, Webapp — up to $50,000 (score 65/100)",
       "url": "https://github.com/onlyjepe/bounty-scout/issues/10",
       "source_created_at": "2026-11-27T19:55:58Z",
@@ -3023,6 +2912,78 @@
         "payment": false
       },
       "published_amount_usd": 2,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[Bug Bounty] Exported risk passport shows +0.0% after a 100% loss and +28.0% when the history is empty",
+      "url": "https://github.com/Ayush441-python/AUREN/issues/440",
+      "source_created_at": "2026-11-29T05:34:07Z",
+      "first_seen_at": "2026-11-29T07:23:26.305Z",
+      "last_seen_at": "2026-11-29T07:23:26.305Z",
+      "status": "informativa",
+      "priority": 73,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[bug bounty] Benchmark commands should reject an empty workload",
+      "url": "https://github.com/Tarsnap/kivaloo/issues/431",
+      "source_created_at": "2026-11-29T03:31:09Z",
+      "first_seen_at": "2026-11-29T07:23:26.305Z",
+      "last_seen_at": "2026-11-29T07:23:26.305Z",
+      "status": "informativa",
+      "priority": 73,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "Adjust display of conversations and bounty choices",
+      "url": "https://github.com/agile-students-fall2026/generic-mern-stack-project-bounty/issues/201",
+      "source_created_at": "2026-11-29T02:55:30Z",
+      "first_seen_at": "2026-11-29T07:23:26.305Z",
+      "last_seen_at": "2026-11-29T07:23:26.305Z",
+      "status": "informativa",
+      "priority": 73,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
       "monetary_value_received": 0,
       "verified_payment": false
     },
@@ -3751,6 +3712,54 @@
       "title": "Tactical HUD: the floating bounty credit text on a paid kill (#574 follow-up)",
       "url": "https://github.com/Gabriel-Barney/Empire-at-war-Vulkan/issues/664",
       "source_created_at": "2026-11-26T17:30:00Z",
+      "first_seen_at": "2026-11-26T21:29:04.848Z",
+      "last_seen_at": "2026-11-26T21:29:04.848Z",
+      "status": "informativa",
+      "priority": 73,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[bounty] smtp-crlf-injection-1065",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/1070",
+      "source_created_at": "2026-11-26T17:28:22Z",
+      "first_seen_at": "2026-11-26T21:29:04.848Z",
+      "last_seen_at": "2026-11-26T21:29:04.848Z",
+      "status": "informativa",
+      "priority": 73,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[Bounty] Answer the 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/5849",
+      "source_created_at": "2026-11-26T17:24:11Z",
       "first_seen_at": "2026-11-26T21:29:04.848Z",
       "last_seen_at": "2026-11-26T21:29:04.848Z",
       "status": "informativa",
