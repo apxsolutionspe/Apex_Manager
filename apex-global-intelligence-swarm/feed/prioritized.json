@@ -1,6 +1,6 @@
 {
   "schema": "apex-prioritized-v1",
-  "generated_at": "2026-11-29T07:23:27.122Z",
+  "generated_at": "2026-11-29T20:29:26.528Z",
   "declaration": "Investigación pública no vinculante. Un issue abierto o una recompensa anunciada NO garantizan elegibilidad, titularidad, pago ni disponibilidad presupuestal. Sin cobros ni transferencias.",
   "methodology": {
     "version": 1,
@@ -287,6 +287,30 @@
         "payment": false
       },
       "published_amount_usd": 10,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[Bug Bounty] /attest/encode accepts Builder Codes rejected by Base",
+      "url": "https://github.com/Ayush441-python/AUREN/issues/479",
+      "source_created_at": "2026-11-29T17:42:38Z",
+      "first_seen_at": "2026-11-29T20:29:23.971Z",
+      "last_seen_at": "2026-11-29T20:29:23.971Z",
+      "status": "informativa",
+      "priority": 85,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
       "monetary_value_received": 0,
       "verified_payment": false
     },
@@ -2599,144 +2623,6 @@
     },
     {
       "source": "github",
-      "title": "Retroactive Grant Application - Zcash Testnet Developer Suite",
-      "url": "https://github.com/Financial-Privacy-Foundation/ZcashCoinholderGrantsProgram/issues/94",
-      "source_created_at": "2026-11-07T20:41:29Z",
-      "first_seen_at": "2026-11-07T21:48:41.781Z",
-      "last_seen_at": "2026-11-07T21:48:41.781Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 50000,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[Bounty] [Bounty $350] perf(validator): add empty-slice fast path to verify_sequence_gap",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4259",
-      "source_created_at": "2026-11-07T20:24:52Z",
-      "first_seen_at": "2026-11-07T21:48:41.781Z",
-      "last_seen_at": "2026-11-07T21:48:41.781Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 350,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[Bounty] [Bounty $450] refactor(validator): extract checkpoint divisor constant in src/le",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4258",
-      "source_created_at": "2026-11-07T20:24:52Z",
-      "first_seen_at": "2026-11-07T21:48:41.781Z",
-      "last_seen_at": "2026-11-07T21:48:41.781Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 450,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[Bounty] [Bounty $600] feat(validator): implement verify_checkpoint_batch in src/ledger_v",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4257",
-      "source_created_at": "2026-11-07T20:24:51Z",
-      "first_seen_at": "2026-11-07T21:48:41.781Z",
-      "last_seen_at": "2026-11-07T21:48:41.781Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 600,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[Bounty] [Bounty $400] fix(validator): handle missing seq key in verify_sequence_gap head",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4256",
-      "source_created_at": "2026-11-07T20:24:51Z",
-      "first_seen_at": "2026-11-07T21:48:41.781Z",
-      "last_seen_at": "2026-11-07T21:48:41.781Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 400,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[Bounty] [Bounty $500] perf(ledger): optimize 64-frame checkpoint boundary arithmetic in",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4254",
-      "source_created_at": "2026-11-07T20:24:50Z",
-      "first_seen_at": "2026-11-07T21:48:41.781Z",
-      "last_seen_at": "2026-11-07T21:48:41.781Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 500,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
       "title": "[New] RedStone Settle Smart Contracts, API, Webapp — up to $50,000 (score 65/100)",
       "url": "https://github.com/onlyjepe/bounty-scout/issues/10",
       "source_created_at": "2026-11-27T19:55:58Z",
@@ -2912,6 +2798,129 @@
         "payment": false
       },
       "published_amount_usd": 2,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "🎯 Bounty Alert: 16 New Opportunityies found",
+      "url": "https://github.com/freedom-winds/BountyScout/issues/1467",
+      "source_created_at": "2026-11-29T19:55:57Z",
+      "first_seen_at": "2026-11-29T20:29:23.971Z",
+      "last_seen_at": "2026-11-29T20:29:23.971Z",
+      "status": "informativa",
+      "priority": 73,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "Noticia o recopilación, no una oferta directa",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[PkgWatch] Suspicious package: pypi/rhodawk-bounty-hunter@2.0.5",
+      "url": "https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/214",
+      "source_created_at": "2026-11-29T19:19:14Z",
+      "first_seen_at": "2026-11-29T20:29:23.971Z",
+      "last_seen_at": "2026-11-29T20:29:23.971Z",
+      "status": "informativa",
+      "priority": 73,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[radar] SN open bounty 2026-11-29T17:41",
+      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1447",
+      "source_created_at": "2026-11-29T17:41:28Z",
+      "first_seen_at": "2026-11-29T20:29:23.971Z",
+      "last_seen_at": "2026-11-29T20:29:23.971Z",
+      "status": "informativa",
+      "priority": 73,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "🎯 Bounty Alert: 13 New Opportunityies found",
+      "url": "https://github.com/Rohank143/BountyScout/issues/161",
+      "source_created_at": "2026-11-29T17:30:56Z",
+      "first_seen_at": "2026-11-29T20:29:23.971Z",
+      "last_seen_at": "2026-11-29T20:29:23.971Z",
+      "status": "informativa",
+      "priority": 73,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "Noticia o recopilación, no una oferta directa",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "🎯 Bounty Alert: 13 New Opportunityies found",
+      "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1818",
+      "source_created_at": "2026-11-29T17:29:08Z",
+      "first_seen_at": "2026-11-29T20:29:23.971Z",
+      "last_seen_at": "2026-11-29T20:29:23.971Z",
+      "status": "informativa",
+      "priority": 73,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "Noticia o recopilación, no una oferta directa",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
       "monetary_value_received": 0,
       "verified_payment": false
     },
