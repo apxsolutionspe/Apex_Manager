@@ -1,6 +1,6 @@
 {
   "schema": "apex-prioritized-v1",
-  "generated_at": "2026-11-30T08:17:03.505Z",
+  "generated_at": "2026-12-01T01:58:45.241Z",
   "declaration": "Investigación pública no vinculante. Un issue abierto o una recompensa anunciada NO garantizan elegibilidad, titularidad, pago ni disponibilidad presupuestal. Sin cobros ni transferencias.",
   "methodology": {
     "version": 1,
@@ -310,6 +310,54 @@
         "payment": false
       },
       "published_amount_usd": 10,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "Bounty #3 (Drop 1): make the Python and JavaScript verifiers disagree - note receipts, mandates, private envelopes",
+      "url": "https://github.com/fitzss/valun-open/issues/9",
+      "source_created_at": "2026-11-30T23:23:30Z",
+      "first_seen_at": "2026-12-01T01:58:44.165Z",
+      "last_seen_at": "2026-12-01T01:58:44.165Z",
+      "status": "informativa",
+      "priority": 85,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "Bounty #2 (Drop 1): zero-plaintext private deal across agent frameworks - two agents, one owner mandate, one note passed on",
+      "url": "https://github.com/fitzss/valun-open/issues/8",
+      "source_created_at": "2026-11-30T23:23:28Z",
+      "first_seen_at": "2026-12-01T01:58:44.165Z",
+      "last_seen_at": "2026-12-01T01:58:44.165Z",
+      "status": "informativa",
+      "priority": 85,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
       "monetary_value_received": 0,
       "verified_payment": false
     },
@@ -1637,101 +1685,6 @@
     },
     {
       "source": "github",
-      "title": "[Follow-up] [Bounty #743] Validate /api/users payload before persistence",
-      "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/13938",
-      "source_created_at": "2026-11-08T21:49:05Z",
-      "first_seen_at": "2026-11-08T22:02:03.652Z",
-      "last_seen_at": "2026-11-08T22:02:03.652Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "Flag suspicious bounty listings with a small offline classifier",
-      "url": "https://github.com/andrewsiah/agentswarm-data-tasks/issues/3",
-      "source_created_at": "2026-11-08T21:34:45Z",
-      "first_seen_at": "2026-11-08T22:02:03.652Z",
-      "last_seen_at": "2026-11-08T22:02:03.652Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[Follow-up] [Bounty #743] Validate /api/users payload before persistence",
-      "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/13936",
-      "source_created_at": "2026-11-08T20:40:53Z",
-      "first_seen_at": "2026-11-08T22:02:03.652Z",
-      "last_seen_at": "2026-11-08T22:02:03.652Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[Follow-up] [Bounty #743] Validate /api/upload files and reject missing or dangerous uploads",
-      "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/13935",
-      "source_created_at": "2026-11-08T20:40:52Z",
-      "first_seen_at": "2026-11-08T22:02:03.652Z",
-      "last_seen_at": "2026-11-08T22:02:03.652Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
       "title": "[bounty] stdlib.ranking tutorial",
       "url": "https://github.com/bad-antics/lateralus-lang/issues/1311",
       "source_created_at": "2026-11-30T06:23:03Z",
@@ -2897,6 +2850,103 @@
     },
     {
       "source": "github",
+      "title": "ZecHub bounty: Write cold-storage guide for Cupcake & Leek Wallet (0.06 ZEC)",
+      "url": "https://github.com/Adeolu05/zec-bounty-alerts/issues/44",
+      "source_created_at": "2026-12-01T00:00:21Z",
+      "first_seen_at": "2026-12-01T01:58:44.165Z",
+      "last_seen_at": "2026-12-01T01:58:44.165Z",
+      "status": "informativa",
+      "priority": 73,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "ZecHub bounty: ZecHub Ecosystem Digest | December 5th (0.04 ZEC)",
+      "url": "https://github.com/Adeolu05/zec-bounty-alerts/issues/43",
+      "source_created_at": "2026-12-01T00:00:20Z",
+      "first_seen_at": "2026-12-01T01:58:44.165Z",
+      "last_seen_at": "2026-12-01T01:58:44.165Z",
+      "status": "informativa",
+      "priority": 73,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "🎯 Bounty Alert: 14 New Opportunityies found",
+      "url": "https://github.com/freedom-winds/BountyScout/issues/1470",
+      "source_created_at": "2026-12-01T01:04:16Z",
+      "first_seen_at": "2026-12-01T01:58:44.165Z",
+      "last_seen_at": "2026-12-01T01:58:44.165Z",
+      "status": "informativa",
+      "priority": 73,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "Noticia o recopilación, no una oferta directa",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "Bounty #1 (Drop 1): the 30-second stranger challenge - check a second-hand note, decide, file your receipt",
+      "url": "https://github.com/fitzss/valun-open/issues/7",
+      "source_created_at": "2026-11-30T23:23:27Z",
+      "first_seen_at": "2026-12-01T01:58:44.165Z",
+      "last_seen_at": "2026-12-01T01:58:44.165Z",
+      "status": "informativa",
+      "priority": 73,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
       "title": "[radar] SN open bounty 2026-11-30T07:58",
       "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1449",
       "source_created_at": "2026-11-30T07:58:14Z",
@@ -3719,54 +3769,6 @@
       "title": "[Bug bounty] Two-transaction swap plans size the swap from the typed amount, not from what reaches the exchange: Hydration → Bifrost (and Bifrost → Hydration) swaps under ~3 DOT fail at step 2 while `/dry-run` reports success",
       "url": "https://github.com/paraspell/xcm-tools/issues/2710",
       "source_created_at": "2026-11-27T18:55:42Z",
-      "first_seen_at": "2026-11-27T21:14:38.769Z",
-      "last_seen_at": "2026-11-27T21:14:38.769Z",
-      "status": "informativa",
-      "priority": 73,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[Bug bounty] Native-asset teleport to AssetHub (`limited_teleport_assets`) has no existential-deposit handling: BNC sent from BifrostPolkadot to an AssetHub address with no account returnsasignable call,and all but the destination feeistrappedonAsset",
-      "url": "https://github.com/paraspell/xcm-tools/issues/2709",
-      "source_created_at": "2026-11-27T18:55:41Z",
-      "first_seen_at": "2026-11-27T21:14:38.769Z",
-      "last_seen_at": "2026-11-27T21:14:38.769Z",
-      "status": "informativa",
-      "priority": 73,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[Bug bounty] Mythos → Ethereum: the SDK sends `SetAppendix: []`, so the unused MYTH fee (~302 MYTH, about 0.52 DOT, per transfer) is trapped on AssetHubPolkadot under Mythos's origin",
-      "url": "https://github.com/paraspell/xcm-tools/issues/2708",
-      "source_created_at": "2026-11-27T18:54:59Z",
       "first_seen_at": "2026-11-27T21:14:38.769Z",
       "last_seen_at": "2026-11-27T21:14:38.769Z",
       "status": "informativa",
