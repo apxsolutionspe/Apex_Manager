@@ -1,48 +1,216 @@
 {
   "schema": "apex-crypto-discovery-v1",
-  "generated_at": "2026-12-01T16:14:45.729Z",
+  "generated_at": "2026-12-02T13:57:30.606Z",
   "observed_announcements": [
     {
       "id": "2cc732526dfa7c7e",
       "first_seen_at": "2026-10-15T17:07:58.948Z",
-      "last_seen_at": "2026-12-01T16:14:45.729Z",
-      "observations": 213
+      "last_seen_at": "2026-12-02T13:57:30.606Z",
+      "observations": 214
     },
     {
       "id": "0f7760aae73f56a8",
       "first_seen_at": "2026-10-15T17:07:58.948Z",
-      "last_seen_at": "2026-12-01T16:14:45.729Z",
-      "observations": 213
+      "last_seen_at": "2026-12-02T13:57:30.606Z",
+      "observations": 214
     },
     {
       "id": "1fb25fe33d307a07",
       "first_seen_at": "2026-10-15T17:07:58.948Z",
-      "last_seen_at": "2026-12-01T16:14:45.729Z",
-      "observations": 213
+      "last_seen_at": "2026-12-02T13:57:30.606Z",
+      "observations": 214
     },
     {
       "id": "72e049586c43bd32",
       "first_seen_at": "2026-10-15T17:07:58.948Z",
-      "last_seen_at": "2026-12-01T16:14:45.729Z",
-      "observations": 213
+      "last_seen_at": "2026-12-02T13:57:30.606Z",
+      "observations": 214
     },
     {
       "id": "773b62393299ad94",
       "first_seen_at": "2026-10-15T17:07:58.948Z",
-      "last_seen_at": "2026-12-01T16:14:45.729Z",
-      "observations": 213
+      "last_seen_at": "2026-12-02T13:57:30.606Z",
+      "observations": 214
     },
     {
       "id": "c2881f75f9a81056",
       "first_seen_at": "2026-10-15T17:07:58.948Z",
-      "last_seen_at": "2026-12-01T16:14:45.729Z",
-      "observations": 213
+      "last_seen_at": "2026-12-02T13:57:30.606Z",
+      "observations": 214
     },
     {
       "id": "0c8b4bc1c6afcdd9",
       "first_seen_at": "2026-10-15T17:07:58.948Z",
-      "last_seen_at": "2026-12-01T16:14:45.729Z",
-      "observations": 213
+      "last_seen_at": "2026-12-02T13:57:30.606Z",
+      "observations": 214
+    },
+    {
+      "id": "2cb57d6a309fb15b",
+      "first_seen_at": "2026-10-15T20:18:46.656Z",
+      "last_seen_at": "2026-12-02T13:57:30.606Z",
+      "observations": 196
+    },
+    {
+      "id": "345c467f08859839",
+      "first_seen_at": "2026-10-15T20:18:46.656Z",
+      "last_seen_at": "2026-12-02T13:57:30.606Z",
+      "observations": 196
+    },
+    {
+      "id": "7c93428709915c36",
+      "first_seen_at": "2026-10-15T20:18:46.656Z",
+      "last_seen_at": "2026-12-02T13:57:30.606Z",
+      "observations": 196
+    },
+    {
+      "id": "a4b87e66c18d2ec9",
+      "first_seen_at": "2026-10-15T20:18:46.656Z",
+      "last_seen_at": "2026-12-02T13:57:30.606Z",
+      "observations": 196
+    },
+    {
+      "id": "a7b0db2fd377b415",
+      "first_seen_at": "2026-10-15T20:18:46.656Z",
+      "last_seen_at": "2026-12-02T13:57:30.606Z",
+      "observations": 196
+    },
+    {
+      "id": "c8cf42950b2ac9e3",
+      "first_seen_at": "2026-10-15T20:18:46.656Z",
+      "last_seen_at": "2026-12-02T13:57:30.606Z",
+      "observations": 196
+    },
+    {
+      "id": "cc60befdd4f6055e",
+      "first_seen_at": "2026-10-15T20:18:46.656Z",
+      "last_seen_at": "2026-12-02T13:57:30.606Z",
+      "observations": 196
+    },
+    {
+      "id": "0d116871e2a5b164",
+      "first_seen_at": "2026-10-15T20:18:46.656Z",
+      "last_seen_at": "2026-12-02T13:57:30.606Z",
+      "observations": 196
+    },
+    {
+      "id": "5221aa3bf8ce747a",
+      "first_seen_at": "2026-10-15T20:18:46.656Z",
+      "last_seen_at": "2026-12-02T13:57:30.606Z",
+      "observations": 196
+    },
+    {
+      "id": "536cbbbb01ac7d0b",
+      "first_seen_at": "2026-10-15T20:18:46.656Z",
+      "last_seen_at": "2026-12-02T13:57:30.606Z",
+      "observations": 196
+    },
+    {
+      "id": "81624d68516c10ec",
+      "first_seen_at": "2026-10-15T20:18:46.656Z",
+      "last_seen_at": "2026-12-02T13:57:30.606Z",
+      "observations": 196
+    },
+    {
+      "id": "b917dbf5b11df1fe",
+      "first_seen_at": "2026-10-15T20:18:46.656Z",
+      "last_seen_at": "2026-12-02T13:57:30.606Z",
+      "observations": 196
+    },
+    {
+      "id": "ceba1b969bea0060",
+      "first_seen_at": "2026-10-15T20:18:46.656Z",
+      "last_seen_at": "2026-12-02T13:57:30.606Z",
+      "observations": 196
+    },
+    {
+      "id": "e0bd2a6a87ac8097",
+      "first_seen_at": "2026-10-15T20:18:46.656Z",
+      "last_seen_at": "2026-12-02T13:57:30.606Z",
+      "observations": 196
+    },
+    {
+      "id": "ff6cd69c2795c096",
+      "first_seen_at": "2026-10-15T20:18:46.656Z",
+      "last_seen_at": "2026-12-02T13:57:30.606Z",
+      "observations": 196
+    },
+    {
+      "id": "f9e842f6b3e0bb03",
+      "first_seen_at": "2026-10-15T20:18:46.656Z",
+      "last_seen_at": "2026-12-02T13:57:30.606Z",
+      "observations": 196
+    },
+    {
+      "id": "f46a23441ac0c884",
+      "first_seen_at": "2026-10-15T20:18:46.656Z",
+      "last_seen_at": "2026-12-02T13:57:30.606Z",
+      "observations": 158
+    },
+    {
+      "id": "5d2b459700d8e37a",
+      "first_seen_at": "2026-10-30T16:43:42.060Z",
+      "last_seen_at": "2026-12-02T13:57:30.606Z",
+      "observations": 107
+    },
+    {
+      "id": "973eccffa968aa41",
+      "first_seen_at": "2026-10-15T20:18:46.656Z",
+      "last_seen_at": "2026-12-02T13:57:30.606Z",
+      "observations": 113
+    },
+    {
+      "id": "a34c14240b88b9d1",
+      "first_seen_at": "2026-11-07T10:24:20.110Z",
+      "last_seen_at": "2026-12-02T13:57:30.606Z",
+      "observations": 78
+    },
+    {
+      "id": "1acadaec5c1fbd35",
+      "first_seen_at": "2026-11-21T11:20:02.261Z",
+      "last_seen_at": "2026-12-02T13:57:30.606Z",
+      "observations": 30
+    },
+    {
+      "id": "2f4b7fa4d90dab18",
+      "first_seen_at": "2026-10-15T20:18:46.656Z",
+      "last_seen_at": "2026-12-02T13:57:30.606Z",
+      "observations": 176
+    },
+    {
+      "id": "70ff6d9f9dd534b5",
+      "first_seen_at": "2026-11-26T19:07:24.203Z",
+      "last_seen_at": "2026-12-02T13:57:30.606Z",
+      "observations": 15
+    },
+    {
+      "id": "4b270c21e1af38db",
+      "first_seen_at": "2026-11-30T23:27:35.528Z",
+      "last_seen_at": "2026-12-02T13:57:30.606Z",
+      "observations": 3
+    },
+    {
+      "id": "6098d1935532bb11",
+      "first_seen_at": "2026-11-06T17:32:30.103Z",
+      "last_seen_at": "2026-12-02T13:57:30.606Z",
+      "observations": 76
+    },
+    {
+      "id": "a0697d9d86662290",
+      "first_seen_at": "2026-11-13T22:41:54.435Z",
+      "last_seen_at": "2026-12-02T13:57:30.606Z",
+      "observations": 52
+    },
+    {
+      "id": "e3cb42fe9a0f5e3e",
+      "first_seen_at": "2026-12-02T13:57:30.606Z",
+      "last_seen_at": "2026-12-02T13:57:30.606Z",
+      "observations": 1
+    },
+    {
+      "id": "8672ab36ea717755",
+      "first_seen_at": "2026-12-02T13:57:30.606Z",
+      "last_seen_at": "2026-12-02T13:57:30.606Z",
+      "observations": 1
     },
     {
       "id": "9b07df8247e3d916",
@@ -57,130 +225,10 @@
       "observations": 205
     },
     {
-      "id": "2cb57d6a309fb15b",
-      "first_seen_at": "2026-10-15T20:18:46.656Z",
-      "last_seen_at": "2026-12-01T16:14:45.729Z",
-      "observations": 195
-    },
-    {
-      "id": "345c467f08859839",
-      "first_seen_at": "2026-10-15T20:18:46.656Z",
-      "last_seen_at": "2026-12-01T16:14:45.729Z",
-      "observations": 195
-    },
-    {
-      "id": "7c93428709915c36",
-      "first_seen_at": "2026-10-15T20:18:46.656Z",
-      "last_seen_at": "2026-12-01T16:14:45.729Z",
-      "observations": 195
-    },
-    {
-      "id": "a4b87e66c18d2ec9",
-      "first_seen_at": "2026-10-15T20:18:46.656Z",
-      "last_seen_at": "2026-12-01T16:14:45.729Z",
-      "observations": 195
-    },
-    {
-      "id": "a7b0db2fd377b415",
-      "first_seen_at": "2026-10-15T20:18:46.656Z",
-      "last_seen_at": "2026-12-01T16:14:45.729Z",
-      "observations": 195
-    },
-    {
-      "id": "c8cf42950b2ac9e3",
-      "first_seen_at": "2026-10-15T20:18:46.656Z",
-      "last_seen_at": "2026-12-01T16:14:45.729Z",
-      "observations": 195
-    },
-    {
-      "id": "cc60befdd4f6055e",
-      "first_seen_at": "2026-10-15T20:18:46.656Z",
-      "last_seen_at": "2026-12-01T16:14:45.729Z",
-      "observations": 195
-    },
-    {
-      "id": "0d116871e2a5b164",
-      "first_seen_at": "2026-10-15T20:18:46.656Z",
-      "last_seen_at": "2026-12-01T16:14:45.729Z",
-      "observations": 195
-    },
-    {
-      "id": "5221aa3bf8ce747a",
-      "first_seen_at": "2026-10-15T20:18:46.656Z",
-      "last_seen_at": "2026-12-01T16:14:45.729Z",
-      "observations": 195
-    },
-    {
-      "id": "536cbbbb01ac7d0b",
-      "first_seen_at": "2026-10-15T20:18:46.656Z",
-      "last_seen_at": "2026-12-01T16:14:45.729Z",
-      "observations": 195
-    },
-    {
-      "id": "81624d68516c10ec",
-      "first_seen_at": "2026-10-15T20:18:46.656Z",
-      "last_seen_at": "2026-12-01T16:14:45.729Z",
-      "observations": 195
-    },
-    {
-      "id": "b917dbf5b11df1fe",
-      "first_seen_at": "2026-10-15T20:18:46.656Z",
-      "last_seen_at": "2026-12-01T16:14:45.729Z",
-      "observations": 195
-    },
-    {
-      "id": "ceba1b969bea0060",
-      "first_seen_at": "2026-10-15T20:18:46.656Z",
-      "last_seen_at": "2026-12-01T16:14:45.729Z",
-      "observations": 195
-    },
-    {
-      "id": "e0bd2a6a87ac8097",
-      "first_seen_at": "2026-10-15T20:18:46.656Z",
-      "last_seen_at": "2026-12-01T16:14:45.729Z",
-      "observations": 195
-    },
-    {
       "id": "e99c3df88be0ce74",
       "first_seen_at": "2026-10-15T20:18:46.656Z",
       "last_seen_at": "2026-12-01T16:14:45.729Z",
       "observations": 195
-    },
-    {
-      "id": "ff6cd69c2795c096",
-      "first_seen_at": "2026-10-15T20:18:46.656Z",
-      "last_seen_at": "2026-12-01T16:14:45.729Z",
-      "observations": 195
-    },
-    {
-      "id": "f9e842f6b3e0bb03",
-      "first_seen_at": "2026-10-15T20:18:46.656Z",
-      "last_seen_at": "2026-12-01T16:14:45.729Z",
-      "observations": 195
-    },
-    {
-      "id": "f46a23441ac0c884",
-      "first_seen_at": "2026-10-15T20:18:46.656Z",
-      "last_seen_at": "2026-12-01T16:14:45.729Z",
-      "observations": 157
-    },
-    {
-      "id": "5d2b459700d8e37a",
-      "first_seen_at": "2026-10-30T16:43:42.060Z",
-      "last_seen_at": "2026-12-01T16:14:45.729Z",
-      "observations": 106
-    },
-    {
-      "id": "973eccffa968aa41",
-      "first_seen_at": "2026-10-15T20:18:46.656Z",
-      "last_seen_at": "2026-12-01T16:14:45.729Z",
-      "observations": 112
-    },
-    {
-      "id": "a34c14240b88b9d1",
-      "first_seen_at": "2026-11-07T10:24:20.110Z",
-      "last_seen_at": "2026-12-01T16:14:45.729Z",
-      "observations": 77
     },
     {
       "id": "d47d5c9f62117009",
@@ -189,46 +237,10 @@
       "observations": 62
     },
     {
-      "id": "1acadaec5c1fbd35",
-      "first_seen_at": "2026-11-21T11:20:02.261Z",
-      "last_seen_at": "2026-12-01T16:14:45.729Z",
-      "observations": 29
-    },
-    {
-      "id": "2f4b7fa4d90dab18",
-      "first_seen_at": "2026-10-15T20:18:46.656Z",
-      "last_seen_at": "2026-12-01T16:14:45.729Z",
-      "observations": 175
-    },
-    {
-      "id": "70ff6d9f9dd534b5",
-      "first_seen_at": "2026-11-26T19:07:24.203Z",
-      "last_seen_at": "2026-12-01T16:14:45.729Z",
-      "observations": 14
-    },
-    {
       "id": "4d58c6cdae06d719",
       "first_seen_at": "2026-11-27T20:01:20.406Z",
       "last_seen_at": "2026-12-01T16:14:45.729Z",
       "observations": 11
-    },
-    {
-      "id": "4b270c21e1af38db",
-      "first_seen_at": "2026-11-30T23:27:35.528Z",
-      "last_seen_at": "2026-12-01T16:14:45.729Z",
-      "observations": 2
-    },
-    {
-      "id": "6098d1935532bb11",
-      "first_seen_at": "2026-11-06T17:32:30.103Z",
-      "last_seen_at": "2026-11-30T23:27:35.528Z",
-      "observations": 75
-    },
-    {
-      "id": "a0697d9d86662290",
-      "first_seen_at": "2026-11-13T22:41:54.435Z",
-      "last_seen_at": "2026-11-30T23:27:35.528Z",
-      "observations": 51
     },
     {
       "id": "4038886da79637a7",
@@ -415,11 +427,11 @@
   "statement": "Announced campaigns are not verified eligibility or money.",
   "stats": {
     "official_pages_checked": 24,
-    "pages_read": 15,
-    "candidate_announcements": 36,
-    "new_candidate_count": 0,
+    "pages_read": 13,
+    "candidate_announcements": 35,
+    "new_candidate_count": 2,
     "native_classifier_used": true,
-    "priority_review_count": 24,
+    "priority_review_count": 23,
     "confirmed_eligible": 0,
     "verified_deposits": 0
   },
@@ -441,17 +453,17 @@
     },
     {
       "id": "kraken-blog",
-      "result": "read",
-      "candidate_count": 2
+      "result": "size_limit",
+      "candidate_count": 0
     },
     {
       "id": "kraken-promotions",
-      "result": "read",
-      "candidate_count": 1
+      "result": "network_or_redirect_error",
+      "candidate_count": 0
     },
     {
       "id": "kraken-product",
-      "result": "size_limit",
+      "result": "http_404",
       "candidate_count": 0
     },
     {
@@ -476,8 +488,8 @@
     },
     {
       "id": "uniswap-governance",
-      "result": "http_403",
-      "candidate_count": 0
+      "result": "read",
+      "candidate_count": 3
     },
     {
       "id": "optimism-governance",
@@ -496,8 +508,8 @@
     },
     {
       "id": "base-ecosystem",
-      "result": "read",
-      "candidate_count": 2
+      "result": "size_limit",
+      "candidate_count": 0
     },
     {
       "id": "gitcoin-funding",
@@ -547,19 +559,19 @@
   ],
   "opportunities": [
     {
-      "id": "054c07b30cdf516d",
-      "title": "Earn a commemorative NFT with the Base Builder Quest TL;DR: Base Builder Quest, the first onchain challenge on Base, is now live! Deploy a smart contract on Base to earn a non-tran",
-      "source": "base-ecosystem",
-      "url": "https://www.base.org/blog/earn-a-commemorative-nft-with-the-base-builder-quest",
-      "screening": "manual_action_or_conditions",
+      "id": "6098d1935532bb11",
+      "title": "Uniswap Incentive Design Analysis",
+      "source": "uniswap-governance",
+      "url": "https://gov.uniswap.org/t/uniswap-incentive-design-analysis/21662",
+      "screening": "eligibility_not_verified",
       "status": "unverified_announcement",
       "claimed": false,
       "reward_received": false,
-      "review_priority": 5,
-      "review_group": "manual_participation",
-      "review_reason": "Requires verification, work or selection",
-      "first_seen_at": "2026-10-15T20:01:33.760Z",
-      "observations": 205,
+      "review_priority": 8,
+      "review_group": "unverified_no_capital_evidence",
+      "review_reason": "No capital requirement detected in title; full official terms, country, fees and eligibility remain unverified",
+      "first_seen_at": "2026-11-06T17:32:30.103Z",
+      "observations": 76,
       "new_candidate": false
     },
     {
@@ -575,7 +587,7 @@
       "review_group": "manual_participation",
       "review_reason": "Requires verification, work or selection",
       "first_seen_at": "2026-10-15T17:07:58.948Z",
-      "observations": 213,
+      "observations": 214,
       "new_candidate": false
     },
     {
@@ -591,14 +603,14 @@
       "review_group": "manual_participation",
       "review_reason": "Requires verification, work or selection",
       "first_seen_at": "2026-10-15T17:07:58.948Z",
-      "observations": 213,
+      "observations": 214,
       "new_candidate": false
     },
     {
-      "id": "d47d5c9f62117009",
-      "title": "The Anthropic Pre-IPO Challenge: compete for $20,000 in ANTHROPICX on Kraken Pro",
-      "source": "kraken-blog",
-      "url": "https://blog.kraken.com/product/promotions/the-anthropic-pre-ipo-challenge-nov-2026",
+      "id": "e3cb42fe9a0f5e3e",
+      "title": "[RFC] Introduction and Advice: \"Seeds & Bones\" Web3 Survival MOBA on Unichain & Ecosystem Grant Inquiry / General Guidance",
+      "source": "uniswap-governance",
+      "url": "https://gov.uniswap.org/t/rfc-introduction-and-advice-seeds-bones-web3-survival-moba-on-unichain-ecosystem-grant-inquiry-general-guidance/26123",
       "screening": "manual_action_or_conditions",
       "status": "unverified_announcement",
       "claimed": false,
@@ -606,9 +618,9 @@
       "review_priority": 5,
       "review_group": "manual_participation",
       "review_reason": "Requires verification, work or selection",
-      "first_seen_at": "2026-11-11T15:22:05.908Z",
-      "observations": 62,
-      "new_candidate": false
+      "first_seen_at": "2026-12-02T13:57:30.606Z",
+      "observations": 1,
+      "new_candidate": true
     },
     {
       "id": "1acadaec5c1fbd35",
@@ -623,7 +635,7 @@
       "review_group": "project_grant_not_passive",
       "review_reason": "Grant requires an eligible project or contribution and award decision",
       "first_seen_at": "2026-11-21T11:20:02.261Z",
-      "observations": 29,
+      "observations": 30,
       "new_candidate": false
     },
     {
@@ -639,7 +651,7 @@
       "review_group": "project_grant_not_passive",
       "review_reason": "Grant requires an eligible project or contribution and award decision",
       "first_seen_at": "2026-11-30T23:27:35.528Z",
-      "observations": 2,
+      "observations": 3,
       "new_candidate": false
     },
     {
@@ -655,7 +667,7 @@
       "review_group": "project_grant_not_passive",
       "review_reason": "Grant requires an eligible project or contribution and award decision",
       "first_seen_at": "2026-11-26T19:07:24.203Z",
-      "observations": 14,
+      "observations": 15,
       "new_candidate": false
     },
     {
@@ -671,7 +683,7 @@
       "review_group": "project_grant_not_passive",
       "review_reason": "Grant requires an eligible project or contribution and award decision",
       "first_seen_at": "2026-10-15T20:18:46.656Z",
-      "observations": 195,
+      "observations": 196,
       "new_candidate": false
     },
     {
@@ -687,7 +699,7 @@
       "review_group": "project_grant_not_passive",
       "review_reason": "Grant requires an eligible project or contribution and award decision",
       "first_seen_at": "2026-10-15T20:18:46.656Z",
-      "observations": 157,
+      "observations": 158,
       "new_candidate": false
     },
     {
@@ -703,7 +715,7 @@
       "review_group": "work_or_security_review",
       "review_reason": "Bounty or grant requires authorized work and issuer acceptance; no reward without approved contribution",
       "first_seen_at": "2026-10-15T20:18:46.656Z",
-      "observations": 195,
+      "observations": 196,
       "new_candidate": false
     },
     {
@@ -719,7 +731,7 @@
       "review_group": "work_or_security_review",
       "review_reason": "A bounty is paid only for valid accepted work within authorized program scope",
       "first_seen_at": "2026-10-15T20:18:46.656Z",
-      "observations": 195,
+      "observations": 196,
       "new_candidate": false
     },
     {
@@ -735,7 +747,7 @@
       "review_group": "work_or_security_review",
       "review_reason": "A bounty is paid only for valid accepted work within authorized program scope",
       "first_seen_at": "2026-10-15T20:18:46.656Z",
-      "observations": 175,
+      "observations": 176,
       "new_candidate": false
     },
     {
@@ -751,7 +763,7 @@
       "review_group": "work_or_security_review",
       "review_reason": "Bounty or grant requires authorized work and issuer acceptance; no reward without approved contribution",
       "first_seen_at": "2026-10-15T20:18:46.656Z",
-      "observations": 195,
+      "observations": 196,
       "new_candidate": false
     },
     {
@@ -767,7 +779,7 @@
       "review_group": "work_or_security_review",
       "review_reason": "Bounty or grant requires authorized work and issuer acceptance; no reward without approved contribution",
       "first_seen_at": "2026-10-15T20:18:46.656Z",
-      "observations": 195,
+      "observations": 196,
       "new_candidate": false
     },
     {
@@ -783,8 +795,24 @@
       "review_group": "work_or_security_review",
       "review_reason": "Bounty or grant requires authorized work and issuer acceptance; no reward without approved contribution",
       "first_seen_at": "2026-10-15T20:18:46.656Z",
-      "observations": 195,
+      "observations": 196,
       "new_candidate": false
+    },
+    {
+      "id": "8672ab36ea717755",
+      "title": "View bounty",
+      "source": "immunefi-bounties",
+      "url": "https://immunefi.com/bug-bounty/spark-lightspark/information",
+      "screening": "eligibility_not_verified",
+      "status": "unverified_announcement",
+      "claimed": false,
+      "reward_received": false,
+      "review_priority": 3,
+      "review_group": "work_or_security_review",
+      "review_reason": "Bounty or grant requires authorized work and issuer acceptance; no reward without approved contribution",
+      "first_seen_at": "2026-12-02T13:57:30.606Z",
+      "observations": 1,
+      "new_candidate": true
     },
     {
       "id": "973eccffa968aa41",
@@ -799,7 +827,7 @@
       "review_group": "work_or_security_review",
       "review_reason": "Bounty or grant requires authorized work and issuer acceptance; no reward without approved contribution",
       "first_seen_at": "2026-10-15T20:18:46.656Z",
-      "observations": 112,
+      "observations": 113,
       "new_candidate": false
     },
     {
@@ -815,7 +843,7 @@
       "review_group": "work_or_security_review",
       "review_reason": "Bounty or grant requires authorized work and issuer acceptance; no reward without approved contribution",
       "first_seen_at": "2026-10-15T20:18:46.656Z",
-      "observations": 195,
+      "observations": 196,
       "new_candidate": false
     },
     {
@@ -831,7 +859,7 @@
       "review_group": "work_or_security_review",
       "review_reason": "Bounty or grant requires authorized work and issuer acceptance; no reward without approved contribution",
       "first_seen_at": "2026-10-15T20:18:46.656Z",
-      "observations": 195,
+      "observations": 196,
       "new_candidate": false
     },
     {
@@ -847,23 +875,7 @@
       "review_group": "work_or_security_review",
       "review_reason": "Bounty or grant requires authorized work and issuer acceptance; no reward without approved contribution",
       "first_seen_at": "2026-10-15T20:18:46.656Z",
-      "observations": 195,
-      "new_candidate": false
-    },
-    {
-      "id": "e99c3df88be0ce74",
-      "title": "View bounty",
-      "source": "immunefi-bounties",
-      "url": "https://immunefi.com/bug-bounty/stackingdao/information",
-      "screening": "eligibility_not_verified",
-      "status": "unverified_announcement",
-      "claimed": false,
-      "reward_received": false,
-      "review_priority": 3,
-      "review_group": "work_or_security_review",
-      "review_reason": "Bounty or grant requires authorized work and issuer acceptance; no reward without approved contribution",
-      "first_seen_at": "2026-10-15T20:18:46.656Z",
-      "observations": 195,
+      "observations": 196,
       "new_candidate": false
     },
     {
@@ -879,7 +891,7 @@
       "review_group": "work_or_security_review",
       "review_reason": "Bounty or grant requires authorized work and issuer acceptance; no reward without approved contribution",
       "first_seen_at": "2026-10-15T20:18:46.656Z",
-      "observations": 195,
+      "observations": 196,
       "new_candidate": false
     },
     {
@@ -895,23 +907,7 @@
       "review_group": "informational_not_passive",
       "review_reason": "Governance, engineering or application news; no direct passive reward evidenced",
       "first_seen_at": "2026-10-15T17:07:58.948Z",
-      "observations": 213,
-      "new_candidate": false
-    },
-    {
-      "id": "9b07df8247e3d916",
-      "title": "Request for Builders: Funding the Future of Global Finance At Base, our goal is to build the secure, trusted infrastructure for global finance: an economy that runs 24/7 with deep ",
-      "source": "base-ecosystem",
-      "url": "https://www.base.org/blog/request-for-builders-1",
-      "screening": "manual_action_or_conditions",
-      "status": "unverified_announcement",
-      "claimed": false,
-      "reward_received": false,
-      "review_priority": 2,
-      "review_group": "informational_not_passive",
-      "review_reason": "Governance, engineering or application news; no direct passive reward evidenced",
-      "first_seen_at": "2026-10-15T20:01:33.760Z",
-      "observations": 205,
+      "observations": 214,
       "new_candidate": false
     },
     {
@@ -927,7 +923,7 @@
       "review_group": "informational_not_passive",
       "review_reason": "Governance, engineering or application news; no direct passive reward evidenced",
       "first_seen_at": "2026-11-07T10:24:20.110Z",
-      "observations": 77,
+      "observations": 78,
       "new_candidate": false
     },
     {
@@ -943,7 +939,7 @@
       "review_group": "historical_reference",
       "review_reason": "Title refers to a prior year; actual current eligibility unverified",
       "first_seen_at": "2026-10-15T17:07:58.948Z",
-      "observations": 213,
+      "observations": 214,
       "new_candidate": false
     },
     {
@@ -959,7 +955,7 @@
       "review_group": "historical_reference",
       "review_reason": "Title refers to a prior year; actual current eligibility unverified",
       "first_seen_at": "2026-10-15T17:07:58.948Z",
-      "observations": 213,
+      "observations": 214,
       "new_candidate": false
     },
     {
@@ -975,23 +971,7 @@
       "review_group": "historical_reference",
       "review_reason": "Previous Gitcoin grants rounds; not open eligibility or money available",
       "first_seen_at": "2026-10-15T20:18:46.656Z",
-      "observations": 195,
-      "new_candidate": false
-    },
-    {
-      "id": "4d58c6cdae06d719",
-      "title": "Compete for up to $100,000 in the xStocks Trading Challenge on Kraken Pro",
-      "source": "kraken-blog",
-      "url": "https://blog.kraken.com/product/promotions/100000-kraken-pro-xstocks-trading-challenge",
-      "screening": "requires_capital_or_activity_review",
-      "status": "unverified_announcement",
-      "claimed": false,
-      "reward_received": false,
-      "review_priority": 0,
-      "review_group": "capital_or_trading",
-      "review_reason": "Deposit, trading or other capital may be required",
-      "first_seen_at": "2026-11-27T20:01:20.406Z",
-      "observations": 11,
+      "observations": 196,
       "new_candidate": false
     },
     {
@@ -1007,7 +987,7 @@
       "review_group": "capital_or_trading",
       "review_reason": "Deposit, trading or other capital may be required",
       "first_seen_at": "2026-10-30T16:43:42.060Z",
-      "observations": 106,
+      "observations": 107,
       "new_candidate": false
     },
     {
@@ -1023,7 +1003,7 @@
       "review_group": "historical_reference",
       "review_reason": "Title refers to a prior year; actual current eligibility unverified",
       "first_seen_at": "2026-10-15T17:07:58.948Z",
-      "observations": 213,
+      "observations": 214,
       "new_candidate": false
     },
     {
@@ -1039,7 +1019,7 @@
       "review_group": "historical_reference",
       "review_reason": "Title refers to a prior year; actual current eligibility unverified",
       "first_seen_at": "2026-10-15T17:07:58.948Z",
-      "observations": 213,
+      "observations": 214,
       "new_candidate": false
     },
     {
@@ -1055,7 +1035,23 @@
       "review_group": "historical_reference",
       "review_reason": "Previous Gitcoin grants rounds; not open eligibility or money available",
       "first_seen_at": "2026-10-15T20:18:46.656Z",
-      "observations": 195,
+      "observations": 196,
+      "new_candidate": false
+    },
+    {
+      "id": "a0697d9d86662290",
+      "title": "[Executed] [Temp Check] Rotate Sentinel Addresses on the DUNI-Owned Uniswap Earn Vaults",
+      "source": "uniswap-governance",
+      "url": "https://gov.uniswap.org/t/executed-temp-check-rotate-sentinel-addresses-on-the-duni-owned-uniswap-earn-vaults/26281",
+      "screening": "requires_capital_or_activity_review",
+      "status": "unverified_announcement",
+      "claimed": false,
+      "reward_received": false,
+      "review_priority": 0,
+      "review_group": "capital_or_trading",
+      "review_reason": "Deposit, trading or other capital may be required",
+      "first_seen_at": "2026-11-13T22:41:54.435Z",
+      "observations": 52,
       "new_candidate": false
     },
     {
@@ -1071,7 +1067,7 @@
       "review_group": "historical_reference",
       "review_reason": "Previous Gitcoin grants rounds; not open eligibility or money available",
       "first_seen_at": "2026-10-15T20:18:46.656Z",
-      "observations": 195,
+      "observations": 196,
       "new_candidate": false
     },
     {
@@ -1087,7 +1083,7 @@
       "review_group": "historical_reference",
       "review_reason": "Previous Gitcoin grants rounds; not open eligibility or money available",
       "first_seen_at": "2026-10-15T20:18:46.656Z",
-      "observations": 195,
+      "observations": 196,
       "new_candidate": false
     },
     {
@@ -1103,7 +1099,7 @@
       "review_group": "historical_reference",
       "review_reason": "Previous Gitcoin grants rounds; not open eligibility or money available",
       "first_seen_at": "2026-10-15T20:18:46.656Z",
-      "observations": 195,
+      "observations": 196,
       "new_candidate": false
     },
     {
@@ -1119,7 +1115,7 @@
       "review_group": "capital_or_trading",
       "review_reason": "Deposit, trading or other capital may be required",
       "first_seen_at": "2026-10-15T20:18:46.656Z",
-      "observations": 195,
+      "observations": 196,
       "new_candidate": false
     }
   ]

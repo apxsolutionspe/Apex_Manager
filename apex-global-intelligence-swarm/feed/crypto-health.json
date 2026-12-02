@@ -1,19 +1,19 @@
 {
   "schema": "apex-crypto-health-v1",
-  "generated_at": "2026-12-01T16:14:47.607Z",
-  "observed_at": "2026-12-01T16:14:45.729Z",
+  "generated_at": "2026-12-02T13:57:33.540Z",
+  "observed_at": "2026-12-02T13:57:30.606Z",
   "automation": "bounded scheduled public-source monitoring; not unrestricted browsing",
   "health": {
     "sources_configured": 24,
-    "sources_read": 15,
-    "sources_unavailable": 9,
+    "sources_read": 13,
+    "sources_unavailable": 11,
     "failure_types": {
-      "access_denied": 2,
+      "access_denied": 1,
       "upstream_error": 1,
-      "network_failure": 4,
-      "size_limit": 2,
+      "network_failure": 5,
+      "size_limit": 3,
       "unexpected_type": 0,
-      "other": 0
+      "other": 1
     },
     "unavailable_sources": [
       {
@@ -21,16 +21,20 @@
         "reason": "access_denied"
       },
       {
-        "source": "kraken-product",
+        "source": "kraken-blog",
         "reason": "size_limit"
+      },
+      {
+        "source": "kraken-promotions",
+        "reason": "network_failure"
+      },
+      {
+        "source": "kraken-product",
+        "reason": "other"
       },
       {
         "source": "okx-help",
         "reason": "network_failure"
-      },
-      {
-        "source": "uniswap-governance",
-        "reason": "access_denied"
       },
       {
         "source": "ethereum-grants",
@@ -38,6 +42,10 @@
       },
       {
         "source": "ethereum-funding",
+        "reason": "size_limit"
+      },
+      {
+        "source": "base-ecosystem",
         "reason": "size_limit"
       },
       {
@@ -57,7 +65,7 @@
     "native_classifier_confirmed": true
   },
   "triage": {
-    "announcements_seen": 36,
+    "announcements_seen": 35,
     "classified": {
       "security_blocked": 0,
       "capital_or_trading": 3,
@@ -65,11 +73,11 @@
       "work_or_security_review": 12,
       "project_grant_not_passive": 5,
       "gas_fee_and_conditions_review": 0,
-      "manual_participation": 4,
-      "informational_not_passive": 3,
-      "unverified_no_capital_evidence": 0
+      "manual_participation": 3,
+      "informational_not_passive": 2,
+      "unverified_no_capital_evidence": 1
     },
-    "research_candidates_without_obvious_capital_keywords": 0,
+    "research_candidates_without_obvious_capital_keywords": 1,
     "independently_verified_free_rewards": 0,
     "personally_eligible_verified": 0,
     "verified_received_rewards": 0,
