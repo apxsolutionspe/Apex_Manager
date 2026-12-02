@@ -1,6 +1,6 @@
 {
   "schema": "apex-prioritized-v1",
-  "generated_at": "2026-12-01T01:58:45.241Z",
+  "generated_at": "2026-12-02T02:22:08.709Z",
   "declaration": "Investigación pública no vinculante. Un issue abierto o una recompensa anunciada NO garantizan elegibilidad, titularidad, pago ni disponibilidad presupuestal. Sin cobros ni transferencias.",
   "methodology": {
     "version": 1,
@@ -12,8 +12,8 @@
   "summary": {
     "total_evaluated": 1200,
     "investigar": 0,
-    "informativa": 1158,
-    "descartar": 42,
+    "informativa": 1159,
+    "descartar": 41,
     "verified_payouts": 0,
     "verified_income_usd": 0
   },
@@ -310,6 +310,54 @@
         "payment": false
       },
       "published_amount_usd": 10,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[Bug bounty] `transfer()` throws a raw TypeError instead of `InvalidCurrencyError` when `currency` is `null`, `undefined`, or a string",
+      "url": "https://github.com/paraspell/xcm-tools/issues/2746",
+      "source_created_at": "2026-12-02T02:16:23Z",
+      "first_seen_at": "2026-12-02T02:22:07.717Z",
+      "last_seen_at": "2026-12-02T02:22:07.717Z",
+      "status": "informativa",
+      "priority": 85,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[bounty] Package manifest parser splits TOML values at commas after escaped quotes",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/1447",
+      "source_created_at": "2026-12-02T01:08:29Z",
+      "first_seen_at": "2026-12-02T02:22:07.717Z",
+      "last_seen_at": "2026-12-02T02:22:07.717Z",
+      "status": "informativa",
+      "priority": 85,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
       "monetary_value_received": 0,
       "verified_payment": false
     },
@@ -1636,55 +1684,6 @@
     },
     {
       "source": "github",
-      "title": "Bounty award-xp: no idempotency, non-atomic claim, dead 404 branch",
-      "url": "https://github.com/TripSit/TripBot/issues/1298",
-      "source_created_at": "2026-11-08T20:22:13Z",
-      "first_seen_at": "2026-11-08T22:02:03.652Z",
-      "last_seen_at": "2026-11-08T22:02:03.652Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "🎯 Bounty Alert: 13 New Opportunityies found",
-      "url": "https://github.com/Rohank143/BountyScout/issues/82",
-      "source_created_at": "2026-11-08T20:59:35Z",
-      "first_seen_at": "2026-11-08T22:02:03.652Z",
-      "last_seen_at": "2026-11-08T22:02:03.652Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "Noticia o recopilación, no una oferta directa",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
       "title": "[bounty] stdlib.ranking tutorial",
       "url": "https://github.com/bad-antics/lateralus-lang/issues/1311",
       "source_created_at": "2026-11-30T06:23:03Z",
@@ -2647,29 +2646,6 @@
     },
     {
       "source": "github",
-      "title": "🎯 Frantic NEW bounty #97 ($10)",
-      "url": "https://github.com/doishy-doish/escrow-radar/issues/1",
-      "source_created_at": "2026-11-08T20:06:59Z",
-      "first_seen_at": "2026-11-08T22:02:03.652Z",
-      "last_seen_at": "2026-11-08T22:02:03.652Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 10,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
       "title": "[New] RedStone Settle Smart Contracts, API, Webapp — up to $50,000 (score 65/100)",
       "url": "https://github.com/onlyjepe/bounty-scout/issues/10",
       "source_created_at": "2026-11-27T19:55:58Z",
@@ -2845,6 +2821,30 @@
         "payment": false
       },
       "published_amount_usd": 2,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "bounty: check defect in PR #14 at .github/workflows/dependabot-automerge.yml:17",
+      "url": "https://github.com/Egoushka/handrail/issues/15",
+      "source_created_at": "2026-12-02T00:52:27Z",
+      "first_seen_at": "2026-12-02T02:22:07.717Z",
+      "last_seen_at": "2026-12-02T02:22:07.717Z",
+      "status": "informativa",
+      "priority": 73,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
       "monetary_value_received": 0,
       "verified_payment": false
     },
