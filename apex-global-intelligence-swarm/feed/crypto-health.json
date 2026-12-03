@@ -1,14 +1,14 @@
 {
   "schema": "apex-crypto-health-v1",
-  "generated_at": "2026-12-02T13:57:33.540Z",
-  "observed_at": "2026-12-02T13:57:30.606Z",
+  "generated_at": "2026-12-03T16:40:40.590Z",
+  "observed_at": "2026-12-03T16:40:38.598Z",
   "automation": "bounded scheduled public-source monitoring; not unrestricted browsing",
   "health": {
     "sources_configured": 24,
-    "sources_read": 13,
-    "sources_unavailable": 11,
+    "sources_read": 12,
+    "sources_unavailable": 12,
     "failure_types": {
-      "access_denied": 1,
+      "access_denied": 2,
       "upstream_error": 1,
       "network_failure": 5,
       "size_limit": 3,
@@ -35,6 +35,10 @@
       {
         "source": "okx-help",
         "reason": "network_failure"
+      },
+      {
+        "source": "uniswap-governance",
+        "reason": "access_denied"
       },
       {
         "source": "ethereum-grants",
@@ -65,19 +69,19 @@
     "native_classifier_confirmed": true
   },
   "triage": {
-    "announcements_seen": 35,
+    "announcements_seen": 31,
     "classified": {
       "security_blocked": 0,
-      "capital_or_trading": 3,
+      "capital_or_trading": 2,
       "historical_reference": 9,
       "work_or_security_review": 12,
       "project_grant_not_passive": 5,
       "gas_fee_and_conditions_review": 0,
-      "manual_participation": 3,
+      "manual_participation": 1,
       "informational_not_passive": 2,
-      "unverified_no_capital_evidence": 1
+      "unverified_no_capital_evidence": 0
     },
-    "research_candidates_without_obvious_capital_keywords": 1,
+    "research_candidates_without_obvious_capital_keywords": 0,
     "independently_verified_free_rewards": 0,
     "personally_eligible_verified": 0,
     "verified_received_rewards": 0,
