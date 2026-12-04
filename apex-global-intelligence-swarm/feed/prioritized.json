@@ -1,6 +1,6 @@
 {
   "schema": "apex-prioritized-v1",
-  "generated_at": "2026-12-03T07:13:13.471Z",
+  "generated_at": "2026-12-04T07:54:36.953Z",
   "declaration": "Investigación pública no vinculante. Un issue abierto o una recompensa anunciada NO garantizan elegibilidad, titularidad, pago ni disponibilidad presupuestal. Sin cobros ni transferencias.",
   "methodology": {
     "version": 1,
@@ -12,12 +12,35 @@
   "summary": {
     "total_evaluated": 1200,
     "investigar": 0,
-    "informativa": 1160,
-    "descartar": 40,
+    "informativa": 1162,
+    "descartar": 38,
     "verified_payouts": 0,
     "verified_income_usd": 0
   },
   "items": [
+    {
+      "source": "github",
+      "title": "[Maths Bounty] Classic custom sector shock reports a $500 gain for a $500 modeled loss",
+      "url": "https://github.com/Ayush441-python/AUREN/issues/591",
+      "source_created_at": "2026-12-04T06:10:56Z",
+      "first_seen_at": "2026-12-04T07:54:36.115Z",
+      "last_seen_at": "2026-12-04T07:54:36.115Z",
+      "status": "informativa",
+      "priority": 90,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 10000,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
     {
       "source": "github",
       "title": "[API Integration Bounty] AUREN Portfolio Risk Monitor — external agent with snapshot diffing ($25 USDC)",
@@ -1869,30 +1892,6 @@
     },
     {
       "source": "github",
-      "title": "Bounty-hunter window: layout",
-      "url": "https://github.com/ecarlste/x4-swi-bounty-hunter/issues/88",
-      "source_created_at": "2026-11-09T21:55:21Z",
-      "first_seen_at": "2026-11-09T22:19:44.326Z",
-      "last_seen_at": "2026-11-09T22:19:44.326Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
       "title": "[bounty] stdlib.science tutorial: temperature conversions",
       "url": "https://github.com/bad-antics/lateralus-lang/issues/1496",
       "source_created_at": "2026-12-03T03:59:27Z",
@@ -3058,6 +3057,56 @@
     },
     {
       "source": "github",
+      "title": "🎯 Bounty Alert: 9 New Opportunityies found",
+      "url": "https://github.com/Rohank143/BountyScout/issues/168",
+      "source_created_at": "2026-12-04T07:07:31Z",
+      "first_seen_at": "2026-12-04T07:54:36.115Z",
+      "last_seen_at": "2026-12-04T07:54:36.115Z",
+      "status": "informativa",
+      "priority": 73,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "Noticia o recopilación, no una oferta directa",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "🎯 Bounty Alert: 9 New Opportunityies found",
+      "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1826",
+      "source_created_at": "2026-12-04T07:04:52Z",
+      "first_seen_at": "2026-12-04T07:54:36.115Z",
+      "last_seen_at": "2026-12-04T07:54:36.115Z",
+      "status": "informativa",
+      "priority": 73,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "Noticia o recopilación, no una oferta directa",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
       "title": "[BOUNTY] Suggestion #1345",
       "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1449",
       "source_created_at": "2026-12-03T04:57:08Z",
@@ -3717,54 +3766,6 @@
       "source_created_at": "2026-11-28T16:07:36Z",
       "first_seen_at": "2026-11-28T19:59:38.386Z",
       "last_seen_at": "2026-11-28T19:59:38.386Z",
-      "status": "informativa",
-      "priority": 73,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[Piracy][Bounty] Non-lethal surrender (ransom/jettison) of Carver Illyx spawns a duplicate lineage successor while the original escapes across a gate",
-      "url": "https://github.com/barryrwilson/Rimward/issues/380",
-      "source_created_at": "2026-11-28T05:36:17Z",
-      "first_seen_at": "2026-11-28T07:45:31.104Z",
-      "last_seen_at": "2026-11-28T07:45:31.104Z",
-      "status": "informativa",
-      "priority": 73,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[bounty] stdlib.simhash tutorial",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/1162",
-      "source_created_at": "2026-11-28T05:32:54Z",
-      "first_seen_at": "2026-11-28T07:45:31.104Z",
-      "last_seen_at": "2026-11-28T07:45:31.104Z",
       "status": "informativa",
       "priority": 73,
       "reasons": [
