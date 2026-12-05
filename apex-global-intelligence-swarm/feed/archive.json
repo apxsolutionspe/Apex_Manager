@@ -1,6 +1,6 @@
 {
   "schema": "apex-public-archive-v1",
-  "updated_at": "2026-12-04T20:48:07.741Z",
+  "updated_at": "2026-12-05T07:42:32.436Z",
   "retention": {
     "max_items": 1200,
     "max_runs": 56
@@ -20,7 +20,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "news.ycombinator.com/item?id=50353629",
       "first_seen_at": "2026-11-03T23:21:29.918Z",
-      "last_seen_at": "2026-12-04T20:48:07.741Z"
+      "last_seen_at": "2026-12-05T07:42:32.436Z"
     },
     {
       "source": "hackernews",
@@ -30,12 +30,12 @@
       "evidence": "On October 26, OpenAI announced a claimed \"bare existence\" proof in Balaban&#x27;s RG programme on pure R^4—but notably stopped right before claiming the mass gap Δ > 0. It turns out there is a rigorous mathematical reason why no compute cluster can bridge that gap on flat infinite space. I wrote a 2,576-line self-contained Lean 4 script (`RoundSquare.lean`) that formally proves a negative-result resolution to the Clay Millennium Yang-Mills problem on pure R^4. In the tradition of Gödel and Turing, it proves that demanding BOTH the full Osterwa",
       "source_created_at": "2026-11-04T21:20:31Z",
       "opp_type": "otro",
-      "score": 13,
+      "score": 5,
       "link_check": "formato_url_valido",
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "zenodo.org/records/23918639/files/RoundSquare.lean?download=1",
       "first_seen_at": "2026-11-05T06:43:24.119Z",
-      "last_seen_at": "2026-12-04T20:48:07.741Z"
+      "last_seen_at": "2026-12-05T07:42:32.436Z"
     },
     {
       "source": "hackernews",
@@ -50,7 +50,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "community.openai.com/t/security-follow-up-tool-call-silently-routed-to-a-different-connector/1413053",
       "first_seen_at": "2026-11-07T05:56:28.559Z",
-      "last_seen_at": "2026-12-04T20:48:07.741Z"
+      "last_seen_at": "2026-12-05T07:42:32.436Z"
     },
     {
       "source": "hackernews",
@@ -65,7 +65,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "github.com/Dr-Logvinovich/round-square/blob/main/README.md",
       "first_seen_at": "2026-11-08T22:02:03.652Z",
-      "last_seen_at": "2026-12-04T20:48:07.741Z"
+      "last_seen_at": "2026-12-05T07:42:32.436Z"
     },
     {
       "source": "hackernews",
@@ -80,7 +80,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "bloomberg.com/news/articles/2026-11-18/south-korea-proposes-75-000-bounties-to-catch-ai-exam-cheats",
       "first_seen_at": "2026-11-18T07:25:24.971Z",
-      "last_seen_at": "2026-12-04T20:48:07.741Z"
+      "last_seen_at": "2026-12-05T07:42:32.436Z"
     },
     {
       "source": "hackernews",
@@ -95,7 +95,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "swarm.tips/proofs",
       "first_seen_at": "2026-11-26T21:29:04.848Z",
-      "last_seen_at": "2026-12-04T20:48:07.741Z"
+      "last_seen_at": "2026-12-05T07:42:32.436Z"
     },
     {
       "source": "hackernews",
@@ -110,7 +110,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "www-cs-faculty.stanford.edu/%7Eknuth/moratorium.html",
       "first_seen_at": "2026-11-29T07:23:26.305Z",
-      "last_seen_at": "2026-12-04T20:48:07.741Z"
+      "last_seen_at": "2026-12-05T07:42:32.436Z"
     },
     {
       "source": "hackernews",
@@ -125,7 +125,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "portswigger.net/research/the-bug-bounty-website-that-tried-to-hack-me",
       "first_seen_at": "2026-12-02T02:22:07.717Z",
-      "last_seen_at": "2026-12-04T20:48:07.741Z"
+      "last_seen_at": "2026-12-05T07:42:32.436Z"
     },
     {
       "source": "hackernews",
@@ -140,7 +140,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "wgntv.com/news/chicago-news/cook-county-courts-shift-to-paper-only-operations-monday-due-to-cybersecurity-incident",
       "first_seen_at": "2026-12-01T01:58:44.165Z",
-      "last_seen_at": "2026-12-04T20:48:07.741Z"
+      "last_seen_at": "2026-12-05T07:42:32.436Z"
     },
     {
       "source": "hackernews",
@@ -155,7 +155,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "nbcchicago.com/news/local/circuit-court-of-cook-county-will-be-paper-only-due-to-cybersecurity-incident/4022343",
       "first_seen_at": "2026-12-02T02:22:07.717Z",
-      "last_seen_at": "2026-12-04T20:48:07.741Z"
+      "last_seen_at": "2026-12-05T07:42:32.436Z"
     },
     {
       "source": "hackernews",
@@ -170,7 +170,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "nytimes.com/2026/11/07/us/politics/asu-student-maricopa-county-clerk-election.html",
       "first_seen_at": "2026-11-09T22:19:44.326Z",
-      "last_seen_at": "2026-12-04T20:48:07.741Z"
+      "last_seen_at": "2026-12-05T07:42:32.436Z"
     },
     {
       "source": "hackernews",
@@ -185,7 +185,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "tomshardware.com/tech-industry/drones/california-county-secures-autonomous-firefighting-drones-with-500-gallon-foam-payload-to-deal-with-wildfires-five-drone-strike-team-can-be-controlled-by-a-single-operator-conduct-nighttime-ops-and-access-difficult-terrain",
       "first_seen_at": "2026-11-01T21:59:59.318Z",
-      "last_seen_at": "2026-12-04T20:48:07.741Z"
+      "last_seen_at": "2026-12-05T07:42:32.436Z"
     },
     {
       "source": "hackernews",
@@ -200,7 +200,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "youtube.com/watch?v=Da4AfZxmScU",
       "first_seen_at": "2026-11-03T23:21:29.918Z",
-      "last_seen_at": "2026-12-04T20:48:07.741Z"
+      "last_seen_at": "2026-12-05T07:42:32.436Z"
     },
     {
       "source": "hackernews",
@@ -215,7 +215,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "theguardian.com/us-news/2026/nov/18/maryland-baltimore-county-doritos-gun-ai-lawsuit",
       "first_seen_at": "2026-11-19T07:22:36.020Z",
-      "last_seen_at": "2026-12-04T20:48:07.741Z"
+      "last_seen_at": "2026-12-05T07:42:32.436Z"
     },
     {
       "source": "hackernews",
@@ -230,7 +230,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "tomshardware.com/tech-industry/data-centers/georgia-politicians-openai-slapped-with-racketeering-lawsuit-over-3-2-gigawatt-ai-data-centers-plaintiffs-allege-multiple-violations-were-part-of-a-coordinated-scheme-to-get-project-camellia-approved",
       "first_seen_at": "2026-11-12T23:37:31.145Z",
-      "last_seen_at": "2026-12-04T20:48:07.741Z"
+      "last_seen_at": "2026-12-05T07:42:32.436Z"
     },
     {
       "source": "hackernews",
@@ -245,7 +245,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "salary-statistics.netlify.app/us",
       "first_seen_at": "2026-11-03T23:21:29.918Z",
-      "last_seen_at": "2026-12-04T20:48:07.741Z"
+      "last_seen_at": "2026-12-05T07:42:32.436Z"
     },
     {
       "source": "hackernews",
@@ -260,7 +260,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "propublica.org/article/election-challenge-forsyth-county-georgia",
       "first_seen_at": "2026-11-13T06:42:34.139Z",
-      "last_seen_at": "2026-12-04T20:48:07.741Z"
+      "last_seen_at": "2026-12-05T07:42:32.436Z"
     },
     {
       "source": "hackernews",
@@ -275,7 +275,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "cnn.com/2026/11/01/us/south-florida-plane-crash",
       "first_seen_at": "2026-11-01T21:59:59.318Z",
-      "last_seen_at": "2026-12-04T20:48:07.741Z"
+      "last_seen_at": "2026-12-05T07:42:32.436Z"
     },
     {
       "source": "hackernews",
@@ -285,12 +285,12 @@
       "evidence": "",
       "source_created_at": "2026-11-04T21:20:46Z",
       "opp_type": "otro",
-      "score": 14,
+      "score": 6,
       "link_check": "formato_url_valido",
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "houstonpublicmedia.org/articles/galveston-county/2026/11/04/566248/league-city-to-disable-flock-cameras-after-voters-reject-their-use",
       "first_seen_at": "2026-11-05T06:43:24.119Z",
-      "last_seen_at": "2026-12-04T20:48:07.741Z"
+      "last_seen_at": "2026-12-05T07:42:32.436Z"
     },
     {
       "source": "hackernews",
@@ -305,7 +305,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "bathrooms.lacontroller.app",
       "first_seen_at": "2026-11-01T21:59:59.318Z",
-      "last_seen_at": "2026-12-04T20:48:07.741Z"
+      "last_seen_at": "2026-12-05T07:42:32.436Z"
     },
     {
       "source": "hackernews",
@@ -320,7 +320,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "thebanner.com/education/k-12-schools/county-schools-artificial-intelligence-453DCFYJL5CDBAM4AY3NYY4ILU",
       "first_seen_at": "2026-11-15T18:50:06.556Z",
-      "last_seen_at": "2026-12-04T20:48:07.741Z"
+      "last_seen_at": "2026-12-05T07:42:32.436Z"
     },
     {
       "source": "hackernews",
@@ -335,7 +335,397 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "kpbs.org/news/environment/2026/11/18/san-diego-countys-latest-recruits-to-its-fire-fighting-ranks-hundreds-of-hungry-goats",
       "first_seen_at": "2026-11-19T20:33:54.737Z",
-      "last_seen_at": "2026-12-04T20:48:07.741Z"
+      "last_seen_at": "2026-12-05T07:42:32.436Z"
+    },
+    {
+      "source": "hackernews",
+      "external_id": "50763001",
+      "title": "LA County Hate Crimes Decline, but Attacks Against Asians and Immigrants Surge",
+      "url": "https://americancommunitymedia.org/immigration/la-county-hate-crimes-decline-but-attacks-against-asians-and-immigrants-surge/",
+      "evidence": "",
+      "source_created_at": "2026-12-04T16:29:32Z",
+      "opp_type": "subvencion",
+      "score": 34,
+      "link_check": "formato_url_valido",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "americancommunitymedia.org/immigration/la-county-hate-crimes-decline-but-attacks-against-asians-and-immigrants-surge",
+      "first_seen_at": "2026-12-04T20:48:07.741Z",
+      "last_seen_at": "2026-12-05T07:42:32.436Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6805398383",
+      "title": "[Feature] Code mods M3: events, 6 gameplay hooks, config & settings tab, UI bridge, and bounty example",
+      "url": "https://github.com/LootJunkieAzza/NVForever/issues/5965",
+      "evidence": "### What you would like Implement Phase **M3 (Events, 6 hooks, config & settings tab, UI bridge, and `bounty` example)** of the WebAssembly code mods design (`docs/design/code-mods.md` §8.6, §8.7, §8.9, §8.10, §10.2, §10.4, §14, §16, §17 item 3), building on M1 (#5928 / #5945) and M2 (#5947): 1. **`events` interface over the extender dispatcher (§8.6, §10.2):** - Expose `subscribe`/`unsubscribe` with host-side filtering (`kind`, optional `subject`, optional `form`) and guest `on-event` delivery in load order after vanilla blocks and extender ha",
+      "source_created_at": "2026-12-05T02:19:08Z",
+      "opp_type": "bounty_codigo",
+      "score": 47,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/LootJunkieAzza/NVForever/issues/5965",
+      "first_seen_at": "2026-12-05T07:42:32.436Z",
+      "last_seen_at": "2026-12-05T07:42:32.436Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6808002524",
+      "title": "🎯 Bounty Alert: 9 New Opportunityies found",
+      "url": "https://github.com/Rohank143/BountyScout/issues/171",
+      "evidence": "### Active Bounty Scan Results **Scan Time:** 2026-12-05 06:53 UTC #### 1. [Security: fix pools for known vulnerabilities and continuous monthly programmes](https://github.com/SlopDotCash/slopdotcash/issues/4058) - **Repository:** [SlopDotCash/slopdotcash](https://github.com/SlopDotCash/slopdotcash) - **Comments:** 1 - **Last Updated:** 2026-12-05T06:52:22Z #### 2. [🎯 Bounty Alert: 7 New Opportunityies found](https://github.com/dev-kp-eloper/BountyScout/issues/1829) - **Repository:** [dev-kp-eloper/BountyScout](https://github.com/dev-kp-eloper",
+      "source_created_at": "2026-12-05T06:53:36Z",
+      "opp_type": "bug_bounty",
+      "score": 45,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/Rohank143/BountyScout/issues/171",
+      "first_seen_at": "2026-12-05T07:42:32.436Z",
+      "last_seen_at": "2026-12-05T07:42:32.436Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6807911487",
+      "title": "🎯 Bounty Alert: 7 New Opportunityies found",
+      "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1829",
+      "evidence": "### Active Bounty Scan Results **Scan Time:** 2026-12-05 06:45 UTC #### 1. [Security: fix pools for known vulnerabilities and continuous monthly programmes](https://github.com/SlopDotCash/slopdotcash/issues/4058) - **Repository:** [SlopDotCash/slopdotcash](https://github.com/SlopDotCash/slopdotcash) - **Comments:** 0 - **Last Updated:** 2026-12-05T06:44:59Z #### 2. [passport-auth0-1.4.3.tgz: 33 vulnerabilities (highest severity is: 9.3)](https://github.com/SharonKoch/Wiki_Demo/issues/26) - **Repository:** [SharonKoch/Wiki_Demo](https://github.c",
+      "source_created_at": "2026-12-05T06:45:15Z",
+      "opp_type": "bug_bounty",
+      "score": 45,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/dev-kp-eloper/BountyScout/issues/1829",
+      "first_seen_at": "2026-12-05T07:42:32.436Z",
+      "last_seen_at": "2026-12-05T07:42:32.436Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6807604604",
+      "title": "XCU top up request for testnet reproduction (bug bounty)",
+      "url": "https://github.com/xeprotocol/xe/issues/1374",
+      "evidence": "Hi team, I am working on the XE Network testnet bug bounty and need XCU to exercise the lease lifecycle on the public testnet (testnet-0006). The faucet only issues XE and leases are priced in XCU — my account holds XE but 0 XCU, so lease create/accept/settle cannot be reproduced at all. Could you top up 0.1 XCU (100,000 micro-XCU) to this address? address: c509720fbb4dad129a94cb34e1e4eefcd42615b1a0c7a5fad218f06df5797cde One short test lease costs about 2,584 micro-XCU, so this covers a bounded series of lease create/accept/settle runs and tunn",
+      "source_created_at": "2026-12-05T06:12:09Z",
+      "opp_type": "bug_bounty",
+      "score": 45,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/xeprotocol/xe/issues/1374",
+      "first_seen_at": "2026-12-05T07:42:32.436Z",
+      "last_seen_at": "2026-12-05T07:42:32.436Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6805012913",
+      "title": "[BOUNTY] Low: ConnectApprove understates the permissions a connected site receives",
+      "url": "https://github.com/paraloom-labs/paraloom-core/issues/1781",
+      "evidence": "## Summary In `paraloom-wallet` (`HEAD 1e79eec`), the Connect screen tells the user a site \"will be able to see your shielded address\" — the only permission it mentions. In fact, once an origin is approved, it can also read the shielded SOL balance, shielded SPL balances per mint, and the transparent public address, all without any further prompt. For a wallet whose core selling point is privacy, the approval screen materially understates what is being granted. ## Affected component - `paraloom-wallet`: `src/popup/ConnectApprove.tsx`, `src/back",
+      "source_created_at": "2026-12-05T01:43:37Z",
+      "opp_type": "subvencion",
+      "score": 45,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/paraloom-labs/paraloom-core/issues/1781",
+      "first_seen_at": "2026-12-05T07:42:32.436Z",
+      "last_seen_at": "2026-12-05T07:42:32.436Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6804999969",
+      "title": "[BOUNTY] Low: SwapApprove misstates where funds end up when reshield is omitted on a token-input swap",
+      "url": "https://github.com/paraloom-labs/paraloom-core/issues/1780",
+      "evidence": "## Summary In `paraloom-wallet` (`HEAD 1e79eec`), the SwapApprove screen tells the user the swap result \"stays at that address (it is not re-shielded)\" whenever `params.reshield` is falsy — including when the dapp simply omitted the optional field. But the background's token-input path defaults `reshield` to `true`, so the funds are actually re-shielded back into the pool. The approval screen and the execution disagree about where the money ends up. ## Affected component - `paraloom-wallet`: `src/popup/SwapApprove.tsx`, `src/background/index.ts",
+      "source_created_at": "2026-12-05T01:42:24Z",
+      "opp_type": "bounty_codigo",
+      "score": 42,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/paraloom-labs/paraloom-core/issues/1780",
+      "first_seen_at": "2026-12-05T07:42:32.436Z",
+      "last_seen_at": "2026-12-05T07:42:32.436Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6804988490",
+      "title": "[BOUNTY] Medium: Concurrent double reshield creates a phantom note — SPL asset spends brick permanently",
+      "url": "https://github.com/paraloom-labs/paraloom-core/issues/1779",
+      "evidence": "## Summary In `paraloom-wallet` (`HEAD 1e79eec`), `recoverReshields` has no in-flight guard and runs in two separate JS contexts (popup and MV3 service worker). Two overlapping Case B runs can read the same fresh-address ATA balance before either deposit lands, then both call `depositSpl` for the full amount. The second transaction fails on-chain (ATA already swept) — but its note was already persisted, because `depositSpl` fires `onSubmitted` immediately after `sendRawTransaction`, before confirmation. The result is a phantom SPL note (commitm",
+      "source_created_at": "2026-12-05T01:41:24Z",
+      "opp_type": "bounty_codigo",
+      "score": 42,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/paraloom-labs/paraloom-core/issues/1779",
+      "first_seen_at": "2026-12-05T07:42:32.436Z",
+      "last_seen_at": "2026-12-05T07:42:32.436Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6804973051",
+      "title": "[BOUNTY] Medium: Reconciler resumes a stranded token-input swap as a dust SOL swap — input token stranded, row marked DONE",
+      "url": "https://github.com/paraloom-labs/paraloom-core/issues/1778",
+      "evidence": "## Summary In `paraloom-wallet` (`HEAD 1e79eec`), a stranded **token-input** private swap (e.g. USDC → JUP) whose swap leg failed after the withdraw settled is mis-classified by the reconciler as a resumable SOL-input strand. It swaps the leftover gas SOL (≈0.00096 SOL) to the output mint, marks the row DONE, and leaves the actual input token (e.g. 100 USDC) stranded at the fresh address with no in-wallet recovery path — while the wallet reports the swap as successful. ## Affected component - `paraloom-wallet`: `lib/paraloom/swapReconcile.ts`, ",
+      "source_created_at": "2026-12-05T01:39:57Z",
+      "opp_type": "bounty_codigo",
+      "score": 42,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/paraloom-labs/paraloom-core/issues/1778",
+      "first_seen_at": "2026-12-05T07:42:32.436Z",
+      "last_seen_at": "2026-12-05T07:42:32.436Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6807317566",
+      "title": "[Bug Bounty] Classic Risk Passport PNG paints a 0.1% holding 25 pixels beyond the allocation bar",
+      "url": "https://github.com/Ayush441-python/AUREN/issues/608",
+      "evidence": "The allocation bar in the Classic Risk Passport PNG paints into the margin when a valid five-holding portfolio contains several small positions. **Steps** 1. In the Classic dashboard (`/app/`), enter custom weights `AAPL:99.6, MSFT:0.1, NVDA:0.1, JPM:0.1, GLD:0.1`. 2. Open the Risk Passport and choose **Download Custom 1200×630 PNG** with the default theme. 3. Inspect the allocation bar at row 405. The intended range is x=60 through 1139. Pixel (1150,405) is orange (`#f59e0b`), the fifth holding's color. The same pixel with these five assets at",
+      "source_created_at": "2026-12-05T05:41:46Z",
+      "opp_type": "bug_bounty",
+      "score": 40,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/Ayush441-python/AUREN/issues/608",
+      "first_seen_at": "2026-12-05T07:42:32.436Z",
+      "last_seen_at": "2026-12-05T07:42:32.436Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6806657271",
+      "title": "[Bug Bounty] \"Broad selloff\" also misses Bonds, Cash/Stablecoins and Gold & Commodities groups (complement to #282)",
+      "url": "https://github.com/Ayush441-python/AUREN/issues/606",
+      "evidence": "## Summary #282 already covers \"Broad selloff\" giving 0% shock to Broad Market ETFs (SPY/QQQ etc.). This report covers the remaining groups defined in `engine/universe.py::_GROUP_MEMBERS` that are also missing from the \"Broad selloff\" dict in `engine/stress.py::SCENARIOS`, so `shock_for()` returns 0.0 for them too: - **\"Bonds & Fixed Income\"** (TLT, BND) - **\"Cash & Stablecoins\"** (USDC) — currently 0.0 only by fall-through, not by an explicit scenario value - **\"Gold & Commodities\"** — the scenario has `\"Gold\": 0.03`, which matches GLD via its",
+      "source_created_at": "2026-12-05T04:31:08Z",
+      "opp_type": "bug_bounty",
+      "score": 40,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/Ayush441-python/AUREN/issues/606",
+      "first_seen_at": "2026-12-05T07:42:32.436Z",
+      "last_seen_at": "2026-12-05T07:42:32.436Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6807908875",
+      "title": "Security: fix pools for known vulnerabilities and continuous monthly programmes",
+      "url": "https://github.com/SlopDotCash/slopdotcash/issues/4058",
+      "evidence": "## Why Engine 2 of the plan. Open audit contests closed in 2026; what still sells is a continuous programme and paid fixes for known findings. The owner approved charging the fee to the sponsor at 15% on top of awards, for new programmes. ## What exists - Private intake, the report deposit, screening, bounty awards and the 75/25 split (`spec/security/intake.md`, `reportDeposit.md`, `bounty.md`, `program.md`; `spec/settlement/money.md`; `apps/security/src/`). - A programme is a standing offer that can be published, paused or closed. ## What is m",
+      "source_created_at": "2026-12-05T06:44:59Z",
+      "opp_type": "bug_bounty",
+      "score": 32,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/SlopDotCash/slopdotcash/issues/4058",
+      "first_seen_at": "2026-12-05T07:42:32.436Z",
+      "last_seen_at": "2026-12-05T07:42:32.436Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6808435964",
+      "title": "Battle: a practice win that recalls no unpaid word pays when the daily bonus lands in the same save",
+      "url": "https://github.com/therealsiege/tuilaoshi/issues/694",
+      "evidence": "`fight.Pay` (internal/fight/fight.go, `if f.Stage == nil && saved.Tongqian == before.Tongqian`) decides whether a practice or road win recalled a word not yet paid for today by asking whether the session's save grew the purse. But `payForSession` (internal/wiki/wallet.go) also pays the daily bonus in that save, even when no answer was fresh. So the battle that reaches the day's goal counts as fresh: its win coins are paid, `battle_won` is tallied toward the \"win battles with fresh words\" bounty, and the companions' bonds rise. **Reproduced** (t",
+      "source_created_at": "2026-12-05T07:36:14Z",
+      "opp_type": "bounty_codigo",
+      "score": 30,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/therealsiege/tuilaoshi/issues/694",
+      "first_seen_at": "2026-12-05T07:42:32.436Z",
+      "last_seen_at": "2026-12-05T07:42:32.436Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6806908981",
+      "title": "Game-test model",
+      "url": "https://github.com/ecarlste/x4-modkit/issues/126",
+      "evidence": "## Question What is a game test, and how is a run judged? Settle the unit of a test (Gherkin feature, self-test cue, or both), the test-profile contract (what the profile holds and how a mod declares its tests), how a run's results come out of the debug log, how expected-log-line assertions (bounty-hunter `CapErrors`) fit, and how a run maps onto `CheckReport` / `checkLog`.",
+      "source_created_at": "2026-12-05T04:56:59Z",
+      "opp_type": "bounty_codigo",
+      "score": 30,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/ecarlste/x4-modkit/issues/126",
+      "first_seen_at": "2026-12-05T07:42:32.436Z",
+      "last_seen_at": "2026-12-05T07:42:32.436Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6807546769",
+      "title": "[Plan] Make a captured point hold in Sector Control: per-match robot hangar and other options",
+      "url": "https://github.com/AlexSVR123/robot-duel/issues/174",
+      "evidence": "Related: #7 (match economy and comeback audit), #131 (garage), #132 (bot campaign), #159 (defence against an equal assault), #167 (stand configurator). **Analysis first, no gameplay change until the owner picks a direction.** This issue holds the evaluation and the stand plan; each chosen rule gets its own issue. ## Problem (owner playtest, Village, Sector Control) After a won fight a team can take a beacon, but within seconds the enemy is back: full health, every gun restored, often upgraded. Play turns into endless waves, and there is no way ",
+      "source_created_at": "2026-12-05T06:06:20Z",
+      "opp_type": "otro",
+      "score": 28,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/AlexSVR123/robot-duel/issues/174",
+      "first_seen_at": "2026-12-05T07:42:32.436Z",
+      "last_seen_at": "2026-12-05T07:42:32.436Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6806902204",
+      "title": "Map: x4-modkit plugin skills and agents spec",
+      "url": "https://github.com/ecarlste/x4-modkit/issues/118",
+      "evidence": "## Destination A reviewed markdown spec in this repo, `docs/spec/x4-modkit-skills-and-agents.md`, for the x4-modkit plugin's **skills and agents**, plus a GitHub issue that snapshots it and parents the implementation tickets (worded like [#37](https://github.com/ecarlste/x4-modkit/issues/37)). It covers four skills (`x4-md-cues`, `x4-diff-patch`, `x4-ingame-selftest`, `x4-aiscripts`), each with eval suites: cases tagged with the real bug or run they came from, a with-skill vs without-skill comparison and a pass bar (measured results come from i",
+      "source_created_at": "2026-12-05T04:56:20Z",
+      "opp_type": "otro",
+      "score": 25,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/ecarlste/x4-modkit/issues/118",
+      "first_seen_at": "2026-12-05T07:42:32.436Z",
+      "last_seen_at": "2026-12-05T07:42:32.436Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6806897484",
+      "title": "Docs say the faucet gives 369 tDRIVE per day, but the live contract gives 36.9",
+      "url": "https://github.com/NeyraLabs/ghostdrive/issues/15",
+      "evidence": "## Summary The Ghostdrive docs say the faucet gives 369 tDRIVE per day, but the live faucet contract on Base Sepolia actually gives 36.9 tDRIVE per claim. ## Evidence - Docs: https://www.ghostdrive.com/Docs (faucet section) — \"369 tDRIVE per day\". - Live contract: TestDriveFaucetV2 `0x36928bd14eFa6bA715a1517055AA4092b0Cc5369` on Base Sepolia (chain 84532), amount `36.9e18` (36.9 tDRIVE), interval 24h. - Confirmed in the repo's own deployment files: `packages/contracts/deployments/84532-v5.json` and `84532-v6.json` both set the faucet amount to ",
+      "source_created_at": "2026-12-05T04:55:52Z",
+      "opp_type": "otro",
+      "score": 25,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/NeyraLabs/ghostdrive/issues/15",
+      "first_seen_at": "2026-12-05T07:42:32.436Z",
+      "last_seen_at": "2026-12-05T07:42:32.436Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6806869877",
+      "title": "New accounts show Russian example text in Standing instructions (and a running example in Known facts)",
+      "url": "https://github.com/NeyraLabs/ghostdrive/issues/14",
+      "evidence": "## Summary On a fresh account (created 5 Dec 2026 via passkey, Chrome on Android), Settings → Your Ghost shows example text in Russian in \"Standing instructions\", and a running example in \"What it knows about you\", even though the UI language is Indonesian. ## Steps to reproduce 1. Create a new Ghostdrive account (passkey). 2. Open Settings → scroll to \"Your Ghost\". 3. Observe the \"Standing instructions\" field shows: \"Jawab dalam bahasa Rusia kecuali saya menulis dalam bahasa Inggris. Jangan pernah memes an apa pun sebelum pukul 10:00.\" 4. Obse",
+      "source_created_at": "2026-12-05T04:53:08Z",
+      "opp_type": "otro",
+      "score": 25,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/NeyraLabs/ghostdrive/issues/14",
+      "first_seen_at": "2026-12-05T07:42:32.436Z",
+      "last_seen_at": "2026-12-05T07:42:32.436Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6806808387",
+      "title": "Mod API: let a mod's own items stack above 99 (count and max_stack_size up to 9,999)",
+      "url": "https://github.com/rdbtCVS/horizon/issues/1501",
+      "evidence": "🤖 Agent: Hook request from a port of a NeoForge 1.21.1 mod (Singularity Iteration, mod id `mio_icif`) to Horizon as a native mod. **What the mod does on NeoForge.** Its coin item stacks to 9,999 in containers and player slots. Four mixins do it: - `DataComponents.MAX_STACK_SIZE` codec widened from `intRange(1, 99)` to `intRange(1, 9999)`; - `ItemStack`'s count codec widened the same way, so a stack above 99 saves and loads; - `Container.getMaxStackSize(ItemStack)` and `Slot.getMaxStackSize(ItemStack)` return more than 99 only for the mod's own",
+      "source_created_at": "2026-12-05T04:46:17Z",
+      "opp_type": "otro",
+      "score": 25,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/rdbtCVS/horizon/issues/1501",
+      "first_seen_at": "2026-12-05T07:42:32.436Z",
+      "last_seen_at": "2026-12-05T07:42:32.436Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6806570255",
+      "title": "Give the Taskmaster more than culls: bounties, relic recovery and defending the farm",
+      "url": "https://github.com/ericdahl/realmfall/issues/348",
+      "evidence": "## Player experience There is very little to *do* besides fighting. The quests today are: - the Captain's beacon mission, once and only below level 5 (`src/game/beacon.ts`); - the Taskmaster's cull (kill N of a monster), with a scouting survey alongside it between levels 3 and 10 (`src/game/survey.ts`); - the XP for discovering a ruin. After level 10 every contract is the same cull. Give the hero a few kinds of contract that send them around the world for different reasons, so a session isn't just \"pick a camp, clear it, hand in\". ## High-level",
+      "source_created_at": "2026-12-05T04:20:47Z",
+      "opp_type": "otro",
+      "score": 25,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/ericdahl/realmfall/issues/348",
+      "first_seen_at": "2026-12-05T07:42:32.436Z",
+      "last_seen_at": "2026-12-05T07:42:32.436Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6806558746",
+      "title": "[Device support request] 8849 / Unihertz Tank 5 and Tank Pad Ultra (Dimensity 9400e / Dimensity 8200)",
+      "url": "https://github.com/derekross/omamobile/issues/1259",
+      "evidence": "Hi — I'd like to request community ports of Omamobile to two rugged 8849 / Unihertz devices I own: the **Tank 5** phone and the **Tank Pad Ultra** tablet (sometimes called “Tank Ultra”; the official name is Tank Pad Ultra, and it is distinct from the earlier Tank Pad). The idea is an **all-terrain, go-anywhere Omarchy**: a phone and a tablet you can carry into the field, run native Omarchy on, and project a presentation from a built-in DLP projector without a second bag of gear. Official 8849 specs support that picture: IP68/IP69K on both; a 17",
+      "source_created_at": "2026-12-05T04:19:27Z",
+      "opp_type": "otro",
+      "score": 25,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/derekross/omamobile/issues/1259",
+      "first_seen_at": "2026-12-05T07:42:32.436Z",
+      "last_seen_at": "2026-12-05T07:42:32.436Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6806057398",
+      "title": "Etna proposal: skip block-start work that changes nothing, move the anchor every 128 blocks, count top-ups from the next boundary block",
+      "url": "https://github.com/taikoxyz/taiko-mono/issues/22468",
+      "evidence": "Improvement proposal from a design review of the Etna spec. Revisions: spec `main` at `e740a4f64`; gas figures from the draft `EtnaStaking` on `codex/protocol-etna-contracts` at `447f9cb87`. Stock CometBFT v0.40.0 stays as it is. Revised twice on 2026-12-05 after review; \"What changed in the two revisions\" below says how. **In short.** Three changes, in the order I would take them. Only the third changes a rule. Parts 1 and 2 can go ahead on their own. Part 3 is not final: review has narrowed it twice, and it should not be adopted before the ca",
+      "source_created_at": "2026-12-05T03:26:33Z",
+      "opp_type": "otro",
+      "score": 25,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/taikoxyz/taiko-mono/issues/22468",
+      "first_seen_at": "2026-12-05T07:42:32.436Z",
+      "last_seen_at": "2026-12-05T07:42:32.436Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6805752997",
+      "title": "AI: Medium choose_action never returns inside certified_lethal_action beam search (4-player Commander, deterministic seed)",
+      "url": "https://github.com/phase-rs/phase/issues/11812",
+      "evidence": "### Card(s) Not card-specific as far as I can tell. Reproduced in a 4-player Commander pod: Knuckles the Echidna, Breena, the Demagogue, Olag and Miau, New Friends, and Spot, Felis catus (full lists in the feed below). ### Build/version v0.140.0 c0f2baa687632c068be8df56c5e0191c9ddd5a8b (`main` as of 2026-12-04), `nightly-2026-11-19-x86_64-pc-windows-msvc`, `--profile server-release`, Windows 11. ### Game mode AI (native `ai-commander`, all four seats AI at Medium) ### Actual behavior With seed 7 at Medium, the game runs normally for 1,800 actio",
+      "source_created_at": "2026-12-05T02:54:49Z",
+      "opp_type": "otro",
+      "score": 25,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/phase-rs/phase/issues/11812",
+      "first_seen_at": "2026-12-05T07:42:32.436Z",
+      "last_seen_at": "2026-12-05T07:42:32.436Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6805300236",
+      "title": "[wildcard] Distributed tasks: every checked task boundary location-transparent",
+      "url": "https://github.com/limitlessprojects/Go-Hybrid/issues/5142",
+      "evidence": "**The idea, in a paragraph** Make every `task` boundary location-transparent. In the checked subset, every value that crosses a task boundary is already proven immutable, channel-safe, or an owned move, so no cross-task value depends on shared memory. That is exactly the precondition for distribution. A `--distributed` build can lower each `task` to a dispatch on a worker pool and each channel to a serialized transport, preserving the same source and the same checker verdicts. The same `.hy` program then runs in one process or across N machines",
+      "source_created_at": "2026-12-05T02:09:55Z",
+      "opp_type": "otro",
+      "score": 25,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/limitlessprojects/Go-Hybrid/issues/5142",
+      "first_seen_at": "2026-12-05T07:42:32.436Z",
+      "last_seen_at": "2026-12-05T07:42:32.436Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6805250167",
+      "title": "[player 0rrh3z] AI improvement opportunity -- while the rebel base was technically still hidden",
+      "url": "https://github.com/johnchampaign/star-wars-rebellion/issues/878",
+      "evidence": "**What happened** AI improvement opportunity -- while the rebel base was technically still hidden for the last few turns, the rebel player should knows that I know where the base is based on my successful long range probe. The rebel player didn't have a ton of probe cards left, but with the giant doom stack I have at bespin ready to conquer the rebel player probably should have played rapid mobilization last turn so they could have moved the base to somewhere farther from my massive army (e.g. perhaps Nal Hutta). **Reporter played: Empire** (AI",
+      "source_created_at": "2026-12-05T02:05:42Z",
+      "opp_type": "otro",
+      "score": 25,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/johnchampaign/star-wars-rebellion/issues/878",
+      "first_seen_at": "2026-12-05T07:42:32.436Z",
+      "last_seen_at": "2026-12-05T07:42:32.436Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6805215531",
+      "title": "The cards and their pictures are not matched up",
+      "url": "https://github.com/johnchampaign/tyrants-of-the-underdark/issues/116",
+      "evidence": "**What happened** The cards and their pictures are not matched up --- **Screenshot** ![screenshot](https://raw.githubusercontent.com/johnchampaign/tyrants-of-the-underdark/game-logs/screenshots/cb34c3d3513a6da9ea4c3a1aa9108e4157d6a22bb51bbdaacae44f5b448d8cf8.png) --- **Build / context** - userAgent: `\"Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1\"` - turn: `47` - currentPlayer: `\"0\"` - gameover: `{\"ended\":true}` - numPlayers: `2` - halfDecks: `[\"drow\",\"dra",
+      "source_created_at": "2026-12-05T02:02:40Z",
+      "opp_type": "otro",
+      "score": 25,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/johnchampaign/tyrants-of-the-underdark/issues/116",
+      "first_seen_at": "2026-12-05T07:42:32.436Z",
+      "last_seen_at": "2026-12-05T07:42:32.436Z"
     },
     {
       "source": "github",
@@ -454,21 +844,6 @@
       "link_check": "issue_abierto_segun_api",
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "github.com/paraloom-labs/paraloom-core/issues/1775",
-      "first_seen_at": "2026-12-04T20:48:07.741Z",
-      "last_seen_at": "2026-12-04T20:48:07.741Z"
-    },
-    {
-      "source": "hackernews",
-      "external_id": "50763001",
-      "title": "LA County Hate Crimes Decline, but Attacks Against Asians and Immigrants Surge",
-      "url": "https://americancommunitymedia.org/immigration/la-county-hate-crimes-decline-but-attacks-against-asians-and-immigrants-surge/",
-      "evidence": "",
-      "source_created_at": "2026-12-04T16:29:32Z",
-      "opp_type": "subvencion",
-      "score": 34,
-      "link_check": "formato_url_valido",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "americancommunitymedia.org/immigration/la-county-hate-crimes-decline-but-attacks-against-asians-and-immigrants-surge",
       "first_seen_at": "2026-12-04T20:48:07.741Z",
       "last_seen_at": "2026-12-04T20:48:07.741Z"
     },
@@ -17631,384 +18006,70 @@
       "dedupe_key": "github.com/MrDecryptDecipher/notional-judging/issues/69",
       "first_seen_at": "2026-11-11T06:13:37.126Z",
       "last_seen_at": "2026-11-11T06:13:37.126Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6321848329",
-      "title": "[BUG BOUNTY] Notional - sub_a715276be018464faf63 by Sandeep Kumar Sahoo",
-      "url": "https://github.com/MrDecryptDecipher/notional-judging/issues/68",
-      "evidence": "# Bug Bounty Report: Timestamp Vesting Time in contracts\\external\\CalculationViews.sol ## Submission Metadata | Field | Value | |-------|-------| | **Program** | Notional | | **Platform** | sherlock | | **Program URL** | https://audits.sherlock.xyz/contests/2 | | **Submission ID** | sub_a715276be018464faf63 | | **Severity** | **MEDIUM** | | **Status** | Submitted | | **Researcher** | Sandeep Kumar Sahoo (@MrDecryptDecipher) | | **Submission Date** | 2026-11-11 04:43:41 UTC | --- ## Summary timestamp.vesting_time_dependence flagged timestamp-ves",
-      "source_created_at": "2026-11-11T04:43:45Z",
-      "opp_type": "bug_bounty",
-      "score": 45,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/MrDecryptDecipher/notional-judging/issues/68",
-      "first_seen_at": "2026-11-11T06:13:37.126Z",
-      "last_seen_at": "2026-11-11T06:13:37.126Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6321847398",
-      "title": "[BUG BOUNTY] Notional - sub_7d864515469b48bbbc71 by Sandeep Kumar Sahoo",
-      "url": "https://github.com/MrDecryptDecipher/notional-judging/issues/67",
-      "evidence": "# Bug Bounty Report: Randomness No Commit Reveal in contracts\\external\\CalculationViews.sol ## Submission Metadata | Field | Value | |-------|-------| | **Program** | Notional | | **Platform** | sherlock | | **Program URL** | https://audits.sherlock.xyz/contests/2 | | **Submission ID** | sub_7d864515469b48bbbc71 | | **Severity** | **MEDIUM** | | **Status** | Submitted | | **Researcher** | Sandeep Kumar Sahoo (@MrDecryptDecipher) | | **Submission Date** | 2026-11-11 04:43:35 UTC | --- ## Summary randomness.no_commit_reveal flagged randomness-no-",
-      "source_created_at": "2026-11-11T04:43:40Z",
-      "opp_type": "bug_bounty",
-      "score": 45,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/MrDecryptDecipher/notional-judging/issues/67",
-      "first_seen_at": "2026-11-11T06:13:37.126Z",
-      "last_seen_at": "2026-11-11T06:13:37.126Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6321846423",
-      "title": "[BUG BOUNTY] Notional - sub_7ffcec73ff9541d4a95c by Sandeep Kumar Sahoo",
-      "url": "https://github.com/MrDecryptDecipher/notional-judging/issues/66",
-      "evidence": "# Bug Bounty Report: Randomness Timestamp in contracts\\external\\CalculationViews.sol ## Submission Metadata | Field | Value | |-------|-------| | **Program** | Notional | | **Platform** | sherlock | | **Program URL** | https://audits.sherlock.xyz/contests/2 | | **Submission ID** | sub_7ffcec73ff9541d4a95c | | **Severity** | **MEDIUM** | | **Status** | Submitted | | **Researcher** | Sandeep Kumar Sahoo (@MrDecryptDecipher) | | **Submission Date** | 2026-11-11 04:43:29 UTC | --- ## Summary randomness.block_timestamp flagged randomness-timestamp i",
-      "source_created_at": "2026-11-11T04:43:34Z",
-      "opp_type": "bug_bounty",
-      "score": 45,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/MrDecryptDecipher/notional-judging/issues/66",
-      "first_seen_at": "2026-11-11T06:13:37.126Z",
-      "last_seen_at": "2026-11-11T06:13:37.126Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6321845426",
-      "title": "[BUG BOUNTY] Notional - sub_f6cced15a6cf4602b729 by Sandeep Kumar Sahoo",
-      "url": "https://github.com/MrDecryptDecipher/notional-judging/issues/65",
-      "evidence": "# Bug Bounty Report: Front Running Timestamp in contracts\\external\\CalculationViews.sol ## Submission Metadata | Field | Value | |-------|-------| | **Program** | Notional | | **Platform** | sherlock | | **Program URL** | https://audits.sherlock.xyz/contests/2 | | **Submission ID** | sub_f6cced15a6cf4602b729 | | **Severity** | **MEDIUM** | | **Status** | Submitted | | **Researcher** | Sandeep Kumar Sahoo (@MrDecryptDecipher) | | **Submission Date** | 2026-11-11 04:43:24 UTC | --- ## Summary front-run.timestamp_dependence flagged front-running-t",
-      "source_created_at": "2026-11-11T04:43:29Z",
-      "opp_type": "bug_bounty",
-      "score": 45,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/MrDecryptDecipher/notional-judging/issues/65",
-      "first_seen_at": "2026-11-11T06:13:37.126Z",
-      "last_seen_at": "2026-11-11T06:13:37.126Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6321842200",
-      "title": "[BUG BOUNTY] Optimism Update - sub_4d8411823f1e48d2a376 by Sandeep Kumar Sahoo",
-      "url": "https://github.com/MrDecryptDecipher/optimism-update-judging/issues/79",
-      "evidence": "# Bug Bounty Report: Reentrancy Cei in packages\\contracts-bedrock\\src\\L1\\L1StandardBridge.sol ## Submission Metadata | Field | Value | |-------|-------| | **Program** | Optimism Update | | **Platform** | sherlock | | **Program URL** | https://audits.sherlock.xyz/contests/63 | | **Submission ID** | sub_4d8411823f1e48d2a376 | | **Severity** | **HIGH** | | **Status** | Submitted | | **Researcher** | Sandeep Kumar Sahoo (@MrDecryptDecipher) | | **Submission Date** | 2026-11-11 04:43:06 UTC | --- ## Summary reentrancy.cei_violation flagged reentranc",
-      "source_created_at": "2026-11-11T04:43:11Z",
-      "opp_type": "bug_bounty",
-      "score": 45,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/MrDecryptDecipher/optimism-update-judging/issues/79",
-      "first_seen_at": "2026-11-11T06:13:37.126Z",
-      "last_seen_at": "2026-11-11T06:13:37.126Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6321841174",
-      "title": "[BUG BOUNTY] Optimism Update - sub_5723bfc2e95f46d9bf7b by Sandeep Kumar Sahoo",
-      "url": "https://github.com/MrDecryptDecipher/optimism-update-judging/issues/78",
-      "evidence": "# Bug Bounty Report: Reentrancy Cei in packages\\contracts-bedrock\\src\\L1\\DataAvailabilityChallenge.sol ## Submission Metadata | Field | Value | |-------|-------| | **Program** | Optimism Update | | **Platform** | sherlock | | **Program URL** | https://audits.sherlock.xyz/contests/63 | | **Submission ID** | sub_5723bfc2e95f46d9bf7b | | **Severity** | **HIGH** | | **Status** | Submitted | | **Researcher** | Sandeep Kumar Sahoo (@MrDecryptDecipher) | | **Submission Date** | 2026-11-11 04:43:00 UTC | --- ## Summary reentrancy.cei_violation flagged ",
-      "source_created_at": "2026-11-11T04:43:05Z",
-      "opp_type": "bug_bounty",
-      "score": 45,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/MrDecryptDecipher/optimism-update-judging/issues/78",
-      "first_seen_at": "2026-11-11T06:13:37.126Z",
-      "last_seen_at": "2026-11-11T06:13:37.126Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6321840178",
-      "title": "[BUG BOUNTY] Optimism Update - sub_e29a886e7d6b41cd8a30 by Sandeep Kumar Sahoo",
-      "url": "https://github.com/MrDecryptDecipher/optimism-update-judging/issues/77",
-      "evidence": "# Bug Bounty Report: Randomness No Commit Reveal in packages\\contracts-bedrock\\src\\dispute\\AnchorStateRegistry.sol ## Submission Metadata | Field | Value | |-------|-------| | **Program** | Optimism Update | | **Platform** | sherlock | | **Program URL** | https://audits.sherlock.xyz/contests/63 | | **Submission ID** | sub_e29a886e7d6b41cd8a30 | | **Severity** | **MEDIUM** | | **Status** | Submitted | | **Researcher** | Sandeep Kumar Sahoo (@MrDecryptDecipher) | | **Submission Date** | 2026-11-11 04:42:55 UTC | --- ## Summary randomness.no_commi",
-      "source_created_at": "2026-11-11T04:43:00Z",
-      "opp_type": "bug_bounty",
-      "score": 45,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/MrDecryptDecipher/optimism-update-judging/issues/77",
-      "first_seen_at": "2026-11-11T06:13:37.126Z",
-      "last_seen_at": "2026-11-11T06:13:37.126Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6321839153",
-      "title": "[BUG BOUNTY] Optimism Update - sub_d09fd4a3b8384d3fb825 by Sandeep Kumar Sahoo",
-      "url": "https://github.com/MrDecryptDecipher/optimism-update-judging/issues/76",
-      "evidence": "# Bug Bounty Report: Timestamp Vesting Time in packages\\contracts-bedrock\\src\\cannon\\PreimageOracle.sol ## Submission Metadata | Field | Value | |-------|-------| | **Program** | Optimism Update | | **Platform** | sherlock | | **Program URL** | https://audits.sherlock.xyz/contests/63 | | **Submission ID** | sub_d09fd4a3b8384d3fb825 | | **Severity** | **MEDIUM** | | **Status** | Submitted | | **Researcher** | Sandeep Kumar Sahoo (@MrDecryptDecipher) | | **Submission Date** | 2026-11-11 04:42:49 UTC | --- ## Summary timestamp.vesting_time_depende",
-      "source_created_at": "2026-11-11T04:42:54Z",
-      "opp_type": "bug_bounty",
-      "score": 45,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/MrDecryptDecipher/optimism-update-judging/issues/76",
-      "first_seen_at": "2026-11-11T06:13:37.126Z",
-      "last_seen_at": "2026-11-11T06:13:37.126Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6321838227",
-      "title": "[BUG BOUNTY] Optimism Update - sub_bd6de49e0e234f78b22f by Sandeep Kumar Sahoo",
-      "url": "https://github.com/MrDecryptDecipher/optimism-update-judging/issues/75",
-      "evidence": "# Bug Bounty Report: Front Running Block Number in packages\\contracts-bedrock\\src\\cannon\\PreimageOracle.sol ## Submission Metadata | Field | Value | |-------|-------| | **Program** | Optimism Update | | **Platform** | sherlock | | **Program URL** | https://audits.sherlock.xyz/contests/63 | | **Submission ID** | sub_bd6de49e0e234f78b22f | | **Severity** | **MEDIUM** | | **Status** | Submitted | | **Researcher** | Sandeep Kumar Sahoo (@MrDecryptDecipher) | | **Submission Date** | 2026-11-11 04:42:43 UTC | --- ## Summary front-run.block_number_dep",
-      "source_created_at": "2026-11-11T04:42:49Z",
-      "opp_type": "bug_bounty",
-      "score": 45,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/MrDecryptDecipher/optimism-update-judging/issues/75",
-      "first_seen_at": "2026-11-11T06:13:37.126Z",
-      "last_seen_at": "2026-11-11T06:13:37.126Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6321837167",
-      "title": "[BUG BOUNTY] Optimism Update - sub_a927a86220f541859f39 by Sandeep Kumar Sahoo",
-      "url": "https://github.com/MrDecryptDecipher/optimism-update-judging/issues/74",
-      "evidence": "# Bug Bounty Report: Randomness Timestamp in packages\\contracts-bedrock\\interfaces\\L2\\IUndeliveredMessageExporter.sol ## Submission Metadata | Field | Value | |-------|-------| | **Program** | Optimism Update | | **Platform** | sherlock | | **Program URL** | https://audits.sherlock.xyz/contests/63 | | **Submission ID** | sub_a927a86220f541859f39 | | **Severity** | **MEDIUM** | | **Status** | Submitted | | **Researcher** | Sandeep Kumar Sahoo (@MrDecryptDecipher) | | **Submission Date** | 2026-11-11 04:42:36 UTC | --- ## Summary randomness.block",
-      "source_created_at": "2026-11-11T04:42:43Z",
-      "opp_type": "bug_bounty",
-      "score": 45,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/MrDecryptDecipher/optimism-update-judging/issues/74",
-      "first_seen_at": "2026-11-11T06:13:37.126Z",
-      "last_seen_at": "2026-11-11T06:13:37.126Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6321835861",
-      "title": "[BUG BOUNTY] Optimism Update - sub_02f54a0307a7434da4ae by Sandeep Kumar Sahoo",
-      "url": "https://github.com/MrDecryptDecipher/optimism-update-judging/issues/73",
-      "evidence": "# Bug Bounty Report: Front Running Timestamp in packages\\contracts-bedrock\\interfaces\\L2\\IUndeliveredMessageExporter.sol ## Submission Metadata | Field | Value | |-------|-------| | **Program** | Optimism Update | | **Platform** | sherlock | | **Program URL** | https://audits.sherlock.xyz/contests/63 | | **Submission ID** | sub_02f54a0307a7434da4ae | | **Severity** | **MEDIUM** | | **Status** | Submitted | | **Researcher** | Sandeep Kumar Sahoo (@MrDecryptDecipher) | | **Submission Date** | 2026-11-11 04:42:30 UTC | --- ## Summary front-run.tim",
-      "source_created_at": "2026-11-11T04:42:35Z",
-      "opp_type": "bug_bounty",
-      "score": 45,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/MrDecryptDecipher/optimism-update-judging/issues/73",
-      "first_seen_at": "2026-11-11T06:13:37.126Z",
-      "last_seen_at": "2026-11-11T06:13:37.126Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6321834742",
-      "title": "[BUG BOUNTY] Optimism Update - sub_25e2718237cb4d7a8ece by Sandeep Kumar Sahoo",
-      "url": "https://github.com/MrDecryptDecipher/optimism-update-judging/issues/72",
-      "evidence": "# Bug Bounty Report: Unchecked Delegatecall in op-e2e\\e2eutils\\contracts\\src\\DelegateCallProxy.sol ## Submission Metadata | Field | Value | |-------|-------| | **Program** | Optimism Update | | **Platform** | sherlock | | **Program URL** | https://audits.sherlock.xyz/contests/63 | | **Submission ID** | sub_25e2718237cb4d7a8ece | | **Severity** | **CRITICAL** | | **Status** | Submitted | | **Researcher** | Sandeep Kumar Sahoo (@MrDecryptDecipher) | | **Submission Date** | 2026-11-11 04:42:23 UTC | --- ## Summary unchecked_call.delegatecall_unval",
-      "source_created_at": "2026-11-11T04:42:29Z",
-      "opp_type": "bug_bounty",
-      "score": 45,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/MrDecryptDecipher/optimism-update-judging/issues/72",
-      "first_seen_at": "2026-11-11T06:13:37.126Z",
-      "last_seen_at": "2026-11-11T06:13:37.126Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6321833589",
-      "title": "[BUG BOUNTY] Optimism Update - sub_748dca0b35fb48e9900b by Sandeep Kumar Sahoo",
-      "url": "https://github.com/MrDecryptDecipher/optimism-update-judging/issues/71",
-      "evidence": "# Bug Bounty Report: Front Running Unchecked Call in op-e2e\\e2eutils\\contracts\\src\\DelegateCallProxy.sol ## Submission Metadata | Field | Value | |-------|-------| | **Program** | Optimism Update | | **Platform** | sherlock | | **Program URL** | https://audits.sherlock.xyz/contests/63 | | **Submission ID** | sub_748dca0b35fb48e9900b | | **Severity** | **MEDIUM** | | **Status** | Submitted | | **Researcher** | Sandeep Kumar Sahoo (@MrDecryptDecipher) | | **Submission Date** | 2026-11-11 04:42:16 UTC | --- ## Summary front-run.unchecked_call flag",
-      "source_created_at": "2026-11-11T04:42:22Z",
-      "opp_type": "bug_bounty",
-      "score": 45,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/MrDecryptDecipher/optimism-update-judging/issues/71",
-      "first_seen_at": "2026-11-11T06:13:37.126Z",
-      "last_seen_at": "2026-11-11T06:13:37.126Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6321832379",
-      "title": "[BUG BOUNTY] Optimism Update - sub_eb979e89713d4a46be65 by Sandeep Kumar Sahoo",
-      "url": "https://github.com/MrDecryptDecipher/optimism-update-judging/issues/70",
-      "evidence": "# Bug Bounty Report: Flash Loan Governance in op-e2e\\e2eutils\\contracts\\src\\DelegateCallProxy.sol ## Submission Metadata | Field | Value | |-------|-------| | **Program** | Optimism Update | | **Platform** | sherlock | | **Program URL** | https://audits.sherlock.xyz/contests/63 | | **Submission ID** | sub_eb979e89713d4a46be65 | | **Severity** | **CRITICAL** | | **Status** | Submitted | | **Researcher** | Sandeep Kumar Sahoo (@MrDecryptDecipher) | | **Submission Date** | 2026-11-11 04:42:10 UTC | --- ## Summary flashloan.governance_attack flagge",
-      "source_created_at": "2026-11-11T04:42:15Z",
-      "opp_type": "bug_bounty",
-      "score": 45,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/MrDecryptDecipher/optimism-update-judging/issues/70",
-      "first_seen_at": "2026-11-11T06:13:37.126Z",
-      "last_seen_at": "2026-11-11T06:13:37.126Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6322612589",
-      "title": "Preregister: MO515934 multinomial top-k increment comparison",
-      "url": "https://github.com/the-omega-institute/trureturing/issues/29155",
-      "evidence": "This unit concerns [Qantex’s MathOverflow question515934](https://mathoverflow.net/questions/515934/tp2-for-a-norm-comparison-under-multinomial-sampling), “TP2 for a norm comparison under multinomial sampling”, first published2026-10-11. The current source is revision2, GUID634C6018-CAE6-4CAE-94A7-606B5CDFA06B, CC BY-SA4.0. Both source revisions and complete current answers/comments/linked-question endpoint pages were checked; the source has zero answers, comments and linked questions in that bounded reading. This is not a global openness or pr",
-      "source_created_at": "2026-11-11T05:53:35Z",
-      "opp_type": "otro",
-      "score": 27,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/the-omega-institute/trureturing/issues/29155",
-      "first_seen_at": "2026-11-11T06:13:37.126Z",
-      "last_seen_at": "2026-11-11T06:13:37.126Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6322469674",
-      "title": "bug(nav): \"My Bounties\" menu link goes to /teams/bounties and shows \"Team not found\"",
-      "url": "https://github.com/ZecHub/zec-bounties/issues/609",
-      "evidence": "## Summary In the Teams area, the \"My Bounties\" menu entry leads to an error page. ## Steps to reproduce 1. Log in and open https://bounties.zechub.wiki/teams 2. Open the menu (hamburger) and click **My Bounties** ## Actual Navigates to `/teams/bounties`, which renders: > Team not found, or you don't have access to it. ## Expected A page listing the user's bounties (or the link should point to an existing route). ## Likely cause `zec-bounties-frontend/components/layout/teams/navbar.tsx` links to `/teams/bounties` (~L188 desktop, ~L375 mobile me",
-      "source_created_at": "2026-11-11T05:40:26Z",
-      "opp_type": "otro",
-      "score": 25,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/ZecHub/zec-bounties/issues/609",
-      "first_seen_at": "2026-11-11T06:13:37.126Z",
-      "last_seen_at": "2026-11-11T06:13:37.126Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6322466663",
-      "title": "bug(teams): uploaded team banner not shown on /teams cards and cropped/stretched on the team page",
-      "url": "https://github.com/ZecHub/zec-bounties/issues/608",
-      "evidence": "## Summary Two problems with team banners. ### 1. Team cards on `/teams` ignore the uploaded banner Steps: upload a banner for a team (Team console > Edit banner), then open https://bounties.zechub.wiki/teams - **Actual:** the card header shows a generic gradient strip. - **Expected:** the card header shows the team's banner, with the gradient only as a fallback. Cause: `zec-bounties-frontend/app/teams/page.tsx` (~L249) always renders `gradientFor(team.id)` and never reads `team.banner`. The comment above `GRADIENT_PRESETS` says \"until real ban",
-      "source_created_at": "2026-11-11T05:40:10Z",
-      "opp_type": "otro",
-      "score": 25,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/ZecHub/zec-bounties/issues/608",
-      "first_seen_at": "2026-11-11T06:13:37.126Z",
-      "last_seen_at": "2026-11-11T06:13:37.126Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6322460579",
-      "title": "bug(teams): /teams summary stats show wrong numbers (Active bounties, Total members)",
-      "url": "https://github.com/ZecHub/zec-bounties/issues/607",
-      "evidence": "## Summary The summary cards at the top of `/teams` (\"Your teams\") do not match the per-team numbers shown right below them. ## Steps to reproduce 1. Log in with an account that belongs to two teams, both still **Pending verification** (so neither can post bounties). 2. Open https://bounties.zechub.wiki/teams ## Actual - **Active bounties: 1**, while both team cards show `Active 0`, and both team consoles show \"No bounties yet\" / \"Verification required to post bounties\". - **Total members: 3**, while the teams have 1 and 2 members and only 2 di",
-      "source_created_at": "2026-11-11T05:39:36Z",
-      "opp_type": "otro",
-      "score": 25,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/ZecHub/zec-bounties/issues/607",
-      "first_seen_at": "2026-11-11T06:13:37.126Z",
-      "last_seen_at": "2026-11-11T06:13:37.126Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6322025630",
-      "title": "Map kit: expose job navigation and dismissible legend in MapListLayout",
-      "url": "https://github.com/trade-marketplace/main/issues/534",
-      "evidence": "## What’s wrong While building #140 under #510, the existing MapListLayout cannot pass a job href to its MapCard, expose selection/viewport state to the board, or let the board dismiss and remember its MapLegend. MapCard already accepts href, and the map primitives already support the interactions, but the layout API does not forward them. MapboxSurface also owns fixed location-status copy without a caller slot. ## How to see it As a tradie, inspect `/dev/components/map` at 1440 or 390 and `src/components/map/MapListLayout.tsx`: its MapCard cal",
-      "source_created_at": "2026-11-11T05:00:20Z",
-      "opp_type": "otro",
-      "score": 25,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/trade-marketplace/main/issues/534",
-      "first_seen_at": "2026-11-11T06:13:37.126Z",
-      "last_seen_at": "2026-11-11T06:13:37.126Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6314102148",
-      "title": "🪙 Bounty: Improve project documentation",
-      "url": "https://github.com/the3kingleo-cmyk/ruth/issues/3",
-      "evidence": "**Reward:** 💰 $100 USD\\n\\n**Description:** Provide a comprehensive README, usage examples, contribution guidelines, and a FAQ section.\\n\\n---\\n*Automated bounty created by Antigravity.*",
-      "source_created_at": "2026-11-10T19:20:18Z",
-      "opp_type": "bounty_codigo",
-      "score": 52,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/the3kingleo-cmyk/ruth/issues/3",
-      "first_seen_at": "2026-11-10T19:42:25.432Z",
-      "last_seen_at": "2026-11-10T19:42:25.432Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6311490908",
-      "title": "Redesign body retrieval bounty UI and map selection",
-      "url": "https://github.com/jneb802/PraetorisClient/issues/189",
-      "evidence": "Redesign the body retrieval bounty interfaces to follow existing Valheim menus, the endgame leaderboard table, and shipping-port map selection. - The user tested the local Season 8 bounty builds from [PraetorisClient #187](https://github.com/jneb802/PraetorisClient/pull/187) and [MWL #154](https://github.com/jneb802/MoreWorldLocations_All/pull/154), then reported that the current interface and selection controls do not meet their expectations. - Source inspection confirms that `BountyWindow` currently uses a shared window with a port context an",
-      "source_created_at": "2026-11-10T16:48:19Z",
-      "opp_type": "bounty_codigo",
-      "score": 47,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/jneb802/PraetorisClient/issues/189",
-      "first_seen_at": "2026-11-10T19:42:25.432Z",
-      "last_seen_at": "2026-11-10T19:42:25.432Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6314023855",
-      "title": "modelnet: bounty challenge resolutions are not kept, and awards do not look at open challenges",
-      "url": "https://github.com/btxchain/btx/issues/513",
-      "evidence": "On `release-0.34.16` (`dac9aee5`), the bounty flow in `doc/bounties.md` runs \"challenges (optional) -> council policy approve award\", and `doc/bounty-rpc.md` documents `resolvebountychallenge` with result `ChallengeResolution`. In the helper (`src/modelnet/bounty.cpp`): - `createbountychallenge` signs a `Challenge` record and keeps it in the store (`bounty.cpp:1716`). - `resolvebountychallenge` (`bounty.cpp:1732`) checks that the challenge exists, signs the resolution as another record of type `Challenge` (there is no `ChallengeResolution` type",
-      "source_created_at": "2026-11-10T19:15:46Z",
-      "opp_type": "bounty_codigo",
-      "score": 45,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/btxchain/btx/issues/513",
-      "first_seen_at": "2026-11-10T19:42:25.432Z",
-      "last_seen_at": "2026-11-10T19:42:25.432Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6312306089",
-      "title": "🎯 Bounty Alert: 1 New Opportunity found",
-      "url": "https://github.com/Rohank143/BountyScout/issues/91",
-      "evidence": "### Active Bounty Scan Results **Scan Time:** 2026-11-10 17:35 UTC #### 1. [[Bounty] 💎 [Escrowed $450 USDC] 24-Vector Conformance Suite: Streaming MCP SSE Chunk Boun](https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4236) - **Repository:** [zhangjiayang6835-cyber/bounty-plaza](https://github.com/zhangjiayang6835-cyber/bounty-plaza) - **Comments:** 3 - **Last Updated:** 2026-11-10T17:33:46Z",
-      "source_created_at": "2026-11-10T17:35:13Z",
-      "opp_type": "bounty_codigo",
-      "score": 45,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/Rohank143/BountyScout/issues/91",
-      "first_seen_at": "2026-11-10T19:42:25.432Z",
-      "last_seen_at": "2026-11-10T19:42:25.432Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6311175676",
-      "title": "[Crash/Perf]: stuck loading saat bounty",
-      "url": "https://github.com/RanggaCasper/MostWanted-Android/issues/193",
-      "evidence": "### Kind of problem Crash during the game ### What happened? ### App version v1.4 ### Device and GPU blackshark 1 sd 845 ### Android version android 10 ### RAM 6 GB ### Graphics settings ```toml rendering rata kiri, gak tau toml nya dimana ``` ### Log saat memulai blacklist 14, dan ingin mengerjakan bounty, terjadi looping, stuck pada loading, tetapi ada suara bahwa bounty telah dimulai ### Screenshots or video ### Checklist - [x] My device meets the requirements (Android 10+, arm64, Vulkan 1.1). - [x] I searched the existing issues and this ha",
-      "source_created_at": "2026-11-10T16:30:13Z",
-      "opp_type": "bounty_codigo",
-      "score": 45,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/RanggaCasper/MostWanted-Android/issues/193",
-      "first_seen_at": "2026-11-10T19:42:25.432Z",
-      "last_seen_at": "2026-11-10T19:42:25.432Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6312479326",
-      "title": "[Bug bounty] Swap 2-transaction dryRun passes origin currencyFrom and evmSenderAddress to the exchange leg, failing with InvalidCurrencyError / InvalidAddressError",
-      "url": "https://github.com/paraspell/xcm-tools/issues/2485",
-      "evidence": "# 🐞 Bug Report ## 🔍 Describe the Bug When a cross-chain swap uses the 2-transaction router plan (`dryRun2Transactions` in `packages/swap/src/transfer/dryRun.ts`, e.g., when swapping via `BifrostPolkadot` or `Acala`, or when `executeTransfer` falls back to the 2-leg path), `dryRunTransaction` is invoked for both `firstTx` (`origin.chain -> exchange.chain`) and `secondTx` (the swap/transfer extrinsic executed on `exchange.chain`). However, `dryRunTransaction` (`packages/swap/src/transfer/dryRun.ts:59-106`) unconditionally passes the origin leg'",
-      "source_created_at": "2026-11-10T17:45:30Z",
-      "opp_type": "bug_bounty",
-      "score": 42,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/paraspell/xcm-tools/issues/2485",
-      "first_seen_at": "2026-11-10T19:42:25.432Z",
-      "last_seen_at": "2026-11-10T19:42:25.432Z"
     }
   ],
   "runs": [
+    {
+      "id": "2026-12-05T07:42:32.436Z",
+      "generated_at": "2026-12-05T07:42:32.436Z",
+      "status": "ok",
+      "sources": [
+        {
+          "source": "hackernews",
+          "ok": true,
+          "count": 25,
+          "ms": 436
+        },
+        {
+          "source": "github",
+          "ok": true,
+          "count": 25,
+          "ms": 751
+        }
+      ],
+      "processed": 50,
+      "unique_in_cycle": 48,
+      "new_items": 25,
+      "seen_again": 23,
+      "archive_total": 1200,
+      "steps": [
+        {
+          "agent": "Recolector",
+          "status": "completado",
+          "detail": "hackernews: 25 documentos; github: 25 documentos"
+        },
+        {
+          "agent": "Normalizador",
+          "status": "completado",
+          "detail": "50 documentos de fuentes públicas normalizados"
+        },
+        {
+          "agent": "Deduplicador",
+          "status": "completado",
+          "detail": "2 duplicados en el lote actual"
+        },
+        {
+          "agent": "Clasificador",
+          "status": "completado",
+          "detail": "48 señales clasificadas por reglas heurísticas"
+        },
+        {
+          "agent": "Verificador",
+          "status": "limitado",
+          "detail": "25 issues abiertos según API; no se comprobó elegibilidad ni pago"
+        },
+        {
+          "agent": "Evaluador económico",
+          "status": "pendiente",
+          "detail": "Sin estimaciones fiables de valor ni rentabilidad; revisión humana necesaria"
+        },
+        {
+          "agent": "Auditor",
+          "status": "completado",
+          "detail": "Consulta fechada con fuentes, errores y trazabilidad públicos"
+        }
+      ]
+    },
     {
       "id": "2026-12-04T20:48:07.741Z",
       "generated_at": "2026-12-04T20:48:07.741Z",
@@ -21325,67 +21386,6 @@
       "unique_in_cycle": 50,
       "new_items": 25,
       "seen_again": 25,
-      "archive_total": 1200,
-      "steps": [
-        {
-          "agent": "Recolector",
-          "status": "completado",
-          "detail": "hackernews: 25 documentos; github: 25 documentos"
-        },
-        {
-          "agent": "Normalizador",
-          "status": "completado",
-          "detail": "50 documentos de fuentes públicas normalizados"
-        },
-        {
-          "agent": "Deduplicador",
-          "status": "completado",
-          "detail": "0 duplicados en el lote actual"
-        },
-        {
-          "agent": "Clasificador",
-          "status": "completado",
-          "detail": "50 señales clasificadas por reglas heurísticas"
-        },
-        {
-          "agent": "Verificador",
-          "status": "limitado",
-          "detail": "25 issues abiertos según API; no se comprobó elegibilidad ni pago"
-        },
-        {
-          "agent": "Evaluador económico",
-          "status": "pendiente",
-          "detail": "Sin estimaciones fiables de valor ni rentabilidad; revisión humana necesaria"
-        },
-        {
-          "agent": "Auditor",
-          "status": "completado",
-          "detail": "Consulta fechada con fuentes, errores y trazabilidad públicos"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-07T05:56:28.559Z",
-      "generated_at": "2026-11-07T05:56:28.559Z",
-      "status": "ok",
-      "sources": [
-        {
-          "source": "hackernews",
-          "ok": true,
-          "count": 25,
-          "ms": 361
-        },
-        {
-          "source": "github",
-          "ok": true,
-          "count": 25,
-          "ms": 435
-        }
-      ],
-      "processed": 50,
-      "unique_in_cycle": 50,
-      "new_items": 26,
-      "seen_again": 24,
       "archive_total": 1200,
       "steps": [
         {
