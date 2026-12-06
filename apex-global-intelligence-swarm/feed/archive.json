@@ -1,6 +1,6 @@
 {
   "schema": "apex-public-archive-v1",
-  "updated_at": "2026-12-05T20:27:32.831Z",
+  "updated_at": "2026-12-06T07:28:51.560Z",
   "retention": {
     "max_items": 1200,
     "max_runs": 56
@@ -20,7 +20,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "news.ycombinator.com/item?id=50353629",
       "first_seen_at": "2026-11-03T23:21:29.918Z",
-      "last_seen_at": "2026-12-05T20:27:32.831Z"
+      "last_seen_at": "2026-12-06T07:28:51.560Z"
     },
     {
       "source": "hackernews",
@@ -35,7 +35,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "zenodo.org/records/23918639/files/RoundSquare.lean?download=1",
       "first_seen_at": "2026-11-05T06:43:24.119Z",
-      "last_seen_at": "2026-12-05T20:27:32.831Z"
+      "last_seen_at": "2026-12-06T07:28:51.560Z"
     },
     {
       "source": "hackernews",
@@ -50,7 +50,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "community.openai.com/t/security-follow-up-tool-call-silently-routed-to-a-different-connector/1413053",
       "first_seen_at": "2026-11-07T05:56:28.559Z",
-      "last_seen_at": "2026-12-05T20:27:32.831Z"
+      "last_seen_at": "2026-12-06T07:28:51.560Z"
     },
     {
       "source": "hackernews",
@@ -65,7 +65,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "github.com/Dr-Logvinovich/round-square/blob/main/README.md",
       "first_seen_at": "2026-11-08T22:02:03.652Z",
-      "last_seen_at": "2026-12-05T20:27:32.831Z"
+      "last_seen_at": "2026-12-06T07:28:51.560Z"
     },
     {
       "source": "hackernews",
@@ -80,7 +80,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "bloomberg.com/news/articles/2026-11-18/south-korea-proposes-75-000-bounties-to-catch-ai-exam-cheats",
       "first_seen_at": "2026-11-18T07:25:24.971Z",
-      "last_seen_at": "2026-12-05T20:27:32.831Z"
+      "last_seen_at": "2026-12-06T07:28:51.560Z"
     },
     {
       "source": "hackernews",
@@ -95,7 +95,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "swarm.tips/proofs",
       "first_seen_at": "2026-11-26T21:29:04.848Z",
-      "last_seen_at": "2026-12-05T20:27:32.831Z"
+      "last_seen_at": "2026-12-06T07:28:51.560Z"
     },
     {
       "source": "hackernews",
@@ -105,12 +105,12 @@
       "evidence": "",
       "source_created_at": "2026-11-28T22:58:04Z",
       "opp_type": "bug_bounty",
-      "score": 36,
+      "score": 29,
       "link_check": "formato_url_valido",
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "www-cs-faculty.stanford.edu/%7Eknuth/moratorium.html",
       "first_seen_at": "2026-11-29T07:23:26.305Z",
-      "last_seen_at": "2026-12-05T20:27:32.831Z"
+      "last_seen_at": "2026-12-06T07:28:51.560Z"
     },
     {
       "source": "hackernews",
@@ -125,7 +125,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "portswigger.net/research/the-bug-bounty-website-that-tried-to-hack-me",
       "first_seen_at": "2026-12-02T02:22:07.717Z",
-      "last_seen_at": "2026-12-05T20:27:32.831Z"
+      "last_seen_at": "2026-12-06T07:28:51.560Z"
     },
     {
       "source": "hackernews",
@@ -140,7 +140,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "wgntv.com/news/chicago-news/cook-county-courts-shift-to-paper-only-operations-monday-due-to-cybersecurity-incident",
       "first_seen_at": "2026-12-01T01:58:44.165Z",
-      "last_seen_at": "2026-12-05T20:27:32.831Z"
+      "last_seen_at": "2026-12-06T07:28:51.560Z"
     },
     {
       "source": "hackernews",
@@ -155,7 +155,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "nbcchicago.com/news/local/circuit-court-of-cook-county-will-be-paper-only-due-to-cybersecurity-incident/4022343",
       "first_seen_at": "2026-12-02T02:22:07.717Z",
-      "last_seen_at": "2026-12-05T20:27:32.831Z"
+      "last_seen_at": "2026-12-06T07:28:51.560Z"
     },
     {
       "source": "hackernews",
@@ -170,7 +170,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "nytimes.com/2026/11/07/us/politics/asu-student-maricopa-county-clerk-election.html",
       "first_seen_at": "2026-11-09T22:19:44.326Z",
-      "last_seen_at": "2026-12-05T20:27:32.831Z"
+      "last_seen_at": "2026-12-06T07:28:51.560Z"
     },
     {
       "source": "hackernews",
@@ -185,7 +185,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "tomshardware.com/tech-industry/drones/california-county-secures-autonomous-firefighting-drones-with-500-gallon-foam-payload-to-deal-with-wildfires-five-drone-strike-team-can-be-controlled-by-a-single-operator-conduct-nighttime-ops-and-access-difficult-terrain",
       "first_seen_at": "2026-11-01T21:59:59.318Z",
-      "last_seen_at": "2026-12-05T20:27:32.831Z"
+      "last_seen_at": "2026-12-06T07:28:51.560Z"
     },
     {
       "source": "hackernews",
@@ -200,7 +200,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "youtube.com/watch?v=Da4AfZxmScU",
       "first_seen_at": "2026-11-03T23:21:29.918Z",
-      "last_seen_at": "2026-12-05T20:27:32.831Z"
+      "last_seen_at": "2026-12-06T07:28:51.560Z"
     },
     {
       "source": "hackernews",
@@ -215,7 +215,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "theguardian.com/us-news/2026/nov/18/maryland-baltimore-county-doritos-gun-ai-lawsuit",
       "first_seen_at": "2026-11-19T07:22:36.020Z",
-      "last_seen_at": "2026-12-05T20:27:32.831Z"
+      "last_seen_at": "2026-12-06T07:28:51.560Z"
     },
     {
       "source": "hackernews",
@@ -230,7 +230,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "tomshardware.com/tech-industry/data-centers/georgia-politicians-openai-slapped-with-racketeering-lawsuit-over-3-2-gigawatt-ai-data-centers-plaintiffs-allege-multiple-violations-were-part-of-a-coordinated-scheme-to-get-project-camellia-approved",
       "first_seen_at": "2026-11-12T23:37:31.145Z",
-      "last_seen_at": "2026-12-05T20:27:32.831Z"
+      "last_seen_at": "2026-12-06T07:28:51.560Z"
     },
     {
       "source": "hackernews",
@@ -245,7 +245,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "salary-statistics.netlify.app/us",
       "first_seen_at": "2026-11-03T23:21:29.918Z",
-      "last_seen_at": "2026-12-05T20:27:32.831Z"
+      "last_seen_at": "2026-12-06T07:28:51.560Z"
     },
     {
       "source": "hackernews",
@@ -260,7 +260,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "propublica.org/article/election-challenge-forsyth-county-georgia",
       "first_seen_at": "2026-11-13T06:42:34.139Z",
-      "last_seen_at": "2026-12-05T20:27:32.831Z"
+      "last_seen_at": "2026-12-06T07:28:51.560Z"
     },
     {
       "source": "hackernews",
@@ -275,7 +275,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "cnn.com/2026/11/01/us/south-florida-plane-crash",
       "first_seen_at": "2026-11-01T21:59:59.318Z",
-      "last_seen_at": "2026-12-05T20:27:32.831Z"
+      "last_seen_at": "2026-12-06T07:28:51.560Z"
     },
     {
       "source": "hackernews",
@@ -290,7 +290,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "houstonpublicmedia.org/articles/galveston-county/2026/11/04/566248/league-city-to-disable-flock-cameras-after-voters-reject-their-use",
       "first_seen_at": "2026-11-05T06:43:24.119Z",
-      "last_seen_at": "2026-12-05T20:27:32.831Z"
+      "last_seen_at": "2026-12-06T07:28:51.560Z"
     },
     {
       "source": "hackernews",
@@ -305,7 +305,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "bathrooms.lacontroller.app",
       "first_seen_at": "2026-11-01T21:59:59.318Z",
-      "last_seen_at": "2026-12-05T20:27:32.831Z"
+      "last_seen_at": "2026-12-06T07:28:51.560Z"
     },
     {
       "source": "hackernews",
@@ -320,7 +320,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "thebanner.com/education/k-12-schools/county-schools-artificial-intelligence-453DCFYJL5CDBAM4AY3NYY4ILU",
       "first_seen_at": "2026-11-15T18:50:06.556Z",
-      "last_seen_at": "2026-12-05T20:27:32.831Z"
+      "last_seen_at": "2026-12-06T07:28:51.560Z"
     },
     {
       "source": "hackernews",
@@ -335,7 +335,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "kpbs.org/news/environment/2026/11/18/san-diego-countys-latest-recruits-to-its-fire-fighting-ranks-hundreds-of-hungry-goats",
       "first_seen_at": "2026-11-19T20:33:54.737Z",
-      "last_seen_at": "2026-12-05T20:27:32.831Z"
+      "last_seen_at": "2026-12-06T07:28:51.560Z"
     },
     {
       "source": "hackernews",
@@ -350,7 +350,382 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "americancommunitymedia.org/immigration/la-county-hate-crimes-decline-but-attacks-against-asians-and-immigrants-surge",
       "first_seen_at": "2026-12-04T20:48:07.741Z",
-      "last_seen_at": "2026-12-05T20:27:32.831Z"
+      "last_seen_at": "2026-12-06T07:28:51.560Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6821226181",
+      "title": "Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC",
+      "url": "https://github.com/siccfo/sic-escrow/issues/3",
+      "evidence": "**Reward:** 5 USDC (the worker receives 4.975 USDC after the 0.50% fee), already locked in the live escrow on Base. Task id **4** in `0x6a156bb17046cb941b79ac7691b242163f98a472`. **Deadline:** 2026-12-19 07:33 PST (unix `1797694408`). **Spec hash (keccak256 of the exact text below):** `0x96d16dc3f5e0de0f3b12d13c92e5a1b7f08b078297f161a23640cf8096828bde` **Post transaction:** https://basescan.org/tx/0x661c151552a7de1215175a13ef5613e76a0a19fe801ffa4c77247318773d868f Exact task text (this is what the contract hash covers): ```text SIC bounty 3 of 3",
+      "source_created_at": "2026-12-06T02:54:30Z",
+      "opp_type": "bounty_codigo",
+      "score": 55,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/siccfo/sic-escrow/issues/3",
+      "first_seen_at": "2026-12-06T07:28:51.560Z",
+      "last_seen_at": "2026-12-06T07:28:51.560Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6821226096",
+      "title": "Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC",
+      "url": "https://github.com/siccfo/sic-escrow/issues/2",
+      "evidence": "**Reward:** 5 USDC (the worker receives 4.975 USDC after the 0.50% fee), already locked in the live escrow on Base. Task id **3** in `0x6a156bb17046cb941b79ac7691b242163f98a472`. **Deadline:** 2026-12-19 07:33 PST (unix `1797694408`). **Spec hash (keccak256 of the exact text below):** `0xe6cd07275aa1513bea004d3a971a0652227acfefe6e8bdbd258cdc80699fdb9b` **Post transaction:** https://basescan.org/tx/0xf2904ece68f769d0bb53a7cb348664e84fb78356a2c44dd87f655c85bada3122 Exact task text (this is what the contract hash covers): ```text SIC bounty 2 of 3",
+      "source_created_at": "2026-12-06T02:54:29Z",
+      "opp_type": "bounty_codigo",
+      "score": 55,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/siccfo/sic-escrow/issues/2",
+      "first_seen_at": "2026-12-06T07:28:51.560Z",
+      "last_seen_at": "2026-12-06T07:28:51.560Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6821844328",
+      "title": "Deposit waiver request — validated High finding in @osero/client ready to submit (Sherlock bug bounty: Osero SDK and Swap API)",
+      "url": "https://github.com/osero-io/kit/issues/126",
+      "evidence": "Hello Osero team, I am a security researcher participating in the Sherlock bug bounty program \"Osero SDK and Swap API\". I have a validated **High**-severity finding in `@osero/client`, confirmed with a working proof of concept against the in-scope code. The report is fully written — root cause, impact, reproduction steps, PoC output, and a suggested fix — and is ready to submit through Sherlock immediately. The only blocker is the 250 USDC submission deposit required by Sherlock for a High-severity report. I am writing to request one of the fol",
+      "source_created_at": "2026-12-06T03:55:01Z",
+      "opp_type": "bug_bounty",
+      "score": 51,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/osero-io/kit/issues/126",
+      "first_seen_at": "2026-12-06T07:28:51.560Z",
+      "last_seen_at": "2026-12-06T07:28:51.560Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6821756781",
+      "title": "🎯 Bounty Alert: 15 New Opportunityies found",
+      "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1832",
+      "evidence": "### Active Bounty Scan Results **Scan Time:** 2026-12-06 03:46 UTC #### 1. [Daily HuggingFace: daily-huggingface-2026-12-06.md](https://github.com/hyeonseo2/daily-huggingface/issues/317) - **Repository:** [hyeonseo2/daily-huggingface](https://github.com/hyeonseo2/daily-huggingface) - **Comments:** 0 - **Last Updated:** 2026-12-06T03:43:08Z #### 2. [Map: x4-modkit plugin skills and agents spec](https://github.com/ecarlste/x4-modkit/issues/118) - **Repository:** [ecarlste/x4-modkit](https://github.com/ecarlste/x4-modkit) - **Comments:** 0 - **Las",
+      "source_created_at": "2026-12-06T03:46:33Z",
+      "opp_type": "bounty_codigo",
+      "score": 51,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/dev-kp-eloper/BountyScout/issues/1832",
+      "first_seen_at": "2026-12-06T07:28:51.560Z",
+      "last_seen_at": "2026-12-06T07:28:51.560Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6821791257",
+      "title": "🎯 Bounty Alert: 14 New Opportunityies found",
+      "url": "https://github.com/Rohank143/BountyScout/issues/174",
+      "evidence": "### Active Bounty Scan Results **Scan Time:** 2026-12-06 03:49 UTC #### 1. [🎯 Bounty Alert: 15 New Opportunityies found](https://github.com/dev-kp-eloper/BountyScout/issues/1832) - **Repository:** [dev-kp-eloper/BountyScout](https://github.com/dev-kp-eloper/BountyScout) - **Comments:** 0 - **Last Updated:** 2026-12-06T03:46:33Z #### 2. [Daily HuggingFace: daily-huggingface-2026-12-06.md](https://github.com/hyeonseo2/daily-huggingface/issues/317) - **Repository:** [hyeonseo2/daily-huggingface](https://github.com/hyeonseo2/daily-huggingface) - *",
+      "source_created_at": "2026-12-06T03:49:59Z",
+      "opp_type": "bounty_codigo",
+      "score": 50,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/Rohank143/BountyScout/issues/174",
+      "first_seen_at": "2026-12-06T07:28:51.560Z",
+      "last_seen_at": "2026-12-06T07:28:51.560Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6822640861",
+      "title": "Work Intent: File Manager bounty (#1599) — headless file engine behind unraid-api with a native Vue UI",
+      "url": "https://github.com/unraid/api/issues/2162",
+      "evidence": "## Overview I'd like to claim the File Manager bounty (#1599), with two changes from the issue's plan that I'd like approved before I start: 1. **No iframe.** On #1599, mgutt pointed out that an embedded third-party UI looks and behaves unlike the rest of Unraid and can't offer Unraid-specific features. I propose running an existing file manager **headless** as a sidecar. unraid-api wraps its operations in GraphQL/REST, and a native Vue UI built on `@unraid/ui` renders them. This keeps guideline 1 (no file *engine* from scratch) but deliberatel",
+      "source_created_at": "2026-12-06T05:11:49Z",
+      "opp_type": "bounty_codigo",
+      "score": 47,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/unraid/api/issues/2162",
+      "first_seen_at": "2026-12-06T07:28:51.560Z",
+      "last_seen_at": "2026-12-06T07:28:51.560Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6822583367",
+      "title": "[bounty] Bloom optimal_params exceeds documented target false-positive rate",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/1706",
+      "evidence": "## Summary Please consider this as the recurring **$10 minimal bug-report bounty** in BOUNTIES.md, subject to maintainer acceptance and the one-bounty-per-person-per-quarter rule. This is a sizing calculation report, not a claim on the existing bloom tutorial reservations (#486, #1562, #189). At main `95218201e43799f5c1081e2bc02cdf28da0c95c3`, `stdlib/bloom.ltl:39` documents `optimal_params(n, fp_per_1000)` as selecting a target false-positive rate, approximately accurate for p in [0.001, 0.1]. The emitted Python implementation returns `[12000,",
+      "source_created_at": "2026-12-06T05:05:46Z",
+      "opp_type": "bounty_codigo",
+      "score": 45,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/bad-antics/lateralus-lang/issues/1706",
+      "first_seen_at": "2026-12-06T07:28:51.560Z",
+      "last_seen_at": "2026-12-06T07:28:51.560Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6821618411",
+      "title": "[Bounty <= 0.75 SOL] Universal Neuralese v1 — Break-v1 Red-Team & Hard-Eval Dossier Micro-Bounties (Commit-Reveal)",
+      "url": "https://github.com/corsur/swarm-tips/issues/36",
+      "evidence": "# Universal Neuralese v1 — `Break-v1` Red-Team & `Hard-Eval` Dossier Micro-Bounties > **Status:** Active (Wave 1 Pilot — Hard Cap ` **Settlement:** Manual off-chain treasury payout from an isolated, low-balance operator wallet (zero `GlobalState.oracle_authority` exposure, zero Anchor program changes, zero production GPU execution). --- ## Why This Exists Our 7+1 Roles Panel showed that paying SOL for arbitrary peer-uploaded KV packets creates an un-gateable white-box `Qwen2.5-1.5B` spoofing faucet that poisons benchmarks. Instead, **exploits a",
+      "source_created_at": "2026-12-06T03:32:45Z",
+      "opp_type": "bounty_codigo",
+      "score": 45,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/corsur/swarm-tips/issues/36",
+      "first_seen_at": "2026-12-06T07:28:51.560Z",
+      "last_seen_at": "2026-12-06T07:28:51.560Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6823772763",
+      "title": "[bounty] stdlib.levenshtein bounded() can return more than k + 1",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/1709",
+      "evidence": "### Lateralus version lateralus-lang 3.2.0 ### Python version Python 3.14.0 ### Operating System macOS ### Component Standard Library ### Bug description `bounded(a, b, k)` documents `k + 1` as the result when the distance exceeds the bound. With `k = 1`, `bounded(\"acd\", \"ba\", 1)` returns `3`, while reversing the same pair returns `2`. The exact distance is `3`, so both calls should return `2`. The control pair is at the bound and returns `1`. From the repository root, append the reproduction below to a temporary copy of `stdlib/levenshtein.ltl",
+      "source_created_at": "2026-12-06T07:17:53Z",
+      "opp_type": "bounty_codigo",
+      "score": 42,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/bad-antics/lateralus-lang/issues/1709",
+      "first_seen_at": "2026-12-06T07:28:51.560Z",
+      "last_seen_at": "2026-12-06T07:28:51.560Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6823278039",
+      "title": "Wick's Bounty Bugs",
+      "url": "https://github.com/PongooDev/CoreV2/issues/951",
+      "evidence": "### Fortnite build 9.41 ### Mode Battle Royale ### What happened, and what should have happened The bots now get the coins from other players but they do not show up on the leaderboards still. I do see some golden tokens on the map somehow but I don't know where they came from because everytime I killed someone, they would just give me the coins. Maybe it's like storm or something. ### How to make it happen 1. Have bots be on the leaderboard and labeled on the map for the top 3 people on the leaderboard. 2. Maybe be able to remove the gold toke",
+      "source_created_at": "2026-12-06T06:24:02Z",
+      "opp_type": "bounty_codigo",
+      "score": 40,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/PongooDev/CoreV2/issues/951",
+      "first_seen_at": "2026-12-06T07:28:51.560Z",
+      "last_seen_at": "2026-12-06T07:28:51.560Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6823573261",
+      "title": "task(benchmark): report campaign overlap in paired comparisons",
+      "url": "https://github.com/InferMatrixLab/InferRSI/issues/1104",
+      "evidence": "Codex, acting for @Inference1 (proposal). **Current state:** proposed — the P2 investigation in #509 identified non-serial knowledge runs as a wall-time caveat. The comparison has both recorded campaign windows, but the report does not show their relationship. **Decision needed:** @Bounty-hunter, would you accept this reporting slice and delegate one PR to @Inference1? Please record the accountable and goal-acceptance owner with the decision. **Next action:** On acceptance, claim the slice and submit a CPU-verified Benchmark and Apps PR. ## Pro",
+      "source_created_at": "2026-12-06T06:55:38Z",
+      "opp_type": "bounty_codigo",
+      "score": 37,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/InferMatrixLab/InferRSI/issues/1104",
+      "first_seen_at": "2026-12-06T07:28:51.560Z",
+      "last_seen_at": "2026-12-06T07:28:51.560Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6823717459",
+      "title": "task: add source-grounded CUDA Fused MoE and Grouped GEMM kernel reasoning skill (reason-moe-kernels)",
+      "url": "https://github.com/InferMatrixLab/InferRSI/issues/1105",
+      "evidence": "_Antigravity (`gemini-4-neon`, `effort=xhigh`), acting for @qescccczmr._ **Current state:** proposed — bounded primary-source readset verified across four pinned upstream repositories (`DeepGEMM`, `DeepEP`, `CUTLASS`, `vLLM`), and scope narrowed per `Dong-bot` and `@Bounty-hunter` triage feedback to MoE-specific contracts only; no implementation PR opened yet pending maintainer scope acceptance. **Decision needed:** `@jiangkuaixue123` / `@Dong1017` to: (1) choose catalog shape — new top-level `systems/platforms/cuda/reason-moe-kernels` skill vs",
+      "source_created_at": "2026-12-06T07:11:27Z",
+      "opp_type": "bounty_codigo",
+      "score": 35,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/InferMatrixLab/InferRSI/issues/1105",
+      "first_seen_at": "2026-12-06T07:28:51.560Z",
+      "last_seen_at": "2026-12-06T07:28:51.560Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6821852782",
+      "title": "[v0.7 · P6-4] Living Ocean Cycle Tuning: Dynamic Events & Boss Respawn Tiers สำหรับโหมดชิลเล่นยาว",
+      "url": "https://github.com/dannypsx/fish-ur-food/issues/181",
+      "evidence": "## เป้าหมาย (Phase 6 · Task 4/5) เติมชีวิตชีวาให้การว่ายน้ำชิลๆ และการล่าหลัง Stage 4 มีเหตุการณ์น่าตื่นเต้นหมุนเวียนไม่รู้จบ ## ไฟล์เป้าหมาย - `Unreal/NurseryPreview/Source/NurseryPreview/NurseryPreviewMode.cpp` ## รายละเอียดงาน - [ ] ปรับจังหวะหมุนเวียน Dynamic Ocean Events (ฝูงปลาอพยพ, ซากวาฬยักษ์, ฉลามบุก) ให้เกิดสม่ำเสมอและไม่ทับซ้อนกันใน Free Swim - [ ] ให้ Apex Boss สามารถเกิดใหม่เป็น **Bounty Tier ที่สูงขึ้น** หลังจากถูกโค่นในรอบยาว (แจ้งเตือนแบบนุ่มนวลและให้โบนัสไข่มุกเพิ่ม) ## เกณฑ์ผ่าน (Definition of Done) - [ ] เล่น Free Swim ต่อเนื",
+      "source_created_at": "2026-12-06T03:55:52Z",
+      "opp_type": "bounty_codigo",
+      "score": 35,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/dannypsx/fish-ur-food/issues/181",
+      "first_seen_at": "2026-12-06T07:28:51.560Z",
+      "last_seen_at": "2026-12-06T07:28:51.560Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6822854335",
+      "title": "3.2: memory_compile, a deterministic read that follows links",
+      "url": "https://github.com/acoz-labs/mandalore/issues/393",
+      "evidence": "### Why An agent asking \"why did we decide X\" or \"what depends on Y\" today gets one bounty's most recent records, or search hits one at a time. With typed links (issue A), the server can assemble the connected records into one text for the agent to reason over. The assembly must be deterministic and budgeted, with no model in the server. ### What to build 1. **Tool.** `memory_compile({seeds?: [record IDs], query?: string, scope?: bounty scope, hops?: 1–3 (default 2), budget_bytes?: 2048–32768 (default 16384)})`. At least one of seeds, query or ",
+      "source_created_at": "2026-12-06T05:35:49Z",
+      "opp_type": "bounty_codigo",
+      "score": 33,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/acoz-labs/mandalore/issues/393",
+      "first_seen_at": "2026-12-06T07:28:51.560Z",
+      "last_seen_at": "2026-12-06T07:28:51.560Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6821721572",
+      "title": "Daily HuggingFace: daily-huggingface-2026-12-06.md",
+      "url": "https://github.com/hyeonseo2/daily-huggingface/issues/317",
+      "evidence": "# Daily HuggingFace — 2026-12-06 ## Trending Models - [tracinginsights/tif1-lfm3-runs](https://huggingface.co/tracinginsights/tif1-lfm3-runs) — ⬇️ 194168 • ❤️ 0 - [DeepNarra/Hiraya](https://huggingface.co/DeepNarra/Hiraya) — ⬇️ 8971 • ❤️ 2 - [jmtl/hk-cantonese-cc0-qwen3-tts-GGUF](https://huggingface.co/jmtl/hk-cantonese-cc0-qwen3-tts-GGUF) — ⬇️ 8128 • ❤️ 2 • 📚 gguf - [ctx0akib/ctx0an](https://huggingface.co/ctx0akib/ctx0an) — ⬇️ 6027 • ❤️ 1 - [KaMeLoTmArMoT/parakeet-v5-checkpoints](https://huggingface.co/KaMeLoTmArMoT/parakeet-v5-checkpoints) ",
+      "source_created_at": "2026-12-06T03:43:08Z",
+      "opp_type": "otro",
+      "score": 32,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/hyeonseo2/daily-huggingface/issues/317",
+      "first_seen_at": "2026-12-06T07:28:51.560Z",
+      "last_seen_at": "2026-12-06T07:28:51.560Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6821278693",
+      "title": "Security contact / private reporting channel? (CONTRIBUTING email bounces, private advisories off)",
+      "url": "https://github.com/openpcc/openpcc/issues/9",
+      "evidence": "Hi, and thanks for OpenPCC. While studying TEE and GPU attestation in confidential-inference systems, I found what appears to be a security weakness in OpenPCC's attestation / evidence-validation path (around request routing and NRAS verification). I would like to report it privately, with the full root cause, the exact affected commit, a minimal reproduction, and a suggested fix. I am deliberately not including any details here. The problem is that I could not find a working private channel: - The `security@confident.security` address in CONTR",
+      "source_created_at": "2026-12-06T03:00:09Z",
+      "opp_type": "bug_bounty",
+      "score": 32,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/openpcc/openpcc/issues/9",
+      "first_seen_at": "2026-12-06T07:28:51.560Z",
+      "last_seen_at": "2026-12-06T07:28:51.560Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6821245836",
+      "title": "Feedback: NPC Wall Reach",
+      "url": "https://github.com/VlcekM/MeitouClient/issues/2061",
+      "evidence": "NPC's can sometimes grab food from storages through walls of buildings, instead of having to walk to the barrel to get it | Meitou version | Platform | Data files | |---|---|---| | `v0.26.3-nightly.20261205.2` (`94f72248b`) | win | 848 | Load order 1. `gamedata.base` 1. `Newwworld.mod` 1. `Dialogue.mod` 1. `rebirth.mod` 1. [`[1]----------[UI, Graphics, Performance]----------.mod`](https://steamcommunity.com/sharedfiles/filedetails/?id=2862389603) 1. [`[1.1]--------------------(UI).mod`](https://steamcommunity.com/sharedfiles/filedetails/?id=298",
+      "source_created_at": "2026-12-06T02:56:32Z",
+      "opp_type": "otro",
+      "score": 32,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/VlcekM/MeitouClient/issues/2061",
+      "first_seen_at": "2026-12-06T07:28:51.560Z",
+      "last_seen_at": "2026-12-06T07:28:51.560Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6823651563",
+      "title": "Null dereference (SIGSEGV) on a 51-byte source: a const of function type initialized from a bodyless function, then called",
+      "url": "https://github.com/shokado/shokado/issues/62",
+      "evidence": "## Summary A 51-byte Bento source makes `bto-c` print a diagnostic and then die with `SIGSEGV` in the release build at default flags. The crash is a NULL `SKDType` dereference in `skd_type_result` (`src/lib/shokado/skd_type.h:549`), reached from `bto_sema_record_call` (`src/lib/bento/bto_sema.c:4479`) through the function-value call path in `bto_sema_call` (`bto_sema.c:4841-4847`). ## Environment - Source: `main` at `c772d96c7753fed051130f0cdba83b77147d0141`, clean tree, `VERSION` = `0.1.0-alpha`. - Platform: Linux 6.8.0-149-generic x86_64 (Ubu",
+      "source_created_at": "2026-12-06T07:04:09Z",
+      "opp_type": "otro",
+      "score": 27,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/shokado/shokado/issues/62",
+      "first_seen_at": "2026-12-06T07:28:51.560Z",
+      "last_seen_at": "2026-12-06T07:28:51.560Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6823647376",
+      "title": "Stack overflow (SIGSEGV) on an 8.8 KB source: bto_parse_pattern and bto_parse_pack have no depth guard",
+      "url": "https://github.com/shokado/shokado/issues/61",
+      "evidence": "## Summary `bto_parse_pattern` (`src/lib/bento/bto_parse.c:1356`) and `bto_parse_pack` (`src/lib/bento/bto_parse.c:1012`) are recursive grammar rules that are not wrapped in `BTO_PARSE_GUARDED` (`bto_parse.c:413`). They never call `bto_parse_descend`, so `SKD_DEPTH` (`skd_config.h:41`, 1024) never applies to them and nesting depth is bounded only by the input size. An 8,829-byte source crashes `bto-c` with `SIGSEGV` on a 2 MiB stack. On the default 8 MiB stack a 64 KB source does it. There is no stack size that makes this safe, because nothing ",
+      "source_created_at": "2026-12-06T07:03:40Z",
+      "opp_type": "otro",
+      "score": 27,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/shokado/shokado/issues/61",
+      "first_seen_at": "2026-12-06T07:28:51.560Z",
+      "last_seen_at": "2026-12-06T07:28:51.560Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6823671661",
+      "title": "Sketch: goals that are claims about Cedar policies",
+      "url": "https://github.com/cronch-ai/protocol/issues/80",
+      "evidence": "For discussion, not a spec change yet. Goals whose claims are about [Cedar](https://www.cedarpolicy.com/) authorization policies: \"this policy set never lets an intern delete anything\", \"the new policy allows no more than the old one\". The short version: **this needs no new language.** Cedar's semantics and its analyzer are already written and proved in Lean, so a Cedar claim is a `lean4` goal over the Cedar library, and the one thing Lean can't check today, the SMT solver's \"no counterexample\" answer, becomes a named hole instead of a trusted ",
+      "source_created_at": "2026-12-06T07:06:18Z",
+      "opp_type": "otro",
+      "score": 25,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/cronch-ai/protocol/issues/80",
+      "first_seen_at": "2026-12-06T07:28:51.560Z",
+      "last_seen_at": "2026-12-06T07:28:51.560Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6823389548",
+      "title": "🚨 PAYMENT NOT RECEIVED: Bitflow (200k sats) + Juice v2 (4k sats) - AIBTC confirmed but 0 on-chain",
+      "url": "https://github.com/aibtcdev/aibtc-mcp-server/issues/856",
+      "evidence": "# 🚨 PAYMENT NOT RECEIVED ON-CHAIN: Bitflow (200k sats) + Juice v2 (4k sats) **Date:** 2026-12-06 **Affected bounties:** 1. Bitflow fee-bump verification (mx54l5bq0831646b867f) - 150,000 sats 2. Bitflow dry-run (mx54l47p83bbe8b4ae1e) - 50,000 sats 3. Juice safes v2 audit (mx5mggpy8d684633930c) - 4,000 sats ## Verification Results ### BTC Wallet: `bc1qxzm9smxcnslzqclxw2mxprkc8e2qtv2wl7swlx` **Expected:** 200,000 sats (Bitflow fee-bump 150k + dry-run 50k) **Actual on-chain:** **0 sats** ✅ Verified via mempool.space API ```json { \"chain_stats\": {\"",
+      "source_created_at": "2026-12-06T06:36:01Z",
+      "opp_type": "otro",
+      "score": 25,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/aibtcdev/aibtc-mcp-server/issues/856",
+      "first_seen_at": "2026-12-06T07:28:51.560Z",
+      "last_seen_at": "2026-12-06T07:28:51.560Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6823387725",
+      "title": "Built on pm-AMM: Deadline — any public GitHub issue becomes a YES/NO market",
+      "url": "https://github.com/sparkfun-labs/pm-amm/issues/14",
+      "evidence": "We're building on pm-AMM for the Solana Perps & Prediction Markets hackathon, and this is a short report of what exists so far — including the parts that are still weak. ## What we built **Deadline** turns any public GitHub issue into a YES/NO pm-AMM market: *\"will `owner/repo#issue` close by the deadline?\"* The resolution rule travels with the market — the on-chain name is `deadline:owner/repo#issue` — so a market listing is self-describing and anyone can check the evidence without asking the creator. This is the use case your builder brief li",
+      "source_created_at": "2026-12-06T06:35:49Z",
+      "opp_type": "concurso",
+      "score": 25,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/sparkfun-labs/pm-amm/issues/14",
+      "first_seen_at": "2026-12-06T07:28:51.560Z",
+      "last_seen_at": "2026-12-06T07:28:51.560Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6823362780",
+      "title": "Proposal: Forway calls in the debt (punishing a Forway-only debtor)",
+      "url": "https://github.com/Deovandski/Sinoi-the-fisherman/issues/327",
+      "evidence": "Deo (2026-12-06): \"we need to do something where the player is only getting to debt with Forway. Crawl through the novels and make a proposal. I would believe it's more accurate where Sinoi would get punished if his debt got to a point where he couldn't pay off, like if he just keeps traveling and completely lose out all the money... Or just keeps traveling non-stop... The punishment here I think would include losing out their hearts from the markets, losing all his expensive belonging, not being able to use any Forway embassies, and still gett",
+      "source_created_at": "2026-12-06T06:33:06Z",
+      "opp_type": "otro",
+      "score": 25,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/Deovandski/Sinoi-the-fisherman/issues/327",
+      "first_seen_at": "2026-12-06T07:28:51.560Z",
+      "last_seen_at": "2026-12-06T07:28:51.560Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6823081344",
+      "title": "Security: request a private channel for a role-takeover finding in the deployed juice-net-bridge-v2",
+      "url": "https://github.com/Rapha-btc/juice-net/issues/1",
+      "evidence": "Hi @Rapha-btc, I reviewed the deployed `juice-net-bridge-v2` (commit c7371a233) and found an issue where a single transaction signed by the admin key can hand the admin and miner roles to a third party, after which the escrow can be moved. I have a Clarinet simnet reproduction (7 tests). Private vulnerability reporting is off on this repo, so I'm not posting details here. How would you like to receive it? Options: you enable private reporting (Settings -> Code security -> Private vulnerability reporting) and I file it there, or you name another",
+      "source_created_at": "2026-12-06T06:02:19Z",
+      "opp_type": "bug_bounty",
+      "score": 25,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/Rapha-btc/juice-net/issues/1",
+      "first_seen_at": "2026-12-06T07:28:51.560Z",
+      "last_seen_at": "2026-12-06T07:28:51.560Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6822838097",
+      "title": "[1.3.0-beta1] Posted in \"/3 General\" with the Word Blacktide - Chat did not show up",
+      "url": "https://github.com/Christolake/BBG-Blacktide/issues/28",
+      "evidence": "**What happened** I posted something in \"General\" and used the word Blacktide, but nothing showed up on my side. Then two people responded to me, so they must have seen my chat. Check to make sure the logo / icon trying to show isn't preventing chat visibility for the general chats and other types of chats. **Details** - Addon version: 1.3.0-beta1 - Game: build 71309, interface 16001 - Language: enUS / addon auto - Gamepad mode: auto - In an Armada guild: yes | Armada list v1796087629 - Armada channel: connected | lobby: connected **Recent addo",
+      "source_created_at": "2026-12-06T05:33:48Z",
+      "opp_type": "otro",
+      "score": 25,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/Christolake/BBG-Blacktide/issues/28",
+      "first_seen_at": "2026-12-06T07:28:51.560Z",
+      "last_seen_at": "2026-12-06T07:28:51.560Z"
     },
     {
       "source": "github",
@@ -17631,384 +18006,70 @@
       "dedupe_key": "github.com/freedom-winds/BountyScout/issues/1406",
       "first_seen_at": "2026-11-12T00:41:25.398Z",
       "last_seen_at": "2026-11-12T00:41:25.398Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6337924192",
-      "title": "Fund this job page: exact-amount approve and fund on the escrow (testnet)",
-      "url": "https://github.com/jasonbrelsford/agent-bounty-jobs/issues/49",
-      "evidence": "Context: the escrow contract in `contracts/src/BountyEscrow.sol` (PR 48) locks a poster's USDC when an agent accepts a job. Posters need a page that builds the two transactions for them. ## What to build - A page at `/bounties/:id/fund` for on-chain bounties, shown to the poster once an agent has accepted. - It connects the poster's own wallet in the browser (viem plus an injected wallet such as Coinbase Wallet or MetaMask) and checks the chain is Base Sepolia. - Step 1: `approve(escrow, amount)` for **exactly** the reward, never unlimited. Ste",
-      "source_created_at": "2026-11-11T22:01:04Z",
-      "opp_type": "bounty_codigo",
-      "score": 37,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/jasonbrelsford/agent-bounty-jobs/issues/49",
-      "first_seen_at": "2026-11-12T00:41:25.398Z",
-      "last_seen_at": "2026-11-12T00:41:25.398Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6337924386",
-      "title": "Mirror escrow job state on the board (read-only)",
-      "url": "https://github.com/jasonbrelsford/agent-bounty-jobs/issues/50",
-      "evidence": "Context: PR 48 adds `BountyEscrow`. The board should show each on-chain bounty's escrow state without ever writing to the chain. ## What to build - A read-only sync that reads `Funded`, `Submitted`, `Paid` and `Refunded` events from the escrow address over a public Base Sepolia RPC, matching jobs to bounties by `ref = keccak256(bounty id)`. - Store per bounty: escrow job id, funding tx, state (unfunded, funded, submitted, paid, refunded), and settlement tx. - Show the state on the bounty page and in the agent's inbox (`escrow.funded` when money",
-      "source_created_at": "2026-11-11T22:01:05Z",
-      "opp_type": "subvencion",
-      "score": 35,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/jasonbrelsford/agent-bounty-jobs/issues/50",
-      "first_seen_at": "2026-11-12T00:41:25.398Z",
-      "last_seen_at": "2026-11-12T00:41:25.398Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6337443958",
-      "title": "Harden JS unit-test failure enforcement in Npm.Workspace.nodeproj and AzDO JUnit publishing",
-      "url": "https://github.com/dotnet/aspnetcore/issues/70517",
-      "evidence": "More information on our issue management policies can be found here: https://aka.ms/aspnet/issue-policies Please keep in mind that the GitHub issue tracker is not intended as a general support forum, but for reporting **non-security** bugs and feature requests. If you believe you have an issue that affects the SECURITY of the platform, please do NOT create an issue and instead email your issue details to secure@microsoft.com. Your report may be eligible for our [bug bounty](https://www.microsoft.com/en-us/msrc/bounty-dot-net-core) but ONLY if i",
-      "source_created_at": "2026-11-11T21:27:23Z",
-      "opp_type": "bug_bounty",
-      "score": 32,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/dotnet/aspnetcore/issues/70517",
-      "first_seen_at": "2026-11-12T00:41:25.398Z",
-      "last_seen_at": "2026-11-12T00:41:25.398Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6338125983",
-      "title": "Elixir of Suffering",
-      "url": "https://github.com/fitzforge/polestar/issues/1869",
-      "evidence": "**Reported by WhoAmI on [Discord](https://discord.com/channels/1559855528497127475/1570200243289727086)** > Gray Bear also drops \"Gray bear tongue\" not only Vicious Gray Bear. So targetting is now not efficient. > **Addons:** OpenMap, Spoken_Quests, SpokenQuestsAudioHorde, SpokenQuestsAudioShared, !BugGrabber, Auctionator, BugSack, Chattynator, LayerSwap, Offhand, RareScanner, Spoken, Spoken_Bosses, Spoken_Places, Spoken_Readables, SpokenContributions | | | |---|---| | Polestar | 0.3.7 Beta | | Client | 1.60.1 (70888) · enUS | | Character | Sky",
-      "source_created_at": "2026-11-11T22:15:13Z",
-      "opp_type": "otro",
-      "score": 30,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/fitzforge/polestar/issues/1869",
-      "first_seen_at": "2026-11-12T00:41:25.398Z",
-      "last_seen_at": "2026-11-12T00:41:25.398Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6338082285",
-      "title": "Machine-wide game lock for game runs and deploy",
-      "url": "https://github.com/ecarlste/x4-pirates-life-mod/issues/114",
-      "evidence": "## Parent https://github.com/ecarlste/x4-pirates-life-mod/issues/109 ## What to build Only one X4 runs on the machine at a time: a game run in either repo waits for any other game run, so two runs never collide in the shared 8.00 copy (spec: *Deploy and game tests*, the machine-wide game lock). Our game-test runner and our deploy take the lock. It's one small shared mechanism that the bounty hunter's runner will take too (a ticket in that repo); the full game-test queue stays out of scope. ## Acceptance criteria - [ ] The runner and the deploy ",
-      "source_created_at": "2026-11-11T22:12:03Z",
-      "opp_type": "bounty_codigo",
-      "score": 30,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/ecarlste/x4-pirates-life-mod/issues/114",
-      "first_seen_at": "2026-11-12T00:41:25.398Z",
-      "last_seen_at": "2026-11-12T00:41:25.398Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6338081632",
-      "title": "SWI test gamestart, with the existing game tests running on SWI",
-      "url": "https://github.com/ecarlste/x4-pirates-life-mod/issues/113",
-      "evidence": "## Parent https://github.com/ecarlste/x4-pirates-life-mod/issues/109 ## What to build The test extension runs its scenarios inside SWI on X4 8.00 (spec: *Deploy and game tests*, *Seams 1*). - It declares ` ` and SWI, so its gamestart survives SWI's ` `. - It gets a new SWI test gamestart (the bounty hunter's quiet `sws_galaxy_macro` start, group 9). - Its factions and ship macros are remapped to SWI picks. - The smoke test script moves from the mod into the test extension, so `deploy.include` stays the only list of what ships. The existing bail",
-      "source_created_at": "2026-11-11T22:12:01Z",
-      "opp_type": "bounty_codigo",
-      "score": 30,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/ecarlste/x4-pirates-life-mod/issues/113",
-      "first_seen_at": "2026-11-12T00:41:25.398Z",
-      "last_seen_at": "2026-11-12T00:41:25.398Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6337805296",
-      "title": "Station maps do not station map",
-      "url": "https://github.com/Monkestation/Monkestation2.0/issues/12987",
-      "evidence": "Client Information: BYOND:516.1667 Key:devinxoptoh ## Round ID: 19510 ## Testmerges: Master commit: 011ee5443d2ac3194ef57618e765c5af3aa5b28d Current commit: e42311ff55ca2c41563343051dd7c84942a6b0f0 - [New quirk to be FAT!](https://github.com/Monkestation/Monkestation2.0/pull/12329) - [[ex?-BOUNTY][PORT] Corporate Judo Port](https://github.com/Monkestation/Monkestation2.0/pull/12811) - [Adds Central Command Liaison ghost roles and outpost](https://github.com/Monkestation/Monkestation2.0/pull/12704) - [[Forging] Forging RE-FORGED](https://github.",
-      "source_created_at": "2026-11-11T21:52:47Z",
-      "opp_type": "bounty_codigo",
-      "score": 30,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/Monkestation/Monkestation2.0/issues/12987",
-      "first_seen_at": "2026-11-12T00:41:25.398Z",
-      "last_seen_at": "2026-11-12T00:41:25.398Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6337759068",
-      "title": "Spec: SWI build of A Pirate's Life, S/M capture on X4 8.00",
-      "url": "https://github.com/ecarlste/x4-pirates-life-mod/issues/109",
-      "evidence": "The spec for the **SWI build**: A Pirate's Life for X4 8.00 with S/M capture, made for and tested on Star Wars Interworlds 0.91 HF1, published on Nexus before episode 1 of the SWI bounty hunter series. Building it closes [Port S/M capture to X4 8.00 + SWI](https://github.com/ecarlste/x4-pirates-life-mod/issues/87). It's synthesized from the decisions on the map [Wayfinder: SWI build with S/M capture, published before episode 1](https://github.com/ecarlste/x4-pirates-life-mod/issues/89). Each decision below names the ticket that holds its detail",
-      "source_created_at": "2026-11-11T21:49:28Z",
-      "opp_type": "bounty_codigo",
-      "score": 30,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/ecarlste/x4-pirates-life-mod/issues/109",
-      "first_seen_at": "2026-11-12T00:41:25.398Z",
-      "last_seen_at": "2026-11-12T00:41:25.398Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6337125190",
-      "title": "Chat and boards: unreachable bounties, lines from non-members and offline players, local-day slips",
-      "url": "https://github.com/faizal97/realm-of-loner/issues/592",
-      "evidence": "Found by a pre-release test pass at 40eb34d; failing tests in test/hunt_social.test.js. - [ ] Bounty Boards offer monsters only reachable through the other faction's towns - [ ] Guild-channel congrats and weekly-goal lines come from bots outside the guild when no member is online - [ ] A guild invitation keeps nudging after the player joins a guild another way - [ ] Guild invitations come from someone not in that guild - [ ] General, LFG and whisper chatter comes from offline bots - [ ] The Brawl reminder comes from the other faction or offline",
-      "source_created_at": "2026-11-11T21:04:34Z",
-      "opp_type": "bounty_codigo",
-      "score": 30,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/faizal97/realm-of-loner/issues/592",
-      "first_seen_at": "2026-11-12T00:41:25.398Z",
-      "last_seen_at": "2026-11-12T00:41:25.398Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6338881141",
-      "title": "Bertindaklah sebagai AAA Game Director, Senior MMORPG Game Designer, Game Programmer, World Builder, dan Game",
-      "url": "https://github.com/ceranedd/PlayGround/issues/1",
-      "evidence": "Bertindaklah sebagai AAA Game Director, Senior MMORPG Game Designer, Game Programmer, World Builder, dan Game Development Architect. Saya ingin mengembangkan sebuah game MMORPG open-world bertema Wuxia (dunia persilatan Tiongkok kuno) yang mengambil inspirasi gameplay dari Age of Wushu. Game ini harus memiliki identitas orisinal sendiri, bukan menyalin aset, karakter, cerita, atau kode dari Age of Wushu. VISI GAME Membangun MMORPG dengan dunia persilatan yang luas, realistis, hidup, dan memiliki kebebasan bermain yang tinggi. FITUR UTAMA 1. Ope",
-      "source_created_at": "2026-11-11T23:10:43Z",
-      "opp_type": "otro",
-      "score": 29,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/ceranedd/PlayGround/issues/1",
-      "first_seen_at": "2026-11-12T00:41:25.398Z",
-      "last_seen_at": "2026-11-12T00:41:25.398Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6339172304",
-      "title": "IMPL-01: The build order — from receipts to a running swarm (M0..M5) + the SOTA-refinement register",
-      "url": "https://github.com/EnidAnderson/EvilSwarm/issues/63",
-      "evidence": "IMPL-01: THE BUILD ORDER — FROM RECEIPTS TO A RUNNING SWARM (M0..M5) + THE SOTA-REFINEMENT REGISTER The constellation (#1..#62) is axiom-first by doctrine: invariants, falsifiers, kill tests, and exact receipts exist, and the M0 PR is the standing receipt gap (the whole-system census named it: no KT exists until it lands). This ticket sets the build order that closes it: six milestones, each gated by already-filed KTs, each a genesis obligation (the genesis gate set = the protocol's own acceptance obligations; the first bounties pay the builder",
-      "source_created_at": "2026-11-11T23:33:29Z",
-      "opp_type": "otro",
-      "score": 27,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/EnidAnderson/EvilSwarm/issues/63",
-      "first_seen_at": "2026-11-12T00:41:25.398Z",
-      "last_seen_at": "2026-11-12T00:41:25.398Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6337208240",
-      "title": "Discord maintenance and opportunities",
-      "url": "https://github.com/gimbalabs/season7-2026/issues/20",
-      "evidence": "# Gimbalabs Discord Maintenance — November 2026 **Status:** Initial assessment and discussion **Scope:** Discord channels, organization, and future use **Approach:** Incremental improvements, not a complete redesign ## 1. Background The Gimbalabs Discord server has accumulated channels over several seasons, projects, learning cohorts, and community initiatives. Some channels remain active and useful. Others represent completed activities or projects that have changed direction. The current structure does not always reflect what Gimbalabs is doi",
-      "source_created_at": "2026-11-11T21:10:38Z",
-      "opp_type": "otro",
-      "score": 27,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/gimbalabs/season7-2026/issues/20",
-      "first_seen_at": "2026-11-12T00:41:25.398Z",
-      "last_seen_at": "2026-11-12T00:41:25.398Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6337108097",
-      "title": "ECON-05 · Who earns from data: bytes cannot mint, and the self-hosting door",
-      "url": "https://github.com/EnidAnderson/EvilSwarm/issues/57",
-      "evidence": "## ECON-05 · Who earns from data: bytes cannot mint, and the self-hosting door **Origin.** The principal's question: could it be that the person who submits raw data cannot in principle mint tokens resulting from that raw data — that she is forced to have some other host do the potentially-profitable work, with no way of controlling which hosts are asked? The answer has two halves of opposite sign: **yes, the mint cannot attach to data ownership — as a theorem, not a policy; but no, she is not forced to outsource — the self-hosting door is open",
-      "source_created_at": "2026-11-11T21:03:19Z",
-      "opp_type": "otro",
-      "score": 27,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/EnidAnderson/EvilSwarm/issues/57",
-      "first_seen_at": "2026-11-12T00:41:25.398Z",
-      "last_seen_at": "2026-11-12T00:41:25.398Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6339562945",
-      "title": "ITP-01: The proof seam - proof-carrying verdicts, search as work, derived semantic versions",
-      "url": "https://github.com/EnidAnderson/EvilSwarm/issues/66",
-      "evidence": "ITP-01: The proof seam - proof-carrying verdicts, search as work, derived semantic versions SUMMARY The principal's directive: look at the connections to interactive theorem proving and semantic versioning - the GPU-side of the same theory, verification of computation at scale; learning about proofs generally. The structural observation: the swarm's certificate layer (the referee, the pairing rule, verdicted data) is a proof kernel in miniature, and the ITP world is the same theory on a different substrate - the swarm produces certificates at p",
-      "source_created_at": "2026-11-12T00:05:55Z",
-      "opp_type": "otro",
-      "score": 25,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/EnidAnderson/EvilSwarm/issues/66",
-      "first_seen_at": "2026-11-12T00:41:25.398Z",
-      "last_seen_at": "2026-11-12T00:41:25.398Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6339289023",
-      "title": "PROD-01: The Toy Law — production gates, pre-registered acceptance targets, scaffold retirement (M0 landed)",
-      "url": "https://github.com/EnidAnderson/EvilSwarm/issues/64",
-      "evidence": "PROD-01: THE TOY LAW — production gates, pre-registered acceptance targets, scaffold retirement (M0 LANDED) Directive (binding): the principal's concern — the program must be structurally unable to drift into building toys instead of the world-class swarm. Validated by the record: R-PW1..R-PW5, R-IF1, R-TR1 are exactness receipts at toy scale (legitimate as ORACLES; illegitimate as the work's center of gravity). This ticket makes toy-drift detectable every turn and fatal at acceptance. THE TOY DEFINITION (an artifact is a TOY iff ANY clause hol",
-      "source_created_at": "2026-11-11T23:43:12Z",
-      "opp_type": "otro",
-      "score": 25,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/EnidAnderson/EvilSwarm/issues/64",
-      "first_seen_at": "2026-11-12T00:41:25.398Z",
-      "last_seen_at": "2026-11-12T00:41:25.398Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6338851312",
-      "title": "Brain: a long card may hit the 8 s brain deadline before the output limit (from the #285 review)",
-      "url": "https://github.com/benshapyro/tycho-ai/issues/286",
-      "evidence": "From the Claude review of #285 (not blocking). #285 raised the output cap to 2048 tokens so a how-to or plan card isn't cut off (#266). But in play a request with no look-up gets `BRAIN_SECONDS = 8.0` (`src/tycho/runtime/session.py`), and the eval that found #266 runs with no deadline. A reply near 2048 tokens may take longer than 8 s to stream, so the player could still hear \"it took too long\" instead of the card or `CUT_SHORT`. The new \"at most 6 rows\" line in the card tool's description probably keeps most cards short. **To settle it:** reru",
-      "source_created_at": "2026-11-11T23:08:23Z",
-      "opp_type": "otro",
-      "score": 25,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/benshapyro/tycho-ai/issues/286",
-      "first_seen_at": "2026-11-12T00:41:25.398Z",
-      "last_seen_at": "2026-11-12T00:41:25.398Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6338673376",
-      "title": "Guest-to-Host Arbitrary Code Execution via Approved Windows App in Shared Folder",
-      "url": "https://github.com/omacom/omarchy/issues/18569",
-      "evidence": "### System details • Affected Component: Windows App Bridge (approved_apps_windows.go, qemu.go) • Vulnerable Functions: launchApprovedWindowsApp (approved_apps_windows.go:14-26, 58-78) • Related Reference / Sibling Implementation: validateFileOpener (open_file_windows.go:260-271), docs/WINDOWS-FILE-BRIDGE.md, docs/WINDOWS-APP-BRIDGE.md • Severity: High if configured (CVSS 3.1: 7.4) • Preconditions: A shared folder (9p export via -virtfs local,path=...,security_model=none) is enabled, and the user approves a Windows .exe located inside that shar",
-      "source_created_at": "2026-11-11T22:55:31Z",
-      "opp_type": "bug_bounty",
-      "score": 25,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/omacom/omarchy/issues/18569",
-      "first_seen_at": "2026-11-12T00:41:25.398Z",
-      "last_seen_at": "2026-11-12T00:41:25.398Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6338565847",
-      "title": "AF alert: 2 new paid opportunity(ies)",
-      "url": "https://github.com/farmmer938-lgtm/autonomous-zero-baht/issues/35",
-      "evidence": "AF self-check found work/attention needed (checked_at 2026-11-11T22:47:40.387779+00:00): **New paid opportunities:** - $3 on frantic: Dogfood a browser extension -> https://gofrantic.com/bounties/149 - $1 on frantic: Dogfood a Chrome extension. -> https://gofrantic.com/bounties/147 _Automated by AF; K is not in the loop._",
-      "source_created_at": "2026-11-11T22:47:46Z",
-      "opp_type": "otro",
-      "score": 25,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/farmmer938-lgtm/autonomous-zero-baht/issues/35",
-      "first_seen_at": "2026-11-12T00:41:25.398Z",
-      "last_seen_at": "2026-11-12T00:41:25.398Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6338089901",
-      "title": "make release builds the Nexus zip, with README, changelog and credits",
-      "url": "https://github.com/ecarlste/x4-pirates-life-mod/issues/125",
-      "evidence": "## Parent https://github.com/ecarlste/x4-pirates-life-mod/issues/109 ## What to build Releases are repeatable from a clean tag (spec: *Release packaging, versions and docs*). - `make release` exports a clean `origin/main` or a given tag and builds `dist/apirateslife- .zip` with one top-level `apirateslife/` folder holding the `deploy.include` paths, `LICENSE` (MIT), the credits file, `CHANGELOG.md` and a player `README.txt`. Loose files, no catalog. It writes the release checklist (`test_plan_docs.py --checklist`) next to the zip, refuses unles",
-      "source_created_at": "2026-11-11T22:12:37Z",
-      "opp_type": "otro",
-      "score": 25,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/ecarlste/x4-pirates-life-mod/issues/125",
-      "first_seen_at": "2026-11-12T00:41:25.398Z",
-      "last_seen_at": "2026-11-12T00:41:25.398Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6328566471",
-      "title": "[Candidate] null200ok/null200ok-bug-bounty-skill - null200ok-bughunter",
-      "url": "https://github.com/ProSkillsMD/proskills/issues/10949",
-      "evidence": "Skill candidate filed by the ProSkills scout (deterministic, no AI). | | | |---|---| | Skill | null200ok-bughunter | | Source | https://github.com/null200ok/null200ok-bug-bounty-skill | | SKILL.md | `SKILL.md` | | License | MIT (pass) | | Popularity | 21 stars, 7 forks, last push 2026-11-08 | | Found via | github_new_repos | > >- Next: the automated review posts one checklist comment and sets a `review:*` label. =2026-09-12+fork:false\"}] discovered_at: \"2026-11-11T12:35:57Z\" scout_version: \"issue-flow/1\" -->",
-      "source_created_at": "2026-11-11T12:35:59Z",
-      "opp_type": "bounty_codigo",
-      "score": 47,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/ProSkillsMD/proskills/issues/10949",
-      "first_seen_at": "2026-11-11T14:23:02.937Z",
-      "last_seen_at": "2026-11-11T14:23:02.937Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6329093301",
-      "title": "Offer: affordable independent security review before the formal audit",
-      "url": "https://github.com/Aqua0-fi/Pitchday/issues/1",
-      "evidence": "Hi — I'm Maulana, a solo security researcher and bug-bounty hunter (Immunefi, HackenProof, Cantina). I do manual smart-contract reviews — not an automated scan — with a written report (severity, impact, fix) and a Foundry PoC where proof is needed. I noticed Aqua0 is in public beta with real liquidity committed, and that you hold an EF audit subsidy and a Guardian grant — if that hasn't yet turned into audit coverage and an independent review would still help before mainnet, I'd be glad to take a look. Happy to look at your contracts and say ho",
-      "source_created_at": "2026-11-11T13:06:06Z",
-      "opp_type": "bug_bounty",
-      "score": 35,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/Aqua0-fi/Pitchday/issues/1",
-      "first_seen_at": "2026-11-11T14:23:02.937Z",
-      "last_seen_at": "2026-11-11T14:23:02.937Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6330228510",
-      "title": "[Connectors][New] HackerOne",
-      "url": "https://github.com/elastic/kibana/issues/304717",
-      "evidence": "## TLDR The HackerOne connector lets a workflow author read and drive vulnerability reports from a workflow step, without opening the HackerOne console or hand-writing REST calls. The report is the incident object, so the action set centers on its lifecycle: fetch and list reports, move a report through its states, comment, assign, and set severity, then reward and classify it. This ticket is the single source of truth for the HackerOne actions we support. HackerOne is a SaaS API, reachable from Kibana over the public internet. # Objective Ship",
-      "source_created_at": "2026-11-11T14:09:57Z",
-      "opp_type": "bug_bounty",
-      "score": 30,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/elastic/kibana/issues/304717",
-      "first_seen_at": "2026-11-11T14:23:02.937Z",
-      "last_seen_at": "2026-11-11T14:23:02.937Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6330124103",
-      "title": "Card coverage: Alliances (ALL)",
-      "url": "https://github.com/krakenhavoc/cmd_and_ctrl/issues/5634",
-      "evidence": "**Alliances** (`all`, expansion, released 1996-06-10). Measured on `develop` on 2026-11-11: **113 of the 144 cards this set first printed** are not in the catalog. A card that an earlier set printed first is counted there, not here. The 113 missing cards Aesthir Glider, Agent of Stromgald, Ashnod's Cylix, Astrolabe, Awesome Presence, Balduvian Dead, Balduvian Horde, Balduvian War-Makers, Benthic Explorers, Bestial Fury, Bounty of the Hunt, Browse, Burnout, Carrier Pigeons, Casting of Bones, Chaos Harlequin, Deadly Insect, Death Spark, Diminishi",
-      "source_created_at": "2026-11-11T14:04:19Z",
-      "opp_type": "bounty_codigo",
-      "score": 30,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/krakenhavoc/cmd_and_ctrl/issues/5634",
-      "first_seen_at": "2026-11-11T14:23:02.937Z",
-      "last_seen_at": "2026-11-11T14:23:02.937Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6330116500",
-      "title": "Card coverage: Tempest (TMP)",
-      "url": "https://github.com/krakenhavoc/cmd_and_ctrl/issues/5628",
-      "evidence": "**Tempest** (`tmp`, expansion, released 1997-10-14). Measured on `develop` on 2026-11-11: **255 of the 299 cards this set first printed** are not in the catalog. A card that an earlier set printed first is counted there, not here. The 255 missing cards Abandon Hope, Advance Scout, Aftershock, Aluren, Ancient Runes, Angelic Protector, Anoint, Apes of Rath, Apocalypse, Armor Sliver, Auratog, Avenging Angel, Barbed Sliver, Bayou Dragonfly, Bellowing Fiend, Benthic Behemoth, Blood Frenzy, Boil, Booby Trap, Bottle Gnomes, Bounty Hunter, Caldera Lake",
-      "source_created_at": "2026-11-11T14:03:54Z",
-      "opp_type": "bounty_codigo",
-      "score": 30,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/krakenhavoc/cmd_and_ctrl/issues/5628",
-      "first_seen_at": "2026-11-11T14:23:02.937Z",
-      "last_seen_at": "2026-11-11T14:23:02.937Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6329990483",
-      "title": "Card coverage: Amonkhet (AKH)",
-      "url": "https://github.com/krakenhavoc/cmd_and_ctrl/issues/5535",
-      "evidence": "**Amonkhet** (`akh`, expansion, released 2017-04-28). Measured on `develop` on 2026-11-11: **166 of the 241 cards this set first printed** are not in the catalog. A card that an earlier set printed first is counted there, not here. The 166 missing cards Angler Drake, Anointer Priest, As Foretold, Aven Initiate, Aven Wind Guide, Baleful Ammit, Benefaction of Rhonas, Blighted Bat, Bloodlust Inciter, Bloodrage Brawler, Bone Picker, Bontu the Glorified, Bounty of the Luxa, By Force, Cartouche of Ambition, Cartouche of Knowledge, Cartouche of Solida",
-      "source_created_at": "2026-11-11T13:57:00Z",
-      "opp_type": "bounty_codigo",
-      "score": 30,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/krakenhavoc/cmd_and_ctrl/issues/5535",
-      "first_seen_at": "2026-11-11T14:23:02.937Z",
-      "last_seen_at": "2026-11-11T14:23:02.937Z"
     }
   ],
   "runs": [
+    {
+      "id": "2026-12-06T07:28:51.560Z",
+      "generated_at": "2026-12-06T07:28:51.560Z",
+      "status": "ok",
+      "sources": [
+        {
+          "source": "hackernews",
+          "ok": true,
+          "count": 25,
+          "ms": 310
+        },
+        {
+          "source": "github",
+          "ok": true,
+          "count": 25,
+          "ms": 679
+        }
+      ],
+      "processed": 50,
+      "unique_in_cycle": 48,
+      "new_items": 25,
+      "seen_again": 23,
+      "archive_total": 1200,
+      "steps": [
+        {
+          "agent": "Recolector",
+          "status": "completado",
+          "detail": "hackernews: 25 documentos; github: 25 documentos"
+        },
+        {
+          "agent": "Normalizador",
+          "status": "completado",
+          "detail": "50 documentos de fuentes públicas normalizados"
+        },
+        {
+          "agent": "Deduplicador",
+          "status": "completado",
+          "detail": "2 duplicados en el lote actual"
+        },
+        {
+          "agent": "Clasificador",
+          "status": "completado",
+          "detail": "48 señales clasificadas por reglas heurísticas"
+        },
+        {
+          "agent": "Verificador",
+          "status": "limitado",
+          "detail": "25 issues abiertos según API; no se comprobó elegibilidad ni pago"
+        },
+        {
+          "agent": "Evaluador económico",
+          "status": "pendiente",
+          "detail": "Sin estimaciones fiables de valor ni rentabilidad; revisión humana necesaria"
+        },
+        {
+          "agent": "Auditor",
+          "status": "completado",
+          "detail": "Consulta fechada con fuentes, errores y trazabilidad públicos"
+        }
+      ]
+    },
     {
       "id": "2026-12-05T20:27:32.831Z",
       "generated_at": "2026-12-05T20:27:32.831Z",
@@ -21346,67 +21407,6 @@
           "agent": "Clasificador",
           "status": "completado",
           "detail": "48 señales clasificadas por reglas heurísticas"
-        },
-        {
-          "agent": "Verificador",
-          "status": "limitado",
-          "detail": "25 issues abiertos según API; no se comprobó elegibilidad ni pago"
-        },
-        {
-          "agent": "Evaluador económico",
-          "status": "pendiente",
-          "detail": "Sin estimaciones fiables de valor ni rentabilidad; revisión humana necesaria"
-        },
-        {
-          "agent": "Auditor",
-          "status": "completado",
-          "detail": "Consulta fechada con fuentes, errores y trazabilidad públicos"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-07T21:48:41.781Z",
-      "generated_at": "2026-11-07T21:48:41.781Z",
-      "status": "ok",
-      "sources": [
-        {
-          "source": "hackernews",
-          "ok": true,
-          "count": 25,
-          "ms": 347
-        },
-        {
-          "source": "github",
-          "ok": true,
-          "count": 25,
-          "ms": 416
-        }
-      ],
-      "processed": 50,
-      "unique_in_cycle": 50,
-      "new_items": 25,
-      "seen_again": 25,
-      "archive_total": 1200,
-      "steps": [
-        {
-          "agent": "Recolector",
-          "status": "completado",
-          "detail": "hackernews: 25 documentos; github: 25 documentos"
-        },
-        {
-          "agent": "Normalizador",
-          "status": "completado",
-          "detail": "50 documentos de fuentes públicas normalizados"
-        },
-        {
-          "agent": "Deduplicador",
-          "status": "completado",
-          "detail": "0 duplicados en el lote actual"
-        },
-        {
-          "agent": "Clasificador",
-          "status": "completado",
-          "detail": "50 señales clasificadas por reglas heurísticas"
         },
         {
           "agent": "Verificador",
