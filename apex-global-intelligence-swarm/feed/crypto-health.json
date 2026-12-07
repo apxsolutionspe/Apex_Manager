@@ -1,7 +1,7 @@
 {
   "schema": "apex-crypto-health-v1",
-  "generated_at": "2026-12-06T23:26:22.131Z",
-  "observed_at": "2026-12-06T23:26:20.540Z",
+  "generated_at": "2026-12-07T08:30:06.222Z",
+  "observed_at": "2026-12-07T08:30:03.084Z",
   "automation": "bounded scheduled public-source monitoring; not unrestricted browsing",
   "health": {
     "sources_configured": 24,
