@@ -1,6 +1,6 @@
 {
   "schema": "apex-prioritized-v1",
-  "generated_at": "2026-12-08T01:57:53.399Z",
+  "generated_at": "2026-12-08T18:20:17.939Z",
   "declaration": "Investigación pública no vinculante. Un issue abierto o una recompensa anunciada NO garantizan elegibilidad, titularidad, pago ni disponibilidad presupuestal. Sin cobros ni transferencias.",
   "methodology": {
     "version": 1,
@@ -12,12 +12,35 @@
   "summary": {
     "total_evaluated": 1200,
     "investigar": 0,
-    "informativa": 1159,
-    "descartar": 41,
+    "informativa": 1160,
+    "descartar": 40,
     "verified_payouts": 0,
     "verified_income_usd": 0
   },
   "items": [
+    {
+      "source": "github",
+      "title": "[bounty] port-nqueens-bitmask: Python to native Lateralus ($25)",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/1758",
+      "source_created_at": "2026-12-08T15:53:46Z",
+      "first_seen_at": "2026-12-08T18:20:16.649Z",
+      "last_seen_at": "2026-12-08T18:20:16.649Z",
+      "status": "informativa",
+      "priority": 90,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 25,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
     {
       "source": "github",
       "title": "[bounty] port-grid-rays: Python to native Lateralus",
@@ -2105,17 +2128,15 @@
     },
     {
       "source": "github",
-      "title": "[Bug bounty] Higher-limit form accepts an email list and sends confirmation to multiple recipients",
-      "url": "https://github.com/paraspell/xcm-tools/issues/2508",
-      "source_created_at": "2026-11-13T17:33:47Z",
-      "first_seen_at": "2026-11-13T19:39:48.203Z",
-      "last_seen_at": "2026-11-13T19:39:48.203Z",
+      "title": "[bounty] HashMap inventory tracker tutorial",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/1762",
+      "source_created_at": "2026-12-08T17:21:17Z",
+      "first_seen_at": "2026-12-08T18:20:16.649Z",
+      "last_seen_at": "2026-12-08T18:20:16.649Z",
       "status": "informativa",
-      "priority": 85,
+      "priority": 82,
       "reasons": [
-        "No aparece un importe publicado en el anuncio",
         "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
         "No cumple los criterios mínimos para priorización"
       ],
       "checks": {
@@ -2123,31 +2144,7 @@
         "ownership": false,
         "payment": false
       },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[Bug] API Error: safeguards flagged session with [cyber] block on authorized bug bounty work",
-      "url": "https://github.com/anthropics/claude-code/issues/109460",
-      "source_created_at": "2026-11-13T04:39:01Z",
-      "first_seen_at": "2026-11-13T06:42:34.139Z",
-      "last_seen_at": "2026-11-13T06:42:34.139Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
+      "published_amount_usd": 25,
       "monetary_value_received": 0,
       "verified_payment": false
     },
@@ -3248,6 +3245,56 @@
     },
     {
       "source": "github",
+      "title": "🎯 Bounty Alert: 17 New Opportunityies found",
+      "url": "https://github.com/Rohank143/BountyScout/issues/180",
+      "source_created_at": "2026-12-08T16:24:05Z",
+      "first_seen_at": "2026-12-08T18:20:16.649Z",
+      "last_seen_at": "2026-12-08T18:20:16.649Z",
+      "status": "informativa",
+      "priority": 73,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "Noticia o recopilación, no una oferta directa",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "🎯 Bounty Alert: 15 New Opportunityies found",
+      "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1838",
+      "source_created_at": "2026-12-08T16:21:29Z",
+      "first_seen_at": "2026-12-08T18:20:16.649Z",
+      "last_seen_at": "2026-12-08T18:20:16.649Z",
+      "status": "informativa",
+      "priority": 73,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "Noticia o recopilación, no una oferta directa",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
       "title": "🎯 Bounty Alert: 25 New Opportunityies found",
       "url": "https://github.com/freedom-winds/BountyScout/issues/1484",
       "source_created_at": "2026-12-07T23:35:26Z",
@@ -3711,55 +3758,6 @@
       "source_created_at": "2026-12-05T16:13:32Z",
       "first_seen_at": "2026-12-05T20:27:32.831Z",
       "last_seen_at": "2026-12-05T20:27:32.831Z",
-      "status": "informativa",
-      "priority": 73,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "Noticia o recopilación, no una oferta directa",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[Feature] Code mods M3: events, 6 gameplay hooks, config & settings tab, UI bridge, and bounty example",
-      "url": "https://github.com/LootJunkieAzza/NVForever/issues/5965",
-      "source_created_at": "2026-12-05T02:19:08Z",
-      "first_seen_at": "2026-12-05T07:42:32.436Z",
-      "last_seen_at": "2026-12-05T07:42:32.436Z",
-      "status": "informativa",
-      "priority": 73,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "🎯 Bounty Alert: 9 New Opportunityies found",
-      "url": "https://github.com/Rohank143/BountyScout/issues/171",
-      "source_created_at": "2026-12-05T06:53:36Z",
-      "first_seen_at": "2026-12-05T07:42:32.436Z",
-      "last_seen_at": "2026-12-05T07:42:32.436Z",
       "status": "informativa",
       "priority": 73,
       "reasons": [

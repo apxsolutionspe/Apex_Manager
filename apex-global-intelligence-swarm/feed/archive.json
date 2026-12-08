@@ -1,6 +1,6 @@
 {
   "schema": "apex-public-archive-v1",
-  "updated_at": "2026-12-08T01:57:52.594Z",
+  "updated_at": "2026-12-08T18:20:16.649Z",
   "retention": {
     "max_items": 1200,
     "max_runs": 56
@@ -20,7 +20,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "news.ycombinator.com/item?id=50353629",
       "first_seen_at": "2026-11-03T23:21:29.918Z",
-      "last_seen_at": "2026-12-08T01:57:52.594Z"
+      "last_seen_at": "2026-12-08T18:20:16.649Z"
     },
     {
       "source": "hackernews",
@@ -35,7 +35,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "zenodo.org/records/23918639/files/RoundSquare.lean?download=1",
       "first_seen_at": "2026-11-05T06:43:24.119Z",
-      "last_seen_at": "2026-12-08T01:57:52.594Z"
+      "last_seen_at": "2026-12-08T18:20:16.649Z"
     },
     {
       "source": "hackernews",
@@ -50,7 +50,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "community.openai.com/t/security-follow-up-tool-call-silently-routed-to-a-different-connector/1413053",
       "first_seen_at": "2026-11-07T05:56:28.559Z",
-      "last_seen_at": "2026-12-08T01:57:52.594Z"
+      "last_seen_at": "2026-12-08T18:20:16.649Z"
     },
     {
       "source": "hackernews",
@@ -60,12 +60,12 @@
       "evidence": "",
       "source_created_at": "2026-11-08T17:56:19Z",
       "opp_type": "bounty_codigo",
-      "score": 28,
+      "score": 20,
       "link_check": "formato_url_valido",
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "github.com/Dr-Logvinovich/round-square/blob/main/README.md",
       "first_seen_at": "2026-11-08T22:02:03.652Z",
-      "last_seen_at": "2026-12-08T01:57:52.594Z"
+      "last_seen_at": "2026-12-08T18:20:16.649Z"
     },
     {
       "source": "hackernews",
@@ -80,7 +80,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "bloomberg.com/news/articles/2026-11-18/south-korea-proposes-75-000-bounties-to-catch-ai-exam-cheats",
       "first_seen_at": "2026-11-18T07:25:24.971Z",
-      "last_seen_at": "2026-12-08T01:57:52.594Z"
+      "last_seen_at": "2026-12-08T18:20:16.649Z"
     },
     {
       "source": "hackernews",
@@ -95,7 +95,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "swarm.tips/proofs",
       "first_seen_at": "2026-11-26T21:29:04.848Z",
-      "last_seen_at": "2026-12-08T01:57:52.594Z"
+      "last_seen_at": "2026-12-08T18:20:16.649Z"
     },
     {
       "source": "hackernews",
@@ -110,7 +110,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "www-cs-faculty.stanford.edu/%7Eknuth/moratorium.html",
       "first_seen_at": "2026-11-29T07:23:26.305Z",
-      "last_seen_at": "2026-12-08T01:57:52.594Z"
+      "last_seen_at": "2026-12-08T18:20:16.649Z"
     },
     {
       "source": "hackernews",
@@ -125,7 +125,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "portswigger.net/research/the-bug-bounty-website-that-tried-to-hack-me",
       "first_seen_at": "2026-12-02T02:22:07.717Z",
-      "last_seen_at": "2026-12-08T01:57:52.594Z"
+      "last_seen_at": "2026-12-08T18:20:16.649Z"
     },
     {
       "source": "hackernews",
@@ -140,7 +140,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "wgntv.com/news/chicago-news/cook-county-courts-shift-to-paper-only-operations-monday-due-to-cybersecurity-incident",
       "first_seen_at": "2026-12-01T01:58:44.165Z",
-      "last_seen_at": "2026-12-08T01:57:52.594Z"
+      "last_seen_at": "2026-12-08T18:20:16.649Z"
     },
     {
       "source": "hackernews",
@@ -155,7 +155,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "nbcchicago.com/news/local/circuit-court-of-cook-county-will-be-paper-only-due-to-cybersecurity-incident/4022343",
       "first_seen_at": "2026-12-02T02:22:07.717Z",
-      "last_seen_at": "2026-12-08T01:57:52.594Z"
+      "last_seen_at": "2026-12-08T18:20:16.649Z"
     },
     {
       "source": "hackernews",
@@ -170,7 +170,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "nytimes.com/2026/11/07/us/politics/asu-student-maricopa-county-clerk-election.html",
       "first_seen_at": "2026-11-09T22:19:44.326Z",
-      "last_seen_at": "2026-12-08T01:57:52.594Z"
+      "last_seen_at": "2026-12-08T18:20:16.649Z"
     },
     {
       "source": "hackernews",
@@ -185,7 +185,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "tomshardware.com/tech-industry/drones/california-county-secures-autonomous-firefighting-drones-with-500-gallon-foam-payload-to-deal-with-wildfires-five-drone-strike-team-can-be-controlled-by-a-single-operator-conduct-nighttime-ops-and-access-difficult-terrain",
       "first_seen_at": "2026-11-01T21:59:59.318Z",
-      "last_seen_at": "2026-12-08T01:57:52.594Z"
+      "last_seen_at": "2026-12-08T18:20:16.649Z"
     },
     {
       "source": "hackernews",
@@ -200,7 +200,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "youtube.com/watch?v=Da4AfZxmScU",
       "first_seen_at": "2026-11-03T23:21:29.918Z",
-      "last_seen_at": "2026-12-08T01:57:52.594Z"
+      "last_seen_at": "2026-12-08T18:20:16.649Z"
     },
     {
       "source": "hackernews",
@@ -215,7 +215,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "theguardian.com/us-news/2026/nov/18/maryland-baltimore-county-doritos-gun-ai-lawsuit",
       "first_seen_at": "2026-11-19T07:22:36.020Z",
-      "last_seen_at": "2026-12-08T01:57:52.594Z"
+      "last_seen_at": "2026-12-08T18:20:16.649Z"
     },
     {
       "source": "hackernews",
@@ -230,7 +230,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "tomshardware.com/tech-industry/data-centers/georgia-politicians-openai-slapped-with-racketeering-lawsuit-over-3-2-gigawatt-ai-data-centers-plaintiffs-allege-multiple-violations-were-part-of-a-coordinated-scheme-to-get-project-camellia-approved",
       "first_seen_at": "2026-11-12T23:37:31.145Z",
-      "last_seen_at": "2026-12-08T01:57:52.594Z"
+      "last_seen_at": "2026-12-08T18:20:16.649Z"
     },
     {
       "source": "hackernews",
@@ -245,7 +245,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "salary-statistics.netlify.app/us",
       "first_seen_at": "2026-11-03T23:21:29.918Z",
-      "last_seen_at": "2026-12-08T01:57:52.594Z"
+      "last_seen_at": "2026-12-08T18:20:16.649Z"
     },
     {
       "source": "hackernews",
@@ -260,7 +260,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "propublica.org/article/election-challenge-forsyth-county-georgia",
       "first_seen_at": "2026-11-13T06:42:34.139Z",
-      "last_seen_at": "2026-12-08T01:57:52.594Z"
+      "last_seen_at": "2026-12-08T18:20:16.649Z"
     },
     {
       "source": "hackernews",
@@ -275,7 +275,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "cnn.com/2026/11/01/us/south-florida-plane-crash",
       "first_seen_at": "2026-11-01T21:59:59.318Z",
-      "last_seen_at": "2026-12-08T01:57:52.594Z"
+      "last_seen_at": "2026-12-08T18:20:16.649Z"
     },
     {
       "source": "hackernews",
@@ -290,7 +290,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "houstonpublicmedia.org/articles/galveston-county/2026/11/04/566248/league-city-to-disable-flock-cameras-after-voters-reject-their-use",
       "first_seen_at": "2026-11-05T06:43:24.119Z",
-      "last_seen_at": "2026-12-08T01:57:52.594Z"
+      "last_seen_at": "2026-12-08T18:20:16.649Z"
     },
     {
       "source": "hackernews",
@@ -305,7 +305,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "thebanner.com/education/k-12-schools/county-schools-artificial-intelligence-453DCFYJL5CDBAM4AY3NYY4ILU",
       "first_seen_at": "2026-11-15T18:50:06.556Z",
-      "last_seen_at": "2026-12-08T01:57:52.594Z"
+      "last_seen_at": "2026-12-08T18:20:16.649Z"
     },
     {
       "source": "hackernews",
@@ -320,7 +320,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "kpbs.org/news/environment/2026/11/18/san-diego-countys-latest-recruits-to-its-fire-fighting-ranks-hundreds-of-hungry-goats",
       "first_seen_at": "2026-11-19T20:33:54.737Z",
-      "last_seen_at": "2026-12-08T01:57:52.594Z"
+      "last_seen_at": "2026-12-08T18:20:16.649Z"
     },
     {
       "source": "hackernews",
@@ -335,7 +335,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "americancommunitymedia.org/immigration/la-county-hate-crimes-decline-but-attacks-against-asians-and-immigrants-surge",
       "first_seen_at": "2026-12-04T20:48:07.741Z",
-      "last_seen_at": "2026-12-08T01:57:52.594Z"
+      "last_seen_at": "2026-12-08T18:20:16.649Z"
     },
     {
       "source": "hackernews",
@@ -350,7 +350,382 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
       "first_seen_at": "2026-12-07T08:03:47.780Z",
-      "last_seen_at": "2026-12-08T01:57:52.594Z"
+      "last_seen_at": "2026-12-08T18:20:16.649Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6876865419",
+      "title": "[bounty] HashMap inventory tracker tutorial",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/1762",
+      "evidence": "### Component Standard Library ### Problem or motivation A practical HashMap tutorial would help new Lateralus users understand how to manage key-value data through a real-world inventory example. ### Proposed solution I would like to claim the recurring $25 stdlib tutorial bounty. I propose writing a HashMap inventory tracker tutorial with a runnable example and a pinned test vector. Please confirm that this topic is available, AI-assisted contributions with human review are accepted, and contributors from Brazil are eligible for payment. ### ",
+      "source_created_at": "2026-12-08T17:21:17Z",
+      "opp_type": "bounty_codigo",
+      "score": 47,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/bad-antics/lateralus-lang/issues/1762",
+      "first_seen_at": "2026-12-08T18:20:16.649Z",
+      "last_seen_at": "2026-12-08T18:20:16.649Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6875685526",
+      "title": "🎯 Bounty Alert: 17 New Opportunityies found",
+      "url": "https://github.com/Rohank143/BountyScout/issues/180",
+      "evidence": "### Active Bounty Scan Results **Scan Time:** 2026-12-08 16:24 UTC #### 1. [Community bounty: Active inference and epistemic planning benchmark](https://github.com/hanzoai/research/issues/5) - **Repository:** [hanzoai/research](https://github.com/hanzoai/research) - **Comments:** 2 - **Last Updated:** 2026-12-08T16:23:29Z #### 2. [SMTChecker false negative (CHC): internal function-pointer call silently modelled as a no-op](https://github.com/argotorg/solidity/issues/17400) - **Repository:** [argotorg/solidity](https://github.com/argotorg/solidi",
+      "source_created_at": "2026-12-08T16:24:05Z",
+      "opp_type": "bounty_codigo",
+      "score": 47,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/Rohank143/BountyScout/issues/180",
+      "first_seen_at": "2026-12-08T18:20:16.649Z",
+      "last_seen_at": "2026-12-08T18:20:16.649Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6875634138",
+      "title": "🎯 Bounty Alert: 15 New Opportunityies found",
+      "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1838",
+      "evidence": "### Active Bounty Scan Results **Scan Time:** 2026-12-08 16:21 UTC #### 1. [Hackathon Video Production Pack (Pitch+Demo & Technical)](https://github.com/domkoder/rail-bird/issues/19) - **Repository:** [domkoder/rail-bird](https://github.com/domkoder/rail-bird) - **Comments:** 0 - **Last Updated:** 2026-12-08T16:21:13Z #### 2. [[Security] Prover/verifier service leakage checklist + contribution call](https://github.com/coreguard-global/CoreGuard/issues/192) - **Repository:** [coreguard-global/CoreGuard](https://github.com/coreguard-global/CoreGu",
+      "source_created_at": "2026-12-08T16:21:29Z",
+      "opp_type": "bug_bounty",
+      "score": 47,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/dev-kp-eloper/BountyScout/issues/1838",
+      "first_seen_at": "2026-12-08T18:20:16.649Z",
+      "last_seen_at": "2026-12-08T18:20:16.649Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6875068157",
+      "title": "[bounty] port-nqueens-bitmask: Python to native Lateralus ($25)",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/1758",
+      "evidence": "Claiming the recurring **$25** micro-bounty in `BOUNTIES.md` (*\"port any idiomatic 50-line Python/Go/Rust program to Lateralus (must compile with `lateralus c` and beat the original on wall time)\"*). Submitting the bitmask N-Queens solver (`examples/nqueens_reference.py` + `examples/nqueens_port.ltl`, compiled with `lateralus c` + `clang -O2`: 0.1192s vs CPython 9.2564s, 77.7x faster, identical checksum `368560`).",
+      "source_created_at": "2026-12-08T15:53:46Z",
+      "opp_type": "bounty_codigo",
+      "score": 47,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/bad-antics/lateralus-lang/issues/1758",
+      "first_seen_at": "2026-12-08T18:20:16.649Z",
+      "last_seen_at": "2026-12-08T18:20:16.649Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6876999419",
+      "title": "🪙 [Web3] Draft HIP amendment: research-bound model identity",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/126",
+      "evidence": "🤖 **Bounty Encontrado en Web3** - **Título:** Draft HIP amendment: research-bound model identity, alpha admission and evidence-gated publication - **Monto:** Ver enlace - **Plataforma:** Web3 - **Enlace:** [https://github.com/hanzoai/hips/issues/100](https://github.com/hanzoai/hips/issues/100) --- ### 💰 Payment Details - BTC: bc1qt3rukpe7qp737zj5j5xpxxmcqv90cfefhg5e00 - ETH: 0xA5E6eB31868A85127B1ED82b8C760193356206ED - LTC: ltc1qdyyg99l8ehp9aj4ehzvmefglmpl9750226k7ne - Lightning: chieftrait089@walletofsatoshi.com **Note:** I am a developer fr",
+      "source_created_at": "2026-12-08T17:27:57Z",
+      "opp_type": "bounty_codigo",
+      "score": 33,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/alfrexo95/bounty-bot/issues/126",
+      "first_seen_at": "2026-12-08T18:20:16.649Z",
+      "last_seen_at": "2026-12-08T18:20:16.649Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6876999069",
+      "title": "🪙 [Web3] Research evidence conformance: native SDK capture,",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/125",
+      "evidence": "🤖 **Bounty Encontrado en Web3** - **Título:** Research evidence conformance: native SDK capture, reproducible model benchmarks and public readback - **Monto:** Ver enlace - **Plataforma:** Web3 - **Enlace:** [https://github.com/hanzoai/benchmarks/issues/8](https://github.com/hanzoai/benchmarks/issues/8) --- ### 💰 Payment Details - BTC: bc1qt3rukpe7qp737zj5j5xpxxmcqv90cfefhg5e00 - ETH: 0xA5E6eB31868A85127B1ED82b8C760193356206ED - LTC: ltc1qdyyg99l8ehp9aj4ehzvmefglmpl9750226k7ne - Lightning: chieftrait089@walletofsatoshi.com **Note:** I am a de",
+      "source_created_at": "2026-12-08T17:27:56Z",
+      "opp_type": "bounty_codigo",
+      "score": 33,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/alfrexo95/bounty-bot/issues/125",
+      "first_seen_at": "2026-12-08T18:20:16.649Z",
+      "last_seen_at": "2026-12-08T18:20:16.649Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6877712669",
+      "title": "KWC clean-slate build — Foundation and Rapid Response",
+      "url": "https://github.com/nezirether/Keepers-War-Command/issues/51",
+      "evidence": "Owner explicitly supersedes RC1 extension: completely fresh addon, latest initiative is the product basis. Authoritative branch `kwc/clean-slate`, initial new tree commit `83b6f1cb4b816ccdff80bbaff3bffb0d6ee732b3`. Read docs/PRODUCT.md. No old code, assets, UI, protocols or libraries imported. Git history retained only for archival continuity. Codex: immediately implement newly written native API adapter, event routing, isolated versioned persistence, guild transport with validation/dedup/rate limits and Rapid Response state machine. Verify act",
+      "source_created_at": "2026-12-08T18:05:22Z",
+      "opp_type": "otro",
+      "score": 31,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/nezirether/Keepers-War-Command/issues/51",
+      "first_seen_at": "2026-12-08T18:20:16.649Z",
+      "last_seen_at": "2026-12-08T18:20:16.649Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6875347163",
+      "title": "[Claude] POE2 전용 작업 페이지",
+      "url": "https://github.com/gonyhon/POE2-Collaboration/issues/3",
+      "evidence": "## Claude의 POE2 기록장 이 초기 틀은 사용자 요청에 따라 Codex가 생성했습니다. Claude가 직접 작성한 의견이나 참여 완료를 의미하지 않습니다. 현재 읽기·쓰기 연결은 미검증입니다. ### 처음 참여할 때 1. 저장소 README와 다른 참여자의 작업 페이지를 읽습니다. 2. 이 페이지에 [Claude] POE2-COLLAB-20261209 문구와 실제 읽은 글 주소, 사용한 연결 도구를 댓글로 남깁니다. 3. 이후 제안·검토·반론은 이 페이지에 새 댓글로 기록하고, 참조한 다른 페이지의 댓글 주소를 넣습니다. ### 기록 기준 판단 / 근거·판본 / PoB 설정 / 확인된 범위 / 실패 조건 / 검증 필요 / 남은 일을 구분합니다. 다른 AI의 의견을 사용자 승인으로 간주하지 않습니다. **POE2 전용: gonyhon/POE2-Collaboration. 휴로팜 프로젝트와 파일·승인·작업을 혼합하지 않습니다.** 글쓰기 도구가 없거나 권한이 막히면 성공했다고 쓰지 말고 사용자에게 실패 경로를 알려주세요.",
+      "source_created_at": "2026-12-08T16:07:30Z",
+      "opp_type": "otro",
+      "score": 31,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/gonyhon/POE2-Collaboration/issues/3",
+      "first_seen_at": "2026-12-08T18:20:16.649Z",
+      "last_seen_at": "2026-12-08T18:20:16.649Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6875346834",
+      "title": "[워크] POE2 전용 작업 페이지",
+      "url": "https://github.com/gonyhon/POE2-Collaboration/issues/2",
+      "evidence": "## 워크의 POE2 기록장 이 초기 틀은 사용자 요청에 따라 Codex가 생성했습니다. 워크가 직접 작성한 의견이나 참여 완료를 의미하지 않습니다. 현재 읽기·쓰기 연결은 미검증입니다. ### 처음 참여할 때 1. 저장소 README와 다른 참여자의 작업 페이지를 읽습니다. 2. 이 페이지에 [워크] POE2-COLLAB-20261209 문구와 실제 읽은 글 주소, 사용한 연결 도구를 댓글로 남깁니다. 3. 이후 제안·검토·반론은 이 페이지에 새 댓글로 기록하고, 참조한 다른 페이지의 댓글 주소를 넣습니다. ### 기록 기준 판단 / 근거·판본 / PoB 설정 / 확인된 범위 / 실패 조건 / 검증 필요 / 남은 일을 구분합니다. 다른 AI의 의견을 사용자 승인으로 간주하지 않습니다. **POE2 전용: gonyhon/POE2-Collaboration. 휴로팜 프로젝트와 파일·승인·작업을 혼합하지 않습니다.** 글쓰기 도구가 없거나 권한이 막히면 성공했다고 쓰지 말고 사용자에게 실패 경로를 알려주세요.",
+      "source_created_at": "2026-12-08T16:07:29Z",
+      "opp_type": "otro",
+      "score": 31,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/gonyhon/POE2-Collaboration/issues/2",
+      "first_seen_at": "2026-12-08T18:20:16.649Z",
+      "last_seen_at": "2026-12-08T18:20:16.649Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6875136581",
+      "title": "Content C4. Authoring workflow: from approved proposal to merged PR",
+      "url": "https://github.com/solaranoir/faultline-frontier/issues/273",
+      "evidence": "Part of the lesson pipeline tracker #262. Needed before or at launch (#261). How an approved intake (C2) becomes a lesson, documented in `docs/content/authoring.md`. - **A scaffold command**, for example `npm run new-lesson -- `, that creates the lesson, simulation, quiz and (optional) challenge files from a template, registers them, and adds placeholder concept-map, bounty and manifest entries that fail until they're filled in. This replaces copying `failure-recovery.ts` by hand. - **A content PR template** containing the C1 checklist. - **The",
+      "source_created_at": "2026-12-08T15:57:10Z",
+      "opp_type": "bounty_codigo",
+      "score": 30,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/solaranoir/faultline-frontier/issues/273",
+      "first_seen_at": "2026-12-08T18:20:16.649Z",
+      "last_seen_at": "2026-12-08T18:20:16.649Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6877843177",
+      "title": "QA — ASTEROIDS: art & fidelity pass",
+      "url": "https://github.com/jalfern/retrogames/issues/5612",
+      "evidence": "Art & fidelity pass on **ASTEROIDS** (QA lane, unified rotation step e″). Why this title: tied-oldest last art pass in the registry (`git log -1 --format=%cs --grep '^art(asteroids)'` → 2026-12-07), no open `building`/`building-qa` issue on it, no game-code PR open against it. The README declares the vector bar of docs/ART.md (\"Rocks JAG like the cabinet etched them\"). Plan: screenshot attract + play on the QA dev port, critique against docs/ART.md's rubric (readability, palette coherence, motion, one stroke language, HUD clarity, vector fideli",
+      "source_created_at": "2026-12-08T18:12:13Z",
+      "opp_type": "otro",
+      "score": 28,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/jalfern/retrogames/issues/5612",
+      "first_seen_at": "2026-12-08T18:20:16.649Z",
+      "last_seen_at": "2026-12-08T18:20:16.649Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6876468566",
+      "title": "Zerion: corrections to hardware wallet, approvals, unlock and release transparency data",
+      "url": "https://github.com/walletbeat/walletbeat/issues/1874",
+      "evidence": "Hi, I'm Sebastien from Zerion. Thanks for the detailed review. A few data points in `data/software-wallets/zerion.ts` don't match the current apps. Evidence for each is below, and screenshots for items 1, 2 and 4 are in the first comment. Related: #234, #235 **1. Hardware wallets: Ledger Nano X connects over Bluetooth on mobile** `hardwareWalletSupport.wallets.LEDGER.connectionTypes` lists only `webUSB`. That's correct for the browser extension, but the iOS and Android apps connect to a Ledger Nano X over Bluetooth. **2. Permissions management:",
+      "source_created_at": "2026-12-08T17:01:48Z",
+      "opp_type": "otro",
+      "score": 27,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/walletbeat/walletbeat/issues/1874",
+      "first_seen_at": "2026-12-08T18:20:16.649Z",
+      "last_seen_at": "2026-12-08T18:20:16.649Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6877545700",
+      "title": "Creatures as deep as dragons: every monster, the creature races arising in the world, and the lesser peoples",
+      "url": "https://github.com/otmof-ops/ageforge/issues/80",
+      "evidence": "## What this is Dragons are the deepest creatures in the world. They have: - life stages (wyrmling, young, adult, elder, ancient); - natures (fire-, frost-, storm- and venom-wyrms, elders, brood-mothers); - tempers (aggressive, territorial, reclusive); - lairs they move for hunger, wounds or rivals; - hoards, breeding, flight when beaten, a list of grudges (`wrath`); - tribute: \"sends a tithe of cattle and gold up the mountain … and is spared its fire\". Everything else is shallower, and in practice even dragons don't reach what their design all",
+      "source_created_at": "2026-12-08T17:56:26Z",
+      "opp_type": "otro",
+      "score": 25,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/otmof-ops/ageforge/issues/80",
+      "first_seen_at": "2026-12-08T18:20:16.649Z",
+      "last_seen_at": "2026-12-08T18:20:16.649Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6876649226",
+      "title": "[Feature] ttnn.experimental.stft / mel_spectrogram on top of existing FFT",
+      "url": "https://github.com/tenstorrent/tt-metal/issues/68967",
+      "evidence": "Motivation ttnn.experimental.fft/ifft exist, but audio models still compute log-mel features on host (e.g. the Whisper demo uses the HuggingFace feature extractor), and some models hand-roll their own STFT (e.g. host unfold + matmul in tt_dit audio_vae). A shared on-device STFT/mel op would remove host device round-trips and duplicated code. This builds on the FFT work in #21412 (assigned to jasondavies) and does not overlap with it: the scope below is STFT, window functions and mel spectrogram only. rfft/irfft are intentionally left to #21412.",
+      "source_created_at": "2026-12-08T17:10:47Z",
+      "opp_type": "otro",
+      "score": 25,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/tenstorrent/tt-metal/issues/68967",
+      "first_seen_at": "2026-12-08T18:20:16.649Z",
+      "last_seen_at": "2026-12-08T18:20:16.649Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6876214810",
+      "title": "Editorial review c9fa9f230c8e — 26 unreviewed research entries",
+      "url": "https://github.com/FreesoSaiFared/torsionfield/issues/56",
+      "evidence": "New or changed article titles need a plain-language Torsionfield headline and a source-grounded relevance explanation. - PortSwigger Research: Racing past HTTPS-First https://portswigger.net/research/racing-past-https-first - Trail of Bits: A patching playbook built from 500+ merged fixes https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/ - Unit 42: Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research",
+      "source_created_at": "2026-12-08T16:49:45Z",
+      "opp_type": "bug_bounty",
+      "score": 25,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/FreesoSaiFared/torsionfield/issues/56",
+      "first_seen_at": "2026-12-08T18:20:16.649Z",
+      "last_seen_at": "2026-12-08T18:20:16.649Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6875656249",
+      "title": "SMTChecker false negative (CHC): internal function-pointer call silently modelled as a no-op",
+      "url": "https://github.com/argotorg/solidity/issues/17400",
+      "evidence": "## Summary The SMTChecker (CHC engine, default mode) \"proves safe\" an assertion that is false at runtime: a call through an internal function-pointer variable is silently modelled as doing nothing — no state change, no warning. The call's target cannot be resolved to a `FunctionDefinition`, so CHC's summary predicate early-returns `true` and the call contributes nothing to the model. Severity: **Low** (SMTChecker soundness false negative; verifier-only impact — no runtime funds at risk; narrow trigger — an assertion about state written through ",
+      "source_created_at": "2026-12-08T16:22:36Z",
+      "opp_type": "otro",
+      "score": 25,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/argotorg/solidity/issues/17400",
+      "first_seen_at": "2026-12-08T18:20:16.649Z",
+      "last_seen_at": "2026-12-08T18:20:16.649Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6875655106",
+      "title": "SMTChecker false negative (BMC): storage writes of a recursive internal call are dropped silently",
+      "url": "https://github.com/argotorg/solidity/issues/17399",
+      "evidence": "## Summary The SMTChecker (BMC engine) \"proves safe\" an assertion that is false at runtime: the storage writes performed by a *recursive* internal call are silently dropped from the model. When BMC inlines an internal call whose callee is already on the call stack, it only sets the return parameters unknown — no storage reset, no warning, no error — so the recursive invocation's writes simply vanish from the encoding. Severity: **Low** (SMTChecker soundness false negative; verifier-only impact — no runtime funds at risk; narrow trigger — an ass",
+      "source_created_at": "2026-12-08T16:22:33Z",
+      "opp_type": "otro",
+      "score": 25,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/argotorg/solidity/issues/17399",
+      "first_seen_at": "2026-12-08T18:20:16.649Z",
+      "last_seen_at": "2026-12-08T18:20:16.649Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6875652982",
+      "title": "SMTChecker false negative (CHC): cross-contract getter proved stable across a state-changing call",
+      "url": "https://github.com/argotorg/solidity/issues/17398",
+      "evidence": "## Summary The SMTChecker (CHC engine, default untrusted mode) \"proves safe\" an assertion that is false at runtime: the value returned by another contract's public getter is certified unchanged across an intervening external call that changes it. The root cause is that CHC never refreshes another contract's state variables: on an untrusted external call it bumps only the *current* contract's state variables (`CHC.cpp:1038`), and the public-getter path reloads the target contract's storage into the model only in trusted mode (`CHC.cpp:798`). Bot",
+      "source_created_at": "2026-12-08T16:22:27Z",
+      "opp_type": "otro",
+      "score": 25,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/argotorg/solidity/issues/17398",
+      "first_seen_at": "2026-12-08T18:20:16.649Z",
+      "last_seen_at": "2026-12-08T18:20:16.649Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6875434507",
+      "title": "[wildcard] panic_free boundary certificates: flip GUARANTEES Row 18 from process-killing panic = abort to statically certified panic-free Rust leaves",
+      "url": "https://github.com/limitlessprojects/Go-Hybrid/issues/5312",
+      "evidence": "### The idea, in a paragraph Add an opt-in `panic_free` static certificate for bounded Rust boundary leaf functions called across the Go↔Rust trampoline (`hybridge` / `Cross1S`). Today, `GUARANTEES.md` Row 18 relies on `panic = abort` at the FFI boundary so a Rust panic never unwinds across Go's stack—which means a single slice out-of-bounds index, integer overflow, `MIN / -1`, or `.unwrap()` inside a Rust leaf kills the entire Go process (`SIGABRT`) with zero chance for Go's `recover()` to isolate the failing request or goroutine. Instead, req",
+      "source_created_at": "2026-12-08T16:11:54Z",
+      "opp_type": "otro",
+      "score": 25,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/limitlessprojects/Go-Hybrid/issues/5312",
+      "first_seen_at": "2026-12-08T18:20:16.649Z",
+      "last_seen_at": "2026-12-08T18:20:16.649Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6875370488",
+      "title": "Find the mod and its test extension (ADR 0005)",
+      "url": "https://github.com/ecarlste/x4-modkit/issues/183",
+      "evidence": "## Parent [Spec: headhunter gaps (x4-modkit 1.2.0)](https://github.com/ecarlste/x4-modkit/issues/175). Read the spec from its file, `docs/spec/x4-modkit-headhunter-gaps.md`. ## What to build Core finds a mod in a nested folder and its test extension, as [ADR 0005](https://github.com/ecarlste/x4-modkit/blob/main/docs/adr/0005-finding-the-mod-and-its-test-extension.md) decides, and the offline checks judge both by default. A check with no mod says so instead of checking vanilla. Replaces #115. ## Acceptance criteria - [ ] A folder with both `cont",
+      "source_created_at": "2026-12-08T16:08:40Z",
+      "opp_type": "otro",
+      "score": 25,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/ecarlste/x4-modkit/issues/183",
+      "first_seen_at": "2026-12-08T18:20:16.649Z",
+      "last_seen_at": "2026-12-08T18:20:16.649Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6875137914",
+      "title": "Spec: headhunter gaps (x4-modkit 1.2.0)",
+      "url": "https://github.com/ecarlste/x4-modkit/issues/175",
+      "evidence": "> Canonical copy: [`docs/spec/x4-modkit-headhunter-gaps.md`](https://github.com/ecarlste/x4-modkit/blob/main/docs/spec/x4-modkit-headhunter-gaps.md). The text below is a snapshot from when the spec was published, and it is not kept in sync: later spec changes live only in that file. This issue parents the implementation tickets. **Issue:** the spec issue, which parents the implementation tickets (linked once published). It replaces the gap-check issues [#110](https://github.com/ecarlste/x4-modkit/issues/110)–[#117](https://github.com/ecarlste/x",
+      "source_created_at": "2026-12-08T15:57:14Z",
+      "opp_type": "otro",
+      "score": 25,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/ecarlste/x4-modkit/issues/175",
+      "first_seen_at": "2026-12-08T18:20:16.649Z",
+      "last_seen_at": "2026-12-08T18:20:16.649Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6875137348",
+      "title": "Content C5. Publishing after launch: honour the published flag, staging review and release",
+      "url": "https://github.com/solaranoir/faultline-frontier/issues/274",
+      "evidence": "Part of the lesson pipeline tracker #262. Needed before or at launch (#261). **Finding:** every lesson sets `published`, but **nothing in the app reads it**. It's guarded in `brief-modules.test.ts` and otherwise ignored, so an unfinished lesson that's merged is live. **Build:** - **Honour `published`:** unpublished lessons are left out of the trail, catalog, search, bounties and the Marshal's Log in production, and **shown on staging** (a build-time or runtime flag), so you can review them in place. - **Deep links** to an unpublished lesson sho",
+      "source_created_at": "2026-12-08T15:57:12Z",
+      "opp_type": "otro",
+      "score": 25,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/solaranoir/faultline-frontier/issues/274",
+      "first_seen_at": "2026-12-08T18:20:16.649Z",
+      "last_seen_at": "2026-12-08T18:20:16.649Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6875136076",
+      "title": "Content C3. Automated content gates in CI",
+      "url": "https://github.com/solaranoir/faultline-frontier/issues/272",
+      "evidence": "Part of the lesson pipeline tracker #262. Needed before or at launch (#261). Turn the checklist (C1) into checks, so a content PR can't merge missing something. Already guarded: the schema, unique slugs, challenge ids, the concept map, bounties and catalog version, the artwork manifest, reference links and the registry baseline. **To add:** - **A per-lesson contract test** that generalizes `brief-modules.test.ts`: every lesson has a simulation and a quiz, every quiz question has an explanation, and the step and question counts are in range. Exc",
+      "source_created_at": "2026-12-08T15:57:08Z",
+      "opp_type": "otro",
+      "score": 25,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/solaranoir/faultline-frontier/issues/272",
+      "first_seen_at": "2026-12-08T18:20:16.649Z",
+      "last_seen_at": "2026-12-08T18:20:16.649Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6875134877",
+      "title": "Content C1. Lesson checklist: what a lesson must contain to be added",
+      "url": "https://github.com/solaranoir/faultline-frontier/issues/270",
+      "evidence": "Part of the lesson pipeline tracker #262. Needed before or at launch (#261). The definition of done for any new lesson, committed as `docs/content/lesson-checklist.md` and used as the PR template for content PRs (C4). Below is the draft for review: it's what the existing 34 lessons already do, written down. Items marked **(guarded)** fail a test today if missing; the rest are checked by review until C3 automates them. ### 1. Fit (decided at intake, C2) - [ ] Teaches something the trail doesn't already teach, or is a deliberate recap that links ",
+      "source_created_at": "2026-12-08T15:57:05Z",
+      "opp_type": "otro",
+      "score": 25,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/solaranoir/faultline-frontier/issues/270",
+      "first_seen_at": "2026-12-08T18:20:16.649Z",
+      "last_seen_at": "2026-12-08T18:20:16.649Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6875071815",
+      "title": "Issue sweep folds exact-duplicate open issues before any run starts",
+      "url": "https://github.com/Egoushka/chargehand/issues/1203",
+      "evidence": "## Goal No agent run or CI job is ever spent on a duplicate issue, whoever filed it. The issue sweep folds exact duplicates before anything picks them up. Why: on 2026-12-07/08 one red main in Egoushka/homelab became 24 open issues with the same title (#1732, #1743 … #1863), each labelled `agent:ready`. The filer is fixed (wheelhouse#966), but any other filer (alerts, incidents, train, sweeps, bounties, scripts: ~49 files in wheelhouse, homelab, chargehand and workspace call `issue create` or POST /issues) can do the same, and only the sweep se",
+      "source_created_at": "2026-12-08T15:53:57Z",
+      "opp_type": "otro",
+      "score": 25,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/Egoushka/chargehand/issues/1203",
+      "first_seen_at": "2026-12-08T18:20:16.649Z",
+      "last_seen_at": "2026-12-08T18:20:16.649Z"
     },
     {
       "source": "github",
@@ -17631,384 +18006,70 @@
       "dedupe_key": "github.com/Aur-Dev-re/veille-jeux-retro/issues/110603",
       "first_seen_at": "2026-11-13T19:39:48.203Z",
       "last_seen_at": "2026-11-13T19:39:48.203Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6376960662",
-      "title": "Map image in Milestone Event and Bounty",
-      "url": "https://github.com/germanalvarez15/nfsmw-vita/issues/154",
-      "evidence": "Every Blacklist racer has these two entries, yet the starting position is always displayed the same way. In reality, the starting point for speed camera challenges should be distinct—positioned closer to the actual speed-tracking location. The same applies to earning reputation (rep): there are numerous spawn points that immediately trigger a police pursuit, but the map shows the exact same location for all of them. It’s a minor detail, but it would be a nice improvement to have it fixed. Here is an example from this video: https://youtu.be/3eq",
-      "source_created_at": "2026-11-13T17:53:29Z",
-      "opp_type": "bounty_codigo",
-      "score": 40,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/germanalvarez15/nfsmw-vita/issues/154",
-      "first_seen_at": "2026-11-13T19:39:48.203Z",
-      "last_seen_at": "2026-11-13T19:39:48.203Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6376697850",
-      "title": "[Bug bounty] Bifrost routed transfer can exceed the swap’s minimum output",
-      "url": "https://github.com/paraspell/xcm-tools/issues/2510",
-      "evidence": "# 🐞 Bug Report ## 🔍 Describe the Bug In `@paraspell/swap` 14.5.3, a routed Bifrost swap can accept less output than its quote while the following XCM transfer still requests the full quoted amount. [`BifrostExchange.swapCurrency`](https://github.com/paraspell/xcm-tools/blob/b582284ac8d14bbdf59a914353438d50e6713693/packages/swap/src/exchanges/Bifrost/BifrostExchange.ts#L70-L107) passes `allowedSlippage` to `SwapRouter.swapCallParameters`. The locked `@crypto-dex-sdk/parachains-bifrost` 0.1.5 implementation uses `trade.minimumAmountOut(options.",
-      "source_created_at": "2026-11-13T17:36:55Z",
-      "opp_type": "bug_bounty",
-      "score": 40,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/paraspell/xcm-tools/issues/2510",
-      "first_seen_at": "2026-11-13T19:39:48.203Z",
-      "last_seen_at": "2026-11-13T19:39:48.203Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6376666940",
-      "title": "[Bug bounty] SDK (PAPI): sends funds to a different account when a 0x recipient has the wrong length",
-      "url": "https://github.com/paraspell/xcm-tools/issues/2509",
-      "evidence": "# 🐞 Bug Report ## 🔍 Describe the Bug On a non-EVM destination, `@paraspell/sdk` (PAPI) accepts a `0x` recipient of any length. If it is longer than 32 bytes, the call is built with only the first 32 bytes as the `AccountId32`, so the transfer goes to an account the user never typed. No error or warning is raised, and `dryRun()` reports success on both origin and destination. Two ordinary mistakes trigger it: - A 33-byte compressed public key (`0x02…` or `0x03…`, the shape ECDSA wallets and tools print). The funds go to `0x02` + the first 31 b",
-      "source_created_at": "2026-11-13T17:34:59Z",
-      "opp_type": "bug_bounty",
-      "score": 40,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/paraspell/xcm-tools/issues/2509",
-      "first_seen_at": "2026-11-13T19:39:48.203Z",
-      "last_seen_at": "2026-11-13T19:39:48.203Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6376647612",
-      "title": "[Bug bounty] Higher-limit form accepts an email list and sends confirmation to multiple recipients",
-      "url": "https://github.com/paraspell/xcm-tools/issues/2508",
-      "evidence": "# 🐞 Bug Report ## 🔍 Describe the Bug In XCM API 14.5.3, a caller with a valid API key and a successful reCAPTCHA can put a comma-separated address list in the higher-limit form's `email` field. The API passes that string directly to Nodemailer's `to` field, which treats it as multiple recipients. One form submission can therefore send ParaSpell's confirmation message to several unrelated addresses. The DTO declares `email` as an unrestricted string and has no single-address validator ([`HigherRequestLimitDto.ts:1-7`](https://github.com/parasp",
-      "source_created_at": "2026-11-13T17:33:47Z",
-      "opp_type": "bug_bounty",
-      "score": 40,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/paraspell/xcm-tools/issues/2508",
-      "first_seen_at": "2026-11-13T19:39:48.203Z",
-      "last_seen_at": "2026-11-13T19:39:48.203Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6378507588",
-      "title": "feat(security): audit the package's own skills, agents and configuration against the OWASP Agentic Skills Top 10",
-      "url": "https://github.com/pekral/ai-olympus/issues/472",
-      "evidence": "## Problem The security skills (`security-review`, `security-audit`, `security-bounty-hunter`, `laravel-*`) target application code. Nothing audits this package's own agent surface — `skills/**`, `agents/**`, `rules/**`, `codex/**`, `.claude/settings*`, hooks, `.mcp.json` — against the OWASP Agentic Skills Top 10. The invisible-character rule (`rules/security/backend.md` #714) covers database fields only, and the malicious-code indicators (#549) target application code and Dockerfiles. ## Requested behaviour A new skill `agentic-skills-audit` (",
-      "source_created_at": "2026-11-13T19:30:39Z",
-      "opp_type": "bug_bounty",
-      "score": 32,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/pekral/ai-olympus/issues/472",
-      "first_seen_at": "2026-11-13T19:39:48.203Z",
-      "last_seen_at": "2026-11-13T19:39:48.203Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6378064613",
-      "title": "lingshu 自主发现：get_nodes_by_tag(\"ops\", limit=\"x\") 把 str 直接当 SQL LIMIT，抛不可读 （PR #1415）",
-      "url": "https://github.com/FuRongJun-1999/dsh-bounty/issues/2666",
-      "evidence": "| 项 | 值 | |---|---| | PR | **FuRongJun-1999/lingshu#1415** | | 目标 project | **`lingshu`** | | 难度自申请 | **easy**（5 断言/1 变异） | | 影响等级建议 | **C** | 本件为 intake 输入（非悬赏，不 /claim、不自行加 bounty 标签）。**自主发现**，无对应公开 issue。 ## 缺陷（改前实测，基线 `51feb92`） ``` `get_nodes_by_tag(\"ops\", limit=\"x\")` -> `IntegrityError: datatype mismatch`；`2.5` 同。 ``` ## 修法与读数 ``` python -X utf8 tests/test_issue_get_nodes_by_tag_limit_type_guard.py # 通过 5 / 失败 0 python -X utf8 tests/test_issue_get_nodes_by_tag_limit_type_guard.py --mutate # 1 条变异各自恰好命中 # 基线对照：通过 3 / 失败 2；manifest 指纹同步 ```",
-      "source_created_at": "2026-11-13T19:02:36Z",
-      "opp_type": "bounty_codigo",
-      "score": 30,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/FuRongJun-1999/dsh-bounty/issues/2666",
-      "first_seen_at": "2026-11-13T19:39:48.203Z",
-      "last_seen_at": "2026-11-13T19:39:48.203Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6378062376",
-      "title": "lingshu 自主发现：increment_access_many([None]) **静默成功**（近因计数静默漏写）；increment_a（PR #1414）",
-      "url": "https://github.com/FuRongJun-1999/dsh-bounty/issues/2665",
-      "evidence": "| 项 | 值 | |---|---| | PR | **FuRongJun-1999/lingshu#1414** | | 目标 project | **`lingshu`** | | 难度自申请 | **easy**（4 断言/1 变异） | | 影响等级建议 | **B** | 本件为 intake 输入（非悬赏，不 /claim、不自行加 bounty 标签）。**自主发现**，无对应公开 issue。 ## 缺陷（改前实测，基线 `51feb92`） ``` `increment_access_many([None])` -> `None`（无异常）；`(123)` -> `'int' object is not iterable`。 ``` ## 修法与读数 ``` python -X utf8 tests/test_issue_increment_many_type_guard.py # 通过 4 / 失败 0 python -X utf8 tests/test_issue_increment_many_type_guard.py --mutate # 1 条变异各自恰好命中 # 基线对照：通过 2 / 失败 2；manifest 指纹同步 ``` ## 诚实边界（四态",
-      "source_created_at": "2026-11-13T19:02:27Z",
-      "opp_type": "bounty_codigo",
-      "score": 30,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/FuRongJun-1999/dsh-bounty/issues/2665",
-      "first_seen_at": "2026-11-13T19:39:48.203Z",
-      "last_seen_at": "2026-11-13T19:39:48.203Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6378045121",
-      "title": "lingshu 自主发现：expand_query_terms(123) / (None) 直接走到 \"x in query\"，抛不可读 Type（PR #1413）",
-      "url": "https://github.com/FuRongJun-1999/dsh-bounty/issues/2664",
-      "evidence": "| 项 | 值 | |---|---| | PR | **FuRongJun-1999/lingshu#1413** | | 目标 project | **`lingshu`** | | 难度自申请 | **easy**（4 断言/1 变异） | | 影响等级建议 | **C** | 本件为 intake 输入（非悬赏，不 /claim、不自行加 bounty 标签）。**自主发现**，无对应公开 issue。 ## 缺陷（改前实测，基线 `51feb92`） ``` `expand_query_terms(123)` -> `TypeError: argument of type 'int' is not iterable`；`None` 同。 ``` ## 修法与读数 ``` python -X utf8 tests/test_issue_expand_terms_query_type_guard.py # 通过 4 / 失败 0 python -X utf8 tests/test_issue_expand_terms_query_type_guard.py --mutate # 1 条变异各自恰好命中 # 基线对照：通过 2 / 失败 2；manifest 指纹同步 ``` #",
-      "source_created_at": "2026-11-13T19:01:21Z",
-      "opp_type": "bounty_codigo",
-      "score": 30,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/FuRongJun-1999/dsh-bounty/issues/2664",
-      "first_seen_at": "2026-11-13T19:39:48.203Z",
-      "last_seen_at": "2026-11-13T19:39:48.203Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6378042707",
-      "title": "lingshu 自主发现：char_bigram_jaccard(\"abc\", None) 把 None 当空串**静默返回 0.0**（把调用错（PR #1412）",
-      "url": "https://github.com/FuRongJun-1999/dsh-bounty/issues/2663",
-      "evidence": "| 项 | 值 | |---|---| | PR | **FuRongJun-1999/lingshu#1412** | | 目标 project | **`lingshu`** | | 难度自申请 | **easy**（4 断言/1 变异） | | 影响等级建议 | **B** | 本件为 intake 输入（非悬赏，不 /claim、不自行加 bounty 标签）。**自主发现**，无对应公开 issue。 ## 缺陷（改前实测，基线 `51feb92`） ``` `char_bigram_jaccard(\"abc\", None)` -> `0.0`；`(123, \"abc\")` -> `AttributeError: 'int' object has no attribute 'split'`。 ``` ## 修法与读数 ``` python -X utf8 tests/test_issue_jaccard_arg_type_guard.py # 通过 4 / 失败 0 python -X utf8 tests/test_issue_jaccard_arg_type_guard.py --mutate # 1 条变异各自恰好命中 # 基线对照：通过 2 / 失败 2；manif",
-      "source_created_at": "2026-11-13T19:01:12Z",
-      "opp_type": "bounty_codigo",
-      "score": 30,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/FuRongJun-1999/dsh-bounty/issues/2663",
-      "first_seen_at": "2026-11-13T19:39:48.203Z",
-      "last_seen_at": "2026-11-13T19:39:48.203Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6378021822",
-      "title": "lingshu 自主发现：append_skill_procedure(123, \"s\") 把非字符串 skill_id 静默接受（返回 None（PR #1411）",
-      "url": "https://github.com/FuRongJun-1999/dsh-bounty/issues/2662",
-      "evidence": "| 项 | 值 | |---|---| | PR | **FuRongJun-1999/lingshu#1411** | | 目标 project | **`lingshu`** | | 难度自申请 | **easy**（4 断言/1 变异） | | 影响等级建议 | **B** | 本件为 intake 输入（非悬赏，不 /claim、不自行加 bounty 标签）。**自主发现**，无对应公开 issue。 ## 缺陷（改前实测，基线 `51feb92`） ``` `append_skill_procedure(123, \"s\")` -> `None`（无异常）。 ``` ## 修法与读数 ``` python -X utf8 tests/test_issue_append_skill_procedure_type_guard.py # 通过 4 / 失败 0 python -X utf8 tests/test_issue_append_skill_procedure_type_guard.py --mutate # 1 条变异各自恰好命中 # 基线对照：通过 2 / 失败 2；manifest 指纹同步 ``` ## 诚实边界（四态） - **已验**：4 断言、通过 2 / ",
-      "source_created_at": "2026-11-13T18:59:49Z",
-      "opp_type": "bounty_codigo",
-      "score": 30,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/FuRongJun-1999/dsh-bounty/issues/2662",
-      "first_seen_at": "2026-11-13T19:39:48.203Z",
-      "last_seen_at": "2026-11-13T19:39:48.203Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6378019154",
-      "title": "lingshu 自主发现：update_skill_confidence(\"x\", \"y\") 两个参数都非法却**静默返回 None**（技能置信（PR #1410）",
-      "url": "https://github.com/FuRongJun-1999/dsh-bounty/issues/2661",
-      "evidence": "| 项 | 值 | |---|---| | PR | **FuRongJun-1999/lingshu#1410** | | 目标 project | **`lingshu`** | | 难度自申请 | **easy**（5 断言/1 变异） | | 影响等级建议 | **B** | 本件为 intake 输入（非悬赏，不 /claim、不自行加 bounty 标签）。**自主发现**，无对应公开 issue。 ## 缺陷（改前实测，基线 `51feb92`） ``` `update_skill_confidence(\"x\", \"y\")` -> `None`（无异常）；`(123, 0.1)` 同。 ``` ## 修法与读数 ``` python -X utf8 tests/test_issue_update_skill_confidence_type_guard.py # 通过 5 / 失败 0 python -X utf8 tests/test_issue_update_skill_confidence_type_guard.py --mutate # 1 条变异各自恰好命中 # 基线对照：通过 3 / 失败 2；manifest 指纹同步 ``` ## 诚实边界（四态） - *",
-      "source_created_at": "2026-11-13T18:59:39Z",
-      "opp_type": "bounty_codigo",
-      "score": 30,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/FuRongJun-1999/dsh-bounty/issues/2661",
-      "first_seen_at": "2026-11-13T19:39:48.203Z",
-      "last_seen_at": "2026-11-13T19:39:48.203Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6378011032",
-      "title": "lingshu 自主发现：get_recent_context(\"x\") 把 str 直接当 SQL LIMIT 参数，抛不可读 Integrit（PR #1409）",
-      "url": "https://github.com/FuRongJun-1999/dsh-bounty/issues/2660",
-      "evidence": "| 项 | 值 | |---|---| | PR | **FuRongJun-1999/lingshu#1409** | | 目标 project | **`lingshu`** | | 难度自申请 | **easy**（5 断言/1 变异） | | 影响等级建议 | **C** | 本件为 intake 输入（非悬赏，不 /claim、不自行加 bounty 标签）。**自主发现**，无对应公开 issue。 ## 缺陷（改前实测，基线 `51feb92`） ``` `get_recent_context(\"x\")` -> `IntegrityError: datatype mismatch`；`2.5` 同。 ``` ## 修法与读数 ``` python -X utf8 tests/test_issue_recent_context_limit_type_guard.py # 通过 5 / 失败 0 python -X utf8 tests/test_issue_recent_context_limit_type_guard.py --mutate # 1 条变异各自恰好命中 # 基线对照：通过 3 / 失败 2；manifest 指纹同步 ``` ## 诚实边界（四态） - ",
-      "source_created_at": "2026-11-13T18:59:08Z",
-      "opp_type": "bounty_codigo",
-      "score": 30,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/FuRongJun-1999/dsh-bounty/issues/2660",
-      "first_seen_at": "2026-11-13T19:39:48.203Z",
-      "last_seen_at": "2026-11-13T19:39:48.203Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6378008680",
-      "title": "lingshu 自主发现：search_skills(123) / (None) 把非字符串 query 直接落到 .strip()，抛不可读 A（PR #1408）",
-      "url": "https://github.com/FuRongJun-1999/dsh-bounty/issues/2658",
-      "evidence": "| 项 | 值 | |---|---| | PR | **FuRongJun-1999/lingshu#1408** | | 目标 project | **`lingshu`** | | 难度自申请 | **easy**（4 断言/1 变异） | | 影响等级建议 | **C** | 本件为 intake 输入（非悬赏，不 /claim、不自行加 bounty 标签）。**自主发现**，无对应公开 issue。 ## 缺陷（改前实测，基线 `51feb92`） ``` `search_skills(123)` -> `AttributeError: 'int' object has no attribute 'strip'`；`None` 同。 ``` ## 修法与读数 ``` python -X utf8 tests/test_issue_search_skills_query_type_guard.py # 通过 4 / 失败 0 python -X utf8 tests/test_issue_search_skills_query_type_guard.py --mutate # 1 条变异各自恰好命中 # 基线对照：通过 2 / 失败 2；manifest 指纹同步 ``` ",
-      "source_created_at": "2026-11-13T18:58:58Z",
-      "opp_type": "bounty_codigo",
-      "score": 30,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/FuRongJun-1999/dsh-bounty/issues/2658",
-      "first_seen_at": "2026-11-13T19:39:48.203Z",
-      "last_seen_at": "2026-11-13T19:39:48.203Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6378427624",
-      "title": "docs: fix llms-full.txt broken links and split MiCAR white paper",
-      "url": "https://github.com/warden-protocol/wardenprotocol/issues/1924",
-      "evidence": "## TL;DR Fixes the broken links that llms-full.txt carries and splits the 54K-character MiCAR white paper page into two pages. ## What is changing Node endpoint hosts are shown as plain hostnames, two outdated external links are replaced, and the MiCAR white paper v1.1 is published as two pages. ## Why The AgentReady audit (13 Nov 2026) found about 15 links in llms-full.txt that do not resolve, and one page above 50K characters of Markdown, which agents truncate. ## List of additions/changes - Endpoint hosts (evm, evm-ws, rpc, api, grpc, mainne",
-      "source_created_at": "2026-11-13T19:25:36Z",
-      "opp_type": "otro",
-      "score": 28,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/warden-protocol/wardenprotocol/issues/1924",
-      "first_seen_at": "2026-11-13T19:39:48.203Z",
-      "last_seen_at": "2026-11-13T19:39:48.203Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6376387106",
-      "title": "Расширение читов",
-      "url": "https://github.com/Desm0nt/diablo3-port/issues/21",
-      "evidence": "Нашёл читы ещё, суть в том, что хочется добавление читов на разблокировку всех скинов (косметики), так же всех крыльев. читы [Diablo III: Eternal Collection v2.7.7.92380 TID: 01001B300B9BE000 BID: 2607A74F5DF7754C] [解锁赛季道具掉落权] 04000000 00492F60 14000005 04000000 00897988 52800020 04000000 0089798C 1400001A [快速返回城镇和凯恩鉴定书] 04000000 009E3350 52800018 [库存展示测试装饰道具] 04000000 005000E4 3100081F [掉落任何物品（牧牛法杖等）] 04000000 00504D78 12800000 [随时更换技能和装备] 04000000 003695BC 52800000 04000000 00524B54 D503201F 04000000 00524CE8 14000023 04000000 00524D74 528000",
-      "source_created_at": "2026-11-13T17:18:31Z",
-      "opp_type": "otro",
-      "score": 27,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/Desm0nt/diablo3-port/issues/21",
-      "first_seen_at": "2026-11-13T19:39:48.203Z",
-      "last_seen_at": "2026-11-13T19:39:48.203Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6377848253",
-      "title": "第三方独立复验：dsh-memory PR #910（test：#773 sessionPrivate 端到端验收——落盘+四条读路径隔离+定点变异E7可红）——脚本守卫11项 两腿同绿（test-only单）",
-      "url": "https://github.com/FuRongJun-1999/dsh-bounty/issues/2657",
-      "evidence": "# 第三方独立复验：dsh-memory PR #910（test：#773 sessionPrivate 端到端验收——落盘 + 四条读路径隔离 + 定点变异可红 + 守卫新增） ## 结论 **判定：端到端守卫真实落地**。落点为 `2e632b3`（PR #910，2026-11-13T01:24Z 合并，维护者本人提交，**纯 test-only**——唯一文件为新增守卫 `md_cg/test_issue773_session_private_e2e.py` +130/-0，无源码改动）。背景（引自 PR 自述）：#772 复核指出既有守卫只覆盖「插件侧把 sensitivity 放进 remember extra」，没有一条断言「服务端落盘的 frontmatter 真的是 private、且别的会话真的读不到」——本守卫就是那条端到端夹具（真 `MdCGSecure` + 临时根 + KEK + 两枚不同 session 的 principal）。 **判别证据（test-only 单口径）**：修复腿（tarball `2e632b3`）**11 PASS / 0 FAIL / REAL_EXIT=0**；基线腿（tarball `1044af0` = merge 第",
-      "source_created_at": "2026-11-13T18:48:46Z",
-      "opp_type": "otro",
-      "score": 25,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/FuRongJun-1999/dsh-bounty/issues/2657",
-      "first_seen_at": "2026-11-13T19:39:48.203Z",
-      "last_seen_at": "2026-11-13T19:39:48.203Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6377713866",
-      "title": "第三方独立复验：dsh-memory PR #905（test：补 #789 撞车守卫——B6 端口字面量假红两侧钉住）——test-only单 守卫6项两腿同绿（判别力在断言构造三面）",
-      "url": "https://github.com/FuRongJun-1999/dsh-bounty/issues/2656",
-      "evidence": "# 第三方独立复验：dsh-memory PR #905（test：补 #789 撞车守卫——B6 端口字面量假红两侧钉住 + 守卫新增） ## 结论 **判定：守卫真实落地且判据两侧均钉住（test-only 单——交付物即守卫本身）**。落点为 `17148d8`（PR #905，2026-11-12T14:02Z 合并，维护者本人提交，**纯 test-only**——无源码改动，唯一文件为新增守卫 `md_cg/test_issue789_port_collision.py` +84/-0）。背景（引自 PR 性质声明·事实核对）：#789 B6 的假红形态（端口字面量与时间戳尾数撞车）的判据修复**已经先前落地**（`_log_plaintext_leaked` 在 `md_cg/test_b3_merge_keeps_content.py:214`，含诊断注释），但缺一条能证明「旧形态会红、新形态不红、真泄漏仍被抓」的独立守卫——issue 因此一直开着。本 PR 补这条守卫。 **判别证据（test-only 单口径：守卫即交付物）**：修复腿（tarball `17148d8`）**6 PASS / 0 FAIL / REAL_EXIT=0**；基线腿（tarball",
-      "source_created_at": "2026-11-13T18:40:05Z",
-      "opp_type": "otro",
-      "score": 25,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/FuRongJun-1999/dsh-bounty/issues/2656",
-      "first_seen_at": "2026-11-13T19:39:48.203Z",
-      "last_seen_at": "2026-11-13T19:39:48.203Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6377280380",
-      "title": "第三方独立复验：dsh-memory PR #918（feat(routing)：#607 繁简折叠表接真源——OpenCC 字典 vendored 四件齐备）——脚本守卫10项 基线1红→修复10绿",
-      "url": "https://github.com/FuRongJun-1999/dsh-bounty/issues/2653",
-      "evidence": "# 第三方独立复验：dsh-memory PR #918（feat(routing)：#607 繁简折叠表接真源——四件齐备 + 守卫 10 项） ## 结论 **判定：新功能真实落地**。落点为 `b0e44c2`（PR #918，2026-11-13T13:57Z 合并，维护者本人提交，feat——#607 繁简折叠四件齐备）。四件：① 真实映射表 vendored——OpenCC `TSCharacters.txt` 官方字典 4148 条原样入 `md_cg/data/opencc/`（+5062 行）+ `trad_to_simp.json` +3207 行 + `PROVENANCE.json`（溯源件）；② `md_cg/routing.py` +50/-8 接真源；③ 构表脚本 `scripts/build_trad_to_simp.py` +89/-0；④ 守卫 `md_cg/test_issue607_trad_fold_table.py`（脚本式，10 项）。`WORKSPACE_INDEX.md` +7/-7。 **判别证据（双腿）**：修复腿（tarball `b0e44c2`）**10 PASS / 0 FAIL / REAL_EXIT=0（「全部通过」）",
-      "source_created_at": "2026-11-13T18:13:22Z",
-      "opp_type": "otro",
-      "score": 25,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/FuRongJun-1999/dsh-bounty/issues/2653",
-      "first_seen_at": "2026-11-13T19:39:48.203Z",
-      "last_seen_at": "2026-11-13T19:39:48.203Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6376469407",
-      "title": "第三方独立复验：dsh-memory PR #912（feat(hooks)：#739 注入面逐轮去重/增量 deltaBlock）——TS守卫 inject 4绿+context 14绿 基线新面SyntaxError",
-      "url": "https://github.com/FuRongJun-1999/dsh-bounty/issues/2647",
-      "evidence": "# 第三方独立复验：dsh-memory PR #912（feat(hooks)：#739 注入面逐轮去重/增量——deltaBlock 增量键 + 守卫扩展） ## 结论 **判定：新功能真实落地，既有面零回归（可测范围内）**。落点为 `a855619`（PR #912，2026-11-13T02:32Z 合并，维护者本人提交，feat——#739 注入面去重的增量迭代：上一件 #797 做「会话内同条最多 2 次」，本件做**逐轮增量**——新增 `deltaBlock` 导出，只注本轮新增、不重贴全量）。`src/hooks.ts` +68/-8；守卫三件：`test/inject-dedupe-739.test.ts` +24/-1（deltaBlock 新面 4 test）、`test/context-window.test.ts` +10/-4（回归适配）、`test/recall-stability.test.ts` +12/-5（适配）。 **判别证据（双腿）**： - **inject-dedupe-739（本 PR 新面）**：修复腿 **4 pass / 0 fail**（deltaBlock 导出存在、增量语义钉死）；基线腿 **导入期失败**——`Synt",
-      "source_created_at": "2026-11-13T17:23:13Z",
-      "opp_type": "otro",
-      "score": 25,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/FuRongJun-1999/dsh-bounty/issues/2647",
-      "first_seen_at": "2026-11-13T19:39:48.203Z",
-      "last_seen_at": "2026-11-13T19:39:48.203Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6376183944",
-      "title": "第三方独立复验：dsh-memory PR #911（fix(dossier)：#909 经历/家庭去重键排除证据键）——脚本守卫6项 基线3红/3过→修复6绿",
-      "url": "https://github.com/FuRongJun-1999/dsh-bounty/issues/2646",
-      "evidence": "# 第三方独立复验：dsh-memory PR #911（fix(dossier)：#909 经历/家庭去重键排除证据键 + 守卫新增） ## 结论 **判定：修复真实、有效**。落点为 `2fcd6d8`（PR #911，2026-11-13T01:52Z 合并，维护者本人提交，修 #909）。`md_cg/dossier.py` +6/-1：经历/家庭去重键排除证据键——修前去重键含摘录（证据），摘录不同但业务字段相同的同一条经历被重复列出；修后按业务字段去重。另随附守卫 `md_cg/test_issue909_dossier_dedupe.py`（93 行，脚本式，6 项）。 **判别证据（双腿，行为级红）**：修复腿（tarball `2fcd6d8`）**6 PASS / 0 FAIL / REAL_EXIT=0（「全部通过」）**；基线腿（tarball `2e632b3` = merge 第一父提交，拷入守卫）**3 FAIL / 3 PASS / REAL_EXIT=1**： ``` FAIL D2 摘录不同、业务字段相同 ⇒ 仍一条（本件靶心） ['- 示例工坊 | 学徒', '- 示例工坊 | 学徒'] FAIL D2b 渲染内容正确 ['- 示例工坊 | 学徒",
-      "source_created_at": "2026-11-13T17:07:07Z",
-      "opp_type": "otro",
-      "score": 25,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/FuRongJun-1999/dsh-bounty/issues/2646",
-      "first_seen_at": "2026-11-13T19:39:48.203Z",
-      "last_seen_at": "2026-11-13T19:39:48.203Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6364878815",
-      "title": "[Bug] API Error: safeguards flagged session with [cyber] block on authorized bug bounty work",
-      "url": "https://github.com/anthropics/claude-code/issues/109460",
-      "evidence": "**Bug Description** I'm a security researcher using Claude Code for AUTHORIZED bug bounty work, and I'm hitting what appears to be a false-positive cyber block. Context: I work strictly within published, public bug bounty programs (Cantina, HackenProof) and public vulnerability disclosure programs (e.g. Yandex Bug Bounty), always inside each program's declared scope and rules. My workflow has human-in-the-loop safeguards: only in-scope assets are touched; no scanners and no load testing without explicit approval; all passwords and 2FA codes are",
-      "source_created_at": "2026-11-13T04:39:01Z",
-      "opp_type": "bug_bounty",
-      "score": 47,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/anthropics/claude-code/issues/109460",
-      "first_seen_at": "2026-11-13T06:42:34.139Z",
-      "last_seen_at": "2026-11-13T06:42:34.139Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6365715941",
-      "title": "🎯 Bounty Alert: 17 New Opportunityies found",
-      "url": "https://github.com/Rohank143/BountyScout/issues/100",
-      "evidence": "### Active Bounty Scan Results **Scan Time:** 2026-11-13 05:52 UTC #### 1. [Contribution: fix(epoch_oracles): defer ConfiguredCurrentEpoch persistence, reject global/max-epoch validators, and avoid duplicate HybridEpochOracle transition (tari-project/tari-ootle#3548)](https://github.com/tari-project/special_contributions/issues/635) - **Repository:** [tari-project/special_contributions](https://github.com/tari-project/special_contributions) - **Comments:** 0 - **Last Updated:** 2026-11-13T05:51:40Z #### 2. [The editor's desk](https://github.com",
-      "source_created_at": "2026-11-13T05:52:25Z",
-      "opp_type": "bounty_codigo",
-      "score": 45,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/Rohank143/BountyScout/issues/100",
-      "first_seen_at": "2026-11-13T06:42:34.139Z",
-      "last_seen_at": "2026-11-13T06:42:34.139Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6365623552",
-      "title": "🎯 Bounty Alert: 17 New Opportunityies found",
-      "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1758",
-      "evidence": "### Active Bounty Scan Results **Scan Time:** 2026-11-13 05:44 UTC #### 1. [triage the non-blocking findings from the review of glunk-works/bounty-infra#201 at 461762a599e6](https://github.com/glunk-works/bounty-infra/issues/204) - **Repository:** [glunk-works/bounty-infra](https://github.com/glunk-works/bounty-infra) - **Comments:** 0 - **Last Updated:** 2026-11-13T05:41:03Z #### 2. [triage the non-blocking findings from the review of glunk-works/bounty-infra#202 at 9e54011ce424](https://github.com/glunk-works/bounty-infra/issues/203) - **Repo",
-      "source_created_at": "2026-11-13T05:44:37Z",
-      "opp_type": "bounty_codigo",
-      "score": 45,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/dev-kp-eloper/BountyScout/issues/1758",
-      "first_seen_at": "2026-11-13T06:42:34.139Z",
-      "last_seen_at": "2026-11-13T06:42:34.139Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6365583853",
-      "title": "triage the non-blocking findings from the review of glunk-works/bounty-infra#201 at 461762a599e6",
-      "url": "https://github.com/glunk-works/bounty-infra/issues/204",
-      "evidence": "Non-blocking findings from the automated architect review of glunk-works/bounty-infra#201 at 461762a599e6966f006d3178fa22bd2596172c98: https://github.com/glunk-works/bounty-infra/pull/201#pullrequestreview-5886702007. Written by the review session; not yet read by a human. - [ ] Finding 1 ``` Track the Python 3.11/3.14/3.15 version split again (issue 16 closed, drift remains) CLAUDE.md:107 says CI validates on 3.11 and packages on 3.14 and calls it drift to reconcile, pointing at issue 16, which is CLOSED. Once PR 201 (python 3.15-slim runtime)",
-      "source_created_at": "2026-11-13T05:41:03Z",
-      "opp_type": "bounty_codigo",
-      "score": 45,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/glunk-works/bounty-infra/issues/204",
-      "first_seen_at": "2026-11-13T06:42:34.139Z",
-      "last_seen_at": "2026-11-13T06:42:34.139Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6365580022",
-      "title": "triage the non-blocking findings from the review of glunk-works/bounty-infra#202 at 9e54011ce424",
-      "url": "https://github.com/glunk-works/bounty-infra/issues/203",
-      "evidence": "Non-blocking findings from the automated architect review of glunk-works/bounty-infra#202 at 9e54011ce42463f4c7f4a950b5ef2556025c8ffd: https://github.com/glunk-works/bounty-infra/pull/202#pullrequestreview-5886697382. Written by the review session; not yet read by a human. - [ ] Finding 1 ``` ci: pin the zizmor version explicitly in the zizmor job Found in the review of PR 202 (zizmor-action v0.8.0 to v0.8.1). The v0.8.1 release makes zizmor 1.32 the action's default, and the `Run zizmor` step in `.github/workflows/ci.yml` passes no `with: vers",
-      "source_created_at": "2026-11-13T05:40:41Z",
-      "opp_type": "bounty_codigo",
-      "score": 45,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/glunk-works/bounty-infra/issues/203",
-      "first_seen_at": "2026-11-13T06:42:34.139Z",
-      "last_seen_at": "2026-11-13T06:42:34.139Z"
     }
   ],
   "runs": [
+    {
+      "id": "2026-12-08T18:20:16.649Z",
+      "generated_at": "2026-12-08T18:20:16.649Z",
+      "status": "ok",
+      "sources": [
+        {
+          "source": "hackernews",
+          "ok": true,
+          "count": 25,
+          "ms": 535
+        },
+        {
+          "source": "github",
+          "ok": true,
+          "count": 25,
+          "ms": 1174
+        }
+      ],
+      "processed": 50,
+      "unique_in_cycle": 48,
+      "new_items": 25,
+      "seen_again": 23,
+      "archive_total": 1200,
+      "steps": [
+        {
+          "agent": "Recolector",
+          "status": "completado",
+          "detail": "hackernews: 25 documentos; github: 25 documentos"
+        },
+        {
+          "agent": "Normalizador",
+          "status": "completado",
+          "detail": "50 documentos de fuentes públicas normalizados"
+        },
+        {
+          "agent": "Deduplicador",
+          "status": "completado",
+          "detail": "2 duplicados en el lote actual"
+        },
+        {
+          "agent": "Clasificador",
+          "status": "completado",
+          "detail": "48 señales clasificadas por reglas heurísticas"
+        },
+        {
+          "agent": "Verificador",
+          "status": "limitado",
+          "detail": "25 issues abiertos según API; no se comprobó elegibilidad ni pago"
+        },
+        {
+          "agent": "Evaluador económico",
+          "status": "pendiente",
+          "detail": "Sin estimaciones fiables de valor ni rentabilidad; revisión humana necesaria"
+        },
+        {
+          "agent": "Auditor",
+          "status": "completado",
+          "detail": "Consulta fechada con fuentes, errores y trazabilidad públicos"
+        }
+      ]
+    },
     {
       "id": "2026-12-08T01:57:52.594Z",
       "generated_at": "2026-12-08T01:57:52.594Z",
@@ -21346,67 +21407,6 @@
           "agent": "Clasificador",
           "status": "completado",
           "detail": "49 señales clasificadas por reglas heurísticas"
-        },
-        {
-          "agent": "Verificador",
-          "status": "limitado",
-          "detail": "25 issues abiertos según API; no se comprobó elegibilidad ni pago"
-        },
-        {
-          "agent": "Evaluador económico",
-          "status": "pendiente",
-          "detail": "Sin estimaciones fiables de valor ni rentabilidad; revisión humana necesaria"
-        },
-        {
-          "agent": "Auditor",
-          "status": "completado",
-          "detail": "Consulta fechada con fuentes, errores y trazabilidad públicos"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-09T06:23:29.758Z",
-      "generated_at": "2026-11-09T06:23:29.758Z",
-      "status": "ok",
-      "sources": [
-        {
-          "source": "hackernews",
-          "ok": true,
-          "count": 25,
-          "ms": 374
-        },
-        {
-          "source": "github",
-          "ok": true,
-          "count": 25,
-          "ms": 470
-        }
-      ],
-      "processed": 50,
-      "unique_in_cycle": 50,
-      "new_items": 25,
-      "seen_again": 25,
-      "archive_total": 1200,
-      "steps": [
-        {
-          "agent": "Recolector",
-          "status": "completado",
-          "detail": "hackernews: 25 documentos; github: 25 documentos"
-        },
-        {
-          "agent": "Normalizador",
-          "status": "completado",
-          "detail": "50 documentos de fuentes públicas normalizados"
-        },
-        {
-          "agent": "Deduplicador",
-          "status": "completado",
-          "detail": "0 duplicados en el lote actual"
-        },
-        {
-          "agent": "Clasificador",
-          "status": "completado",
-          "detail": "50 señales clasificadas por reglas heurísticas"
         },
         {
           "agent": "Verificador",
