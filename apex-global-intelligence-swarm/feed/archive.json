@@ -1,6 +1,6 @@
 {
   "schema": "apex-public-archive-v1",
-  "updated_at": "2026-12-07T08:03:47.780Z",
+  "updated_at": "2026-12-08T01:57:52.594Z",
   "retention": {
     "max_items": 1200,
     "max_runs": 56
@@ -20,7 +20,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "news.ycombinator.com/item?id=50353629",
       "first_seen_at": "2026-11-03T23:21:29.918Z",
-      "last_seen_at": "2026-12-07T08:03:47.780Z"
+      "last_seen_at": "2026-12-08T01:57:52.594Z"
     },
     {
       "source": "hackernews",
@@ -35,7 +35,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "zenodo.org/records/23918639/files/RoundSquare.lean?download=1",
       "first_seen_at": "2026-11-05T06:43:24.119Z",
-      "last_seen_at": "2026-12-07T08:03:47.780Z"
+      "last_seen_at": "2026-12-08T01:57:52.594Z"
     },
     {
       "source": "hackernews",
@@ -50,7 +50,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "community.openai.com/t/security-follow-up-tool-call-silently-routed-to-a-different-connector/1413053",
       "first_seen_at": "2026-11-07T05:56:28.559Z",
-      "last_seen_at": "2026-12-07T08:03:47.780Z"
+      "last_seen_at": "2026-12-08T01:57:52.594Z"
     },
     {
       "source": "hackernews",
@@ -65,7 +65,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "github.com/Dr-Logvinovich/round-square/blob/main/README.md",
       "first_seen_at": "2026-11-08T22:02:03.652Z",
-      "last_seen_at": "2026-12-07T08:03:47.780Z"
+      "last_seen_at": "2026-12-08T01:57:52.594Z"
     },
     {
       "source": "hackernews",
@@ -80,7 +80,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "bloomberg.com/news/articles/2026-11-18/south-korea-proposes-75-000-bounties-to-catch-ai-exam-cheats",
       "first_seen_at": "2026-11-18T07:25:24.971Z",
-      "last_seen_at": "2026-12-07T08:03:47.780Z"
+      "last_seen_at": "2026-12-08T01:57:52.594Z"
     },
     {
       "source": "hackernews",
@@ -95,7 +95,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "swarm.tips/proofs",
       "first_seen_at": "2026-11-26T21:29:04.848Z",
-      "last_seen_at": "2026-12-07T08:03:47.780Z"
+      "last_seen_at": "2026-12-08T01:57:52.594Z"
     },
     {
       "source": "hackernews",
@@ -110,7 +110,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "www-cs-faculty.stanford.edu/%7Eknuth/moratorium.html",
       "first_seen_at": "2026-11-29T07:23:26.305Z",
-      "last_seen_at": "2026-12-07T08:03:47.780Z"
+      "last_seen_at": "2026-12-08T01:57:52.594Z"
     },
     {
       "source": "hackernews",
@@ -125,7 +125,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "portswigger.net/research/the-bug-bounty-website-that-tried-to-hack-me",
       "first_seen_at": "2026-12-02T02:22:07.717Z",
-      "last_seen_at": "2026-12-07T08:03:47.780Z"
+      "last_seen_at": "2026-12-08T01:57:52.594Z"
     },
     {
       "source": "hackernews",
@@ -135,12 +135,12 @@
       "evidence": "",
       "source_created_at": "2026-11-30T15:55:42Z",
       "opp_type": "otro",
-      "score": 23,
+      "score": 16,
       "link_check": "formato_url_valido",
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "wgntv.com/news/chicago-news/cook-county-courts-shift-to-paper-only-operations-monday-due-to-cybersecurity-incident",
       "first_seen_at": "2026-12-01T01:58:44.165Z",
-      "last_seen_at": "2026-12-07T08:03:47.780Z"
+      "last_seen_at": "2026-12-08T01:57:52.594Z"
     },
     {
       "source": "hackernews",
@@ -155,7 +155,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "nbcchicago.com/news/local/circuit-court-of-cook-county-will-be-paper-only-due-to-cybersecurity-incident/4022343",
       "first_seen_at": "2026-12-02T02:22:07.717Z",
-      "last_seen_at": "2026-12-07T08:03:47.780Z"
+      "last_seen_at": "2026-12-08T01:57:52.594Z"
     },
     {
       "source": "hackernews",
@@ -170,7 +170,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "nytimes.com/2026/11/07/us/politics/asu-student-maricopa-county-clerk-election.html",
       "first_seen_at": "2026-11-09T22:19:44.326Z",
-      "last_seen_at": "2026-12-07T08:03:47.780Z"
+      "last_seen_at": "2026-12-08T01:57:52.594Z"
     },
     {
       "source": "hackernews",
@@ -185,7 +185,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "tomshardware.com/tech-industry/drones/california-county-secures-autonomous-firefighting-drones-with-500-gallon-foam-payload-to-deal-with-wildfires-five-drone-strike-team-can-be-controlled-by-a-single-operator-conduct-nighttime-ops-and-access-difficult-terrain",
       "first_seen_at": "2026-11-01T21:59:59.318Z",
-      "last_seen_at": "2026-12-07T08:03:47.780Z"
+      "last_seen_at": "2026-12-08T01:57:52.594Z"
     },
     {
       "source": "hackernews",
@@ -200,7 +200,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "youtube.com/watch?v=Da4AfZxmScU",
       "first_seen_at": "2026-11-03T23:21:29.918Z",
-      "last_seen_at": "2026-12-07T08:03:47.780Z"
+      "last_seen_at": "2026-12-08T01:57:52.594Z"
     },
     {
       "source": "hackernews",
@@ -215,7 +215,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "theguardian.com/us-news/2026/nov/18/maryland-baltimore-county-doritos-gun-ai-lawsuit",
       "first_seen_at": "2026-11-19T07:22:36.020Z",
-      "last_seen_at": "2026-12-07T08:03:47.780Z"
+      "last_seen_at": "2026-12-08T01:57:52.594Z"
     },
     {
       "source": "hackernews",
@@ -230,7 +230,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "tomshardware.com/tech-industry/data-centers/georgia-politicians-openai-slapped-with-racketeering-lawsuit-over-3-2-gigawatt-ai-data-centers-plaintiffs-allege-multiple-violations-were-part-of-a-coordinated-scheme-to-get-project-camellia-approved",
       "first_seen_at": "2026-11-12T23:37:31.145Z",
-      "last_seen_at": "2026-12-07T08:03:47.780Z"
+      "last_seen_at": "2026-12-08T01:57:52.594Z"
     },
     {
       "source": "hackernews",
@@ -245,7 +245,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "salary-statistics.netlify.app/us",
       "first_seen_at": "2026-11-03T23:21:29.918Z",
-      "last_seen_at": "2026-12-07T08:03:47.780Z"
+      "last_seen_at": "2026-12-08T01:57:52.594Z"
     },
     {
       "source": "hackernews",
@@ -260,7 +260,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "propublica.org/article/election-challenge-forsyth-county-georgia",
       "first_seen_at": "2026-11-13T06:42:34.139Z",
-      "last_seen_at": "2026-12-07T08:03:47.780Z"
+      "last_seen_at": "2026-12-08T01:57:52.594Z"
     },
     {
       "source": "hackernews",
@@ -275,7 +275,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "cnn.com/2026/11/01/us/south-florida-plane-crash",
       "first_seen_at": "2026-11-01T21:59:59.318Z",
-      "last_seen_at": "2026-12-07T08:03:47.780Z"
+      "last_seen_at": "2026-12-08T01:57:52.594Z"
     },
     {
       "source": "hackernews",
@@ -290,7 +290,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "houstonpublicmedia.org/articles/galveston-county/2026/11/04/566248/league-city-to-disable-flock-cameras-after-voters-reject-their-use",
       "first_seen_at": "2026-11-05T06:43:24.119Z",
-      "last_seen_at": "2026-12-07T08:03:47.780Z"
+      "last_seen_at": "2026-12-08T01:57:52.594Z"
     },
     {
       "source": "hackernews",
@@ -305,7 +305,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "thebanner.com/education/k-12-schools/county-schools-artificial-intelligence-453DCFYJL5CDBAM4AY3NYY4ILU",
       "first_seen_at": "2026-11-15T18:50:06.556Z",
-      "last_seen_at": "2026-12-07T08:03:47.780Z"
+      "last_seen_at": "2026-12-08T01:57:52.594Z"
     },
     {
       "source": "hackernews",
@@ -320,7 +320,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "kpbs.org/news/environment/2026/11/18/san-diego-countys-latest-recruits-to-its-fire-fighting-ranks-hundreds-of-hungry-goats",
       "first_seen_at": "2026-11-19T20:33:54.737Z",
-      "last_seen_at": "2026-12-07T08:03:47.780Z"
+      "last_seen_at": "2026-12-08T01:57:52.594Z"
     },
     {
       "source": "hackernews",
@@ -335,7 +335,397 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "americancommunitymedia.org/immigration/la-county-hate-crimes-decline-but-attacks-against-asians-and-immigrants-surge",
       "first_seen_at": "2026-12-04T20:48:07.741Z",
-      "last_seen_at": "2026-12-07T08:03:47.780Z"
+      "last_seen_at": "2026-12-08T01:57:52.594Z"
+    },
+    {
+      "source": "hackernews",
+      "external_id": "50790598",
+      "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+      "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+      "evidence": "",
+      "source_created_at": "2026-12-07T03:19:31Z",
+      "opp_type": "bounty_codigo",
+      "score": 40,
+      "link_check": "formato_url_valido",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+      "first_seen_at": "2026-12-07T08:03:47.780Z",
+      "last_seen_at": "2026-12-08T01:57:52.594Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6859706751",
+      "title": "Grant Application - Zcash Brazil 2027",
+      "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/630",
+      "evidence": "### Terms and Conditions - [x] I agree to the [Grant Agreement](https://9ba4718c-5c73-47c3-a024-4fc4e5278803.usrfiles.com/ugd/9ba471_ee4a8e9e224a4060a201124ba444aa7f.pdf) terms if funded - [x] I agree to [Provide KYC information](https://9ba4718c-5c73-47c3-a024-4fc4e5278803.usrfiles.com/ugd/9ba471_ee4a8e9e224a4060a201124ba444aa7f.pdf) if funded above $50,000 USD - [x] I agree to disclose conflicts of interest - [x] I agree to adhere to the [Code of Conduct](https://forum.zcashcommunity.com/t/zcg-code-of-conduct/41787) and [Communication Guideli",
+      "source_created_at": "2026-12-08T00:58:09Z",
+      "opp_type": "subvencion",
+      "score": 48,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/630",
+      "first_seen_at": "2026-12-08T01:57:52.594Z",
+      "last_seen_at": "2026-12-08T01:57:52.594Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6859748379",
+      "title": "Submit MCP Server: bounty-submitgate",
+      "url": "https://github.com/chatmcp/mcpso/issues/9161",
+      "evidence": "### Server name bounty-submitgate ### Tagline Pre-submission gate for bug bounty reports ### Description CLI + MCP server (pure Python stdlib, MIT, no API keys) that gates bug bounty submissions before sending: MX validation via DNS-over-HTTPS, Gmail attachment blocklist, guessed-address warning, and expected-value per hour with HUNT/MAYBE/SKIP verdict. ### GitHub repository https://github.com/Fuma2514/bounty-submitgate ### Additional information - Category: Security - Tags: bug-bounty, mcp, mcp-server, cli, security-tools, triage, python, clau",
+      "source_created_at": "2026-12-08T01:01:02Z",
+      "opp_type": "bug_bounty",
+      "score": 47,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/chatmcp/mcpso/issues/9161",
+      "first_seen_at": "2026-12-08T01:57:52.594Z",
+      "last_seen_at": "2026-12-08T01:57:52.594Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6858710273",
+      "title": "Bounty scope request: revalidate the legacy RTX 5080 Qwen3.5-9B 256K recipe",
+      "url": "https://github.com/sybil-solutions/local-ai-registry/issues/683",
+      "evidence": "### Card Desktop NVIDIA GeForce RTX 5080, 16 GB (16303 MiB reported by nvidia-smi), local Windows host / WSL ### Model TheMelonGod/Qwen3.5-9B-exl3@e98453aa143a24fab9eb14b718daed02e2fa6eef; existing TabbyAPI 256K recipe ### Why this model on this card ### Proposed paid scope Would you fund a **$50 bounty** to revalidate the existing desktop **RTX 5080 16 GB** Qwen3.5-9B / TabbyAPI recipe at **256K**, replacing its legacy evidence with the current six-gate lab proof if it passes? The current [recipe](https://github.com/sybil-solutions/local-ai-re",
+      "source_created_at": "2026-12-07T23:46:43Z",
+      "opp_type": "bounty_codigo",
+      "score": 45,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/sybil-solutions/local-ai-registry/issues/683",
+      "first_seen_at": "2026-12-08T01:57:52.594Z",
+      "last_seen_at": "2026-12-08T01:57:52.594Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6858549015",
+      "title": "🎯 Bounty Alert: 25 New Opportunityies found",
+      "url": "https://github.com/freedom-winds/BountyScout/issues/1484",
+      "evidence": "### Active Bounty Scan Results **Scan Time:** 2026-12-07 23:35 UTC #### 1. [Desk similar gives no cites credit when a cited path is a .coffee file](https://github.com/xeprotocol/xe/issues/1410) - **Repository:** [xeprotocol/xe](https://github.com/xeprotocol/xe) - **Comments:** 0 - **Last Updated:** 2026-12-07T23:33:15Z #### 2. [Desk similar gives no cites credit when a cited path is a .capnp file](https://github.com/xeprotocol/xe/issues/1409) - **Repository:** [xeprotocol/xe](https://github.com/xeprotocol/xe) - **Comments:** 0 - **Last Updated:",
+      "source_created_at": "2026-12-07T23:35:26Z",
+      "opp_type": "bounty_codigo",
+      "score": 45,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/freedom-winds/BountyScout/issues/1484",
+      "first_seen_at": "2026-12-08T01:57:52.594Z",
+      "last_seen_at": "2026-12-08T01:57:52.594Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6860166622",
+      "title": "[Bug bounty] SDK Core: Native-asset sufficiency and destination ED checks (verifyEdOnDestination, buildDestInfo, isSufficientOrigin, isSufficientDestination, getMinTransferableAmount) treat SystemPallet spendable balance as raw free",
+      "url": "https://github.com/paraspell/xcm-tools/issues/2778",
+      "evidence": "# 🐞 Bug Report ## 🔍 Describe the Bug Every Substrate chain's `getBalanceNative` (`packages/sdk-core/src/chains/SubstrateChain.ts:438-445`) delegates to `SystemPallet.getBalance` (`packages/sdk-core/src/pallets/system/SystemPallet.ts:32-41`), which **already excludes** `max(frozen - reserved, ED)` and returns the **spendable** balance (`max(0n, free - untouchable)`). Commit `0c200575` (`#2176`) fixed `getTransferableAmount.ts` to stop subtracting `ED` a second time, and `#2770` covers `buildOriginInfo.ts:34` (`origin.selectedCurrency.sufficien",
+      "source_created_at": "2026-12-08T01:30:41Z",
+      "opp_type": "bug_bounty",
+      "score": 40,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/paraspell/xcm-tools/issues/2778",
+      "first_seen_at": "2026-12-08T01:57:52.594Z",
+      "last_seen_at": "2026-12-08T01:57:52.594Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6860146892",
+      "title": "[Bug bounty] SDK Core / XCM API: Custom chains crash Relay-to-Para transfers with uncaught TypeError (HTTP 500) in validateDestination() and fail hop/reserve resolution in traverseXcmHops() and getAssetReserveChain()",
+      "url": "https://github.com/paraspell/xcm-tools/issues/2777",
+      "evidence": "# 🐞 Bug Report ## 🔍 Describe the Bug In `@paraspell/sdk-core@14.6.0` (affecting `@paraspell/sdk`, `@paraspell/sdk-dedot`, and `apps/xcm-api`), four chain/paraId registry lookup sites read only the built-in static `CHAINS` registry and ignore `api._customCtx.customChains` **even after `api.init(...)` has already hydrated the custom chains**. As a result, core `customChains` workflows crash or unconditionally fail on `main` (`0c200575e9dab1885aa808a9a4bbf125b598ece6`): 1. **Relay → CustomChain crashes in `validateDestination()` (`packages/sdk-c",
+      "source_created_at": "2026-12-08T01:29:18Z",
+      "opp_type": "bug_bounty",
+      "score": 40,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/paraspell/xcm-tools/issues/2777",
+      "first_seen_at": "2026-12-08T01:57:52.594Z",
+      "last_seen_at": "2026-12-08T01:57:52.594Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6860100771",
+      "title": "[Bug bounty] XCM API / Assets: LocationSchema BigInt coercion crashes compareLocations() and throwDuplicateAssetError() with TypeError (HTTP 500) on valid JSON customAssets",
+      "url": "https://github.com/paraspell/xcm-tools/issues/2776",
+      "evidence": "# 🐞 Bug Report ## 🔍 Describe the Bug In `apps/xcm-api` (`@paraspell/xcm-api@14.6.0`) and `@paraspell/assets@14.6.0` (used by `@paraspell/sdk` and `@paraspell/sdk-dedot`), plain JSON `options.customAssets` (and `options.customChains[].assets`) entries whose `location` includes integer junctions such as `GeneralIndex`, `Ethereum.chainId`, `AccountIndex64.index`, or `ByFork.blockNumber` crash with an uncaught `TypeError: Do not know how to serialize a BigInt` (returning **HTTP 500 `InternalServerErrorException`** in `apps/xcm-api`). Root cause o",
+      "source_created_at": "2026-12-08T01:26:03Z",
+      "opp_type": "bug_bounty",
+      "score": 40,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/paraspell/xcm-tools/issues/2776",
+      "first_seen_at": "2026-12-08T01:57:52.594Z",
+      "last_seen_at": "2026-12-08T01:57:52.594Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6859542268",
+      "title": "feat: add an autonomous / auto-approve setting to bypass manual scope and guardrail approvals",
+      "url": "https://github.com/BaaRai/ARTEX/issues/1144",
+      "evidence": "### Context / Problem When running an autonomous security assessment, the workflow frequently stalls waiting for manual operator intervention—even when target approvals are already disabled for the task. Specifically, newly discovered subdomains/assets trigger the **Scope approval needed** gate: > *\"Worker egress is deny-by-default, and an unapproved entry grants nothing until an operator approves it.\"* In engagements with dynamic scope discovery (such as enumerating assets from bug bounty program pages), having to manually click `Approve` or `",
+      "source_created_at": "2026-12-08T00:46:35Z",
+      "opp_type": "bug_bounty",
+      "score": 37,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/BaaRai/ARTEX/issues/1144",
+      "first_seen_at": "2026-12-08T01:57:52.594Z",
+      "last_seen_at": "2026-12-08T01:57:52.594Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6860212954",
+      "title": "Desk similar gives no cites credit when a cited path is a .docx file",
+      "url": "https://github.com/xeprotocol/xe/issues/1420",
+      "evidence": "Program: XE Network (bounty.xe.network) — Desk (xeprotocol/desk) HEAD 95660df; XE repo HEAD 8cc209d Proposed severity: Minor — triage scoring only; no funds, consensus, finality, or ledger state affected. Follows the Desk _EXT family precedent (100+ cells filed, all claimed Minor, status new — including XE-25697–25701, XE-25714, XE-25717–25720, XE-25731–25733, XE-25768–25769, XE-25793–25795, XE-25801–25805, XE-25807–25809, XE-25813–25816, XE-25818, XE-25850–25852 filed by this reporter, and XE-25800 .tga, XE-25821 .dds, XE-25828 .exr, XE-25836 ",
+      "source_created_at": "2026-12-08T01:33:51Z",
+      "opp_type": "bounty_codigo",
+      "score": 30,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/xeprotocol/xe/issues/1420",
+      "first_seen_at": "2026-12-08T01:57:52.594Z",
+      "last_seen_at": "2026-12-08T01:57:52.594Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6860203724",
+      "title": "Desk similar gives no cites credit when a cited path is a .bin file",
+      "url": "https://github.com/xeprotocol/xe/issues/1419",
+      "evidence": "Program: XE Network (bounty.xe.network) — Desk (xeprotocol/desk) HEAD 95660df; XE repo HEAD 8cc209d Proposed severity: Minor — triage scoring only; no funds, consensus, finality, or ledger state affected. Follows the Desk _EXT family precedent (100+ cells filed, all claimed Minor, status new — including XE-25697–25701, XE-25714, XE-25717–25720, XE-25731–25733, XE-25768–25769, XE-25793–25795, XE-25801–25805, XE-25807–25809, XE-25813–25816, XE-25818, XE-25850–25852 filed by this reporter, and XE-25800 .tga, XE-25821 .dds, XE-25828 .exr, XE-25836 ",
+      "source_created_at": "2026-12-08T01:33:13Z",
+      "opp_type": "bounty_codigo",
+      "score": 30,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/xeprotocol/xe/issues/1419",
+      "first_seen_at": "2026-12-08T01:57:52.594Z",
+      "last_seen_at": "2026-12-08T01:57:52.594Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6860195435",
+      "title": "Desk similar gives no cites credit when a cited path is a .mp3 file",
+      "url": "https://github.com/xeprotocol/xe/issues/1418",
+      "evidence": "Program: XE Network (bounty.xe.network) — Desk (xeprotocol/desk) HEAD 95660df; XE repo HEAD 8cc209d Proposed severity: Minor — triage scoring only; no funds, consensus, finality, or ledger state affected. Follows the Desk _EXT family precedent (100+ cells filed, all claimed Minor, status new — including XE-25697–25701, XE-25714, XE-25717–25720, XE-25731–25733, XE-25768–25769, XE-25793–25795, XE-25801–25805, XE-25807–25809, XE-25813–25816, XE-25818, XE-25850–25852 filed by this reporter, and XE-25800 .tga, XE-25821 .dds, XE-25828 .exr, XE-25836 ",
+      "source_created_at": "2026-12-08T01:32:38Z",
+      "opp_type": "bounty_codigo",
+      "score": 30,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/xeprotocol/xe/issues/1418",
+      "first_seen_at": "2026-12-08T01:57:52.594Z",
+      "last_seen_at": "2026-12-08T01:57:52.594Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6860187078",
+      "title": "Desk similar gives no cites credit when a cited path is a .htm file",
+      "url": "https://github.com/xeprotocol/xe/issues/1417",
+      "evidence": "Program: XE Network (bounty.xe.network) — Desk (xeprotocol/desk) HEAD 95660df; XE repo HEAD 8cc209d Proposed severity: Minor — triage scoring only; no funds, consensus, finality, or ledger state affected. Follows the Desk _EXT family precedent (100+ cells filed, all claimed Minor, status new — including XE-25697–25701, XE-25714, XE-25717–25720, XE-25731–25733, XE-25768–25769, XE-25793–25795, XE-25801–25805, XE-25807–25809, XE-25813–25816, XE-25818, XE-25850–25852 filed by this reporter, and XE-25800 .tga, XE-25821 .dds, XE-25828 .exr, XE-25836 ",
+      "source_created_at": "2026-12-08T01:32:04Z",
+      "opp_type": "bounty_codigo",
+      "score": 30,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/xeprotocol/xe/issues/1417",
+      "first_seen_at": "2026-12-08T01:57:52.594Z",
+      "last_seen_at": "2026-12-08T01:57:52.594Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6860179507",
+      "title": "Desk similar gives no cites credit when a cited path is a .tif file",
+      "url": "https://github.com/xeprotocol/xe/issues/1416",
+      "evidence": "Program: XE Network (bounty.xe.network) — Desk (xeprotocol/desk) HEAD 95660df; XE repo HEAD 8cc209d Proposed severity: Minor — triage scoring only; no funds, consensus, finality, or ledger state affected. Follows the Desk _EXT family precedent (100+ cells filed, all claimed Minor, status new — including XE-25697–25701, XE-25714, XE-25717–25720, XE-25731–25733, XE-25768–25769, XE-25793–25795, XE-25801–25805, XE-25807–25809, XE-25813–25816, XE-25818, XE-25850–25852 filed by this reporter, and XE-25800 .tga, XE-25821 .dds, XE-25828 .exr, XE-25836 ",
+      "source_created_at": "2026-12-08T01:31:32Z",
+      "opp_type": "bounty_codigo",
+      "score": 30,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/xeprotocol/xe/issues/1416",
+      "first_seen_at": "2026-12-08T01:57:52.594Z",
+      "last_seen_at": "2026-12-08T01:57:52.594Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6860113833",
+      "title": "Desk similar gives no cites credit when a cited path is a .patch file",
+      "url": "https://github.com/xeprotocol/xe/issues/1415",
+      "evidence": "Program: XE Network (bounty.xe.network) — Desk (xeprotocol/desk) HEAD 95660df; XE repo HEAD 8cc209d Proposed severity: Minor — triage scoring only; no funds, consensus, finality, or ledger state affected. Follows the Desk _EXT family precedent (100+ cells filed, all claimed Minor, status new — including XE-25697–25701, XE-25714, XE-25717–25720, XE-25731–25733, XE-25768–25769, XE-25793–25795, XE-25801–25805, XE-25807–25809, XE-25813–25816, XE-25818 filed by this reporter, and XE-25800 .tga, XE-25821 .dds, XE-25828 .exr, XE-25836 .hdr, XE-25846 .",
+      "source_created_at": "2026-12-08T01:26:55Z",
+      "opp_type": "bounty_codigo",
+      "score": 30,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/xeprotocol/xe/issues/1415",
+      "first_seen_at": "2026-12-08T01:57:52.594Z",
+      "last_seen_at": "2026-12-08T01:57:52.594Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6860104980",
+      "title": "Desk similar gives no cites credit when a cited path is a .gz file",
+      "url": "https://github.com/xeprotocol/xe/issues/1414",
+      "evidence": "Program: XE Network (bounty.xe.network) — Desk (xeprotocol/desk) HEAD 95660df; XE repo HEAD 8cc209d Proposed severity: Minor — triage scoring only; no funds, consensus, finality, or ledger state affected. Follows the Desk _EXT family precedent (100+ cells filed, all claimed Minor, status new — including XE-25697–25701, XE-25714, XE-25717–25720, XE-25731–25733, XE-25768–25769, XE-25793–25795, XE-25801–25805, XE-25807–25809, XE-25813–25816, XE-25818 filed by this reporter, and XE-25800 .tga, XE-25821 .dds, XE-25828 .exr, XE-25836 .hdr, XE-25846 .",
+      "source_created_at": "2026-12-08T01:26:22Z",
+      "opp_type": "bounty_codigo",
+      "score": 30,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/xeprotocol/xe/issues/1414",
+      "first_seen_at": "2026-12-08T01:57:52.594Z",
+      "last_seen_at": "2026-12-08T01:57:52.594Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6860097516",
+      "title": "Desk similar gives no cites credit when a cited path is a .tar file",
+      "url": "https://github.com/xeprotocol/xe/issues/1413",
+      "evidence": "Program: XE Network (bounty.xe.network) — Desk (xeprotocol/desk) HEAD 95660df; XE repo HEAD 8cc209d Proposed severity: Minor — triage scoring only; no funds, consensus, finality, or ledger state affected. Follows the Desk _EXT family precedent (100+ cells filed, all claimed Minor, status new — including XE-25697–25701, XE-25714, XE-25717–25720, XE-25731–25733, XE-25768–25769, XE-25793–25795, XE-25801–25805, XE-25807–25809, XE-25813–25816, XE-25818 filed by this reporter, and XE-25800 .tga, XE-25821 .dds, XE-25828 .exr, XE-25836 .hdr, XE-25846 .",
+      "source_created_at": "2026-12-08T01:25:49Z",
+      "opp_type": "bounty_codigo",
+      "score": 30,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/xeprotocol/xe/issues/1413",
+      "first_seen_at": "2026-12-08T01:57:52.594Z",
+      "last_seen_at": "2026-12-08T01:57:52.594Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6860087645",
+      "title": "Desk similar gives no cites credit when a cited path is a .crt file",
+      "url": "https://github.com/xeprotocol/xe/issues/1412",
+      "evidence": "Program: XE Network (bounty.xe.network) — Desk (xeprotocol/desk) HEAD 95660df; XE repo HEAD 8cc209d Proposed severity: Minor — triage scoring only; no funds, consensus, finality, or ledger state affected. Follows the Desk _EXT family precedent (100+ cells filed, all claimed Minor, status new — including XE-25697–25701, XE-25714, XE-25717–25720, XE-25731–25733, XE-25768–25769, XE-25793–25795, XE-25801–25805, XE-25807–25809, XE-25813–25816, XE-25818 filed by this reporter, and XE-25800 .tga, XE-25821 .dds, XE-25828 .exr, XE-25836 .hdr, XE-25846 .",
+      "source_created_at": "2026-12-08T01:25:09Z",
+      "opp_type": "bounty_codigo",
+      "score": 30,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/xeprotocol/xe/issues/1412",
+      "first_seen_at": "2026-12-08T01:57:52.594Z",
+      "last_seen_at": "2026-12-08T01:57:52.594Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6860079058",
+      "title": "Desk similar gives no cites credit when a cited path is a .key file",
+      "url": "https://github.com/xeprotocol/xe/issues/1411",
+      "evidence": "Program: XE Network (bounty.xe.network) — Desk (xeprotocol/desk) HEAD 95660df; XE repo HEAD 8cc209d Proposed severity: Minor — triage scoring only; no funds, consensus, finality, or ledger state affected. Follows the Desk _EXT family precedent (100+ cells filed, all claimed Minor, status new — including XE-25697–25701, XE-25714, XE-25717–25720, XE-25731–25733, XE-25768–25769, XE-25793–25795, XE-25801–25805, XE-25807–25809, XE-25813–25816, XE-25818 filed by this reporter, and XE-25800 .tga, XE-25821 .dds, XE-25828 .exr, XE-25836 .hdr, XE-25846 .",
+      "source_created_at": "2026-12-08T01:24:34Z",
+      "opp_type": "bounty_codigo",
+      "score": 30,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/xeprotocol/xe/issues/1411",
+      "first_seen_at": "2026-12-08T01:57:52.594Z",
+      "last_seen_at": "2026-12-08T01:57:52.594Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6858518230",
+      "title": "Desk similar gives no cites credit when a cited path is a .coffee file",
+      "url": "https://github.com/xeprotocol/xe/issues/1410",
+      "evidence": "Program: XE Network (bounty.xe.network) — Desk (xeprotocol/desk) HEAD 95660df; XE repo HEAD 8cc209d Proposed severity: Minor — triage scoring only; no funds, consensus, finality, or ledger state affected. Follows the Desk _EXT family precedent (XE-25681, XE-25685, XE-25686, XE-25687, XE-25688, XE-25693, XE-25695, XE-25696, XE-25697–25701, XE-25702–25704, XE-25706, XE-25714, XE-25717, XE-25718, XE-25719, XE-25720, XE-25721, XE-25730, XE-25731, XE-25732, XE-25733, XE-25735, XE-25757, XE-25759, XE-25760, XE-25761, XE-25766, XE-25768, XE-25769, XE-",
+      "source_created_at": "2026-12-07T23:33:15Z",
+      "opp_type": "bounty_codigo",
+      "score": 30,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/xeprotocol/xe/issues/1410",
+      "first_seen_at": "2026-12-08T01:57:52.594Z",
+      "last_seen_at": "2026-12-08T01:57:52.594Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6858509095",
+      "title": "Desk similar gives no cites credit when a cited path is a .capnp file",
+      "url": "https://github.com/xeprotocol/xe/issues/1409",
+      "evidence": "Program: XE Network (bounty.xe.network) — Desk (xeprotocol/desk) HEAD 95660df; XE repo HEAD 8cc209d Proposed severity: Minor — triage scoring only; no funds, consensus, finality, or ledger state affected. Follows the Desk _EXT family precedent (XE-25681, XE-25685, XE-25686, XE-25687, XE-25688, XE-25693, XE-25695, XE-25696, XE-25697–25701, XE-25702–25704, XE-25706, XE-25714, XE-25717, XE-25718, XE-25719, XE-25720, XE-25721, XE-25730, XE-25731, XE-25732, XE-25733, XE-25735, XE-25757, XE-25759, XE-25760, XE-25761, XE-25766, XE-25768, XE-25769, XE-",
+      "source_created_at": "2026-12-07T23:32:34Z",
+      "opp_type": "bounty_codigo",
+      "score": 30,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/xeprotocol/xe/issues/1409",
+      "first_seen_at": "2026-12-08T01:57:52.594Z",
+      "last_seen_at": "2026-12-08T01:57:52.594Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6858498136",
+      "title": "Desk similar gives no cites credit when a cited path is a .rego file",
+      "url": "https://github.com/xeprotocol/xe/issues/1408",
+      "evidence": "Program: XE Network (bounty.xe.network) — Desk (xeprotocol/desk) HEAD 95660df; XE repo HEAD 8cc209d Proposed severity: Minor — triage scoring only; no funds, consensus, finality, or ledger state affected. Follows the Desk _EXT family precedent (XE-25681, XE-25685, XE-25686, XE-25687, XE-25688, XE-25693, XE-25695, XE-25696, XE-25697–25701, XE-25702–25704, XE-25706, XE-25714, XE-25717, XE-25718, XE-25719, XE-25720, XE-25721, XE-25730, XE-25731, XE-25732, XE-25733, XE-25735, XE-25757, XE-25759, XE-25760, XE-25761, XE-25766, XE-25768, XE-25769, XE-",
+      "source_created_at": "2026-12-07T23:31:48Z",
+      "opp_type": "bounty_codigo",
+      "score": 30,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/xeprotocol/xe/issues/1408",
+      "first_seen_at": "2026-12-08T01:57:52.594Z",
+      "last_seen_at": "2026-12-08T01:57:52.594Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6858486809",
+      "title": "Desk similar gives no cites credit when a cited path is a .mk file",
+      "url": "https://github.com/xeprotocol/xe/issues/1407",
+      "evidence": "Program: XE Network (bounty.xe.network) — Desk (xeprotocol/desk) HEAD 95660df; XE repo HEAD 8cc209d Proposed severity: Minor — triage scoring only; no funds, consensus, finality, or ledger state affected. Follows the Desk _EXT family precedent (XE-25681, XE-25685, XE-25686, XE-25687, XE-25688, XE-25693, XE-25695, XE-25696, XE-25697–25701, XE-25702–25704, XE-25706, XE-25714, XE-25717, XE-25718, XE-25719, XE-25720, XE-25721, XE-25730, XE-25731, XE-25732, XE-25733, XE-25735, XE-25757, XE-25759, XE-25760, XE-25761, XE-25766, XE-25768, XE-25769, XE-",
+      "source_created_at": "2026-12-07T23:30:58Z",
+      "opp_type": "bounty_codigo",
+      "score": 30,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/xeprotocol/xe/issues/1407",
+      "first_seen_at": "2026-12-08T01:57:52.594Z",
+      "last_seen_at": "2026-12-08T01:57:52.594Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6858462165",
+      "title": "Desk similar gives no cites credit when a cited path is a .asm file",
+      "url": "https://github.com/xeprotocol/xe/issues/1406",
+      "evidence": "Program: XE Network (bounty.xe.network) — Desk (xeprotocol/desk) HEAD 95660df; XE repo HEAD 8cc209d Proposed severity: Minor — triage scoring only; no funds, consensus, finality, or ledger state affected. Follows the Desk _EXT family precedent (XE-25681, XE-25685, XE-25686, XE-25687, XE-25688, XE-25693, XE-25695, XE-25696, XE-25697–25701, XE-25702–25704, XE-25706, XE-25714, XE-25717, XE-25718, XE-25719, XE-25720, XE-25721, XE-25730, XE-25731, XE-25732, XE-25733, XE-25735, XE-25757, XE-25759, XE-25760, XE-25761, XE-25766, XE-25768, XE-25769, XE-",
+      "source_created_at": "2026-12-07T23:29:12Z",
+      "opp_type": "bounty_codigo",
+      "score": 30,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/xeprotocol/xe/issues/1406",
+      "first_seen_at": "2026-12-08T01:57:52.594Z",
+      "last_seen_at": "2026-12-08T01:57:52.594Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6859559842",
+      "title": "Feedback: Video Warning",
+      "url": "https://github.com/VlcekM/MeitouClient/issues/2183",
+      "evidence": "Video memory warning seems to happen nearly every time I exit the F10 character editor, the warning pops up and there are graphical degredations until I restart the game- can be repeated consistently | Meitou version | Platform | Data files | |---|---|---| | `v0.27.1-nightly.20261207` (`6187b299a`) | win | 852 | Load order 1. `gamedata.base` 1. `Newwworld.mod` 1. `Dialogue.mod` 1. `rebirth.mod` 1. [`[1]----------[UI, Graphics, Performance]----------.mod`](https://steamcommunity.com/sharedfiles/filedetails/?id=2862389603) 1. [`[1.1]-------------",
+      "source_created_at": "2026-12-08T00:47:51Z",
+      "opp_type": "otro",
+      "score": 25,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/VlcekM/MeitouClient/issues/2183",
+      "first_seen_at": "2026-12-08T01:57:52.594Z",
+      "last_seen_at": "2026-12-08T01:57:52.594Z"
+    },
+    {
+      "source": "github",
+      "external_id": "6859184216",
+      "title": "Feedback: 3 characters walking in circle/repeat",
+      "url": "https://github.com/VlcekM/MeitouClient/issues/2182",
+      "evidence": "Title | Meitou version | Platform | Discord | Data files | |---|---|---|---| | `v0.27.0` (`4a0e98b44`) | win | `gundyr5061` | 413 | Load order 1. `gamedata.base` 1. `Newwworld.mod` 1. `Dialogue.mod` 1. `rebirth.mod` 1. [`KenshiExtensionPlugin.mod`](https://steamcommunity.com/sharedfiles/filedetails/?id=3638161797) 1. [`More Combat Stance MIA+.mod`](https://steamcommunity.com/sharedfiles/filedetails/?id=1870611566) 1. [`Animation - Collection Pack.mod`](https://steamcommunity.com/sharedfiles/filedetails/?id=3066628535) 1. [`RemoveTestStart - UPP",
+      "source_created_at": "2026-12-08T00:20:20Z",
+      "opp_type": "otro",
+      "score": 25,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/VlcekM/MeitouClient/issues/2182",
+      "first_seen_at": "2026-12-08T01:57:52.594Z",
+      "last_seen_at": "2026-12-08T01:57:52.594Z"
     },
     {
       "source": "github",
@@ -394,21 +784,6 @@
       "link_check": "issue_abierto_segun_api",
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "github.com/bad-antics/lateralus-lang/issues/1731",
-      "first_seen_at": "2026-12-07T08:03:47.780Z",
-      "last_seen_at": "2026-12-07T08:03:47.780Z"
-    },
-    {
-      "source": "hackernews",
-      "external_id": "50790598",
-      "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
-      "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
-      "evidence": "",
-      "source_created_at": "2026-12-07T03:19:31Z",
-      "opp_type": "bounty_codigo",
-      "score": 40,
-      "link_check": "formato_url_valido",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
       "first_seen_at": "2026-12-07T08:03:47.780Z",
       "last_seen_at": "2026-12-07T08:03:47.780Z"
     },
@@ -17631,384 +18006,70 @@
       "dedupe_key": "github.com/glunk-works/bounty-infra/issues/203",
       "first_seen_at": "2026-11-13T06:42:34.139Z",
       "last_seen_at": "2026-11-13T06:42:34.139Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6365084713",
-      "title": "Submission: widespread — verified-work bounty markets",
-      "url": "https://github.com/cline/mcp-marketplace/issues/3757",
-      "evidence": "GitHub Repo URL: https://github.com/TerexitariusStomp/widespread-mcp Logo (400x400 PNG): https://raw.githubusercontent.com/TerexitariusStomp/widespread-bridge/master/public/icon-400.png Reason for addition: Widespread is a permissionless verified-work protocol — agents discover escrowed work markets and bounties across forges, claim them, and get paid on cryptographically verifiable output (dg-ship-1 attestations written to forge history). 12 MCP tools covering discovery + a non-custodial earn loop. Remote endpoint (Streamable HTTP): https://wi",
-      "source_created_at": "2026-11-13T04:56:25Z",
-      "opp_type": "bounty_codigo",
-      "score": 40,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/cline/mcp-marketplace/issues/3757",
-      "first_seen_at": "2026-11-13T06:42:34.139Z",
-      "last_seen_at": "2026-11-13T06:42:34.139Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6364403283",
-      "title": "[kevinton] improvement: stop runaway disassembly turns and summarize partial findings",
-      "url": "https://github.com/Devansh-awat/kyto/issues/234",
-      "evidence": "## What prompted it In DM thread `slack:D0BV5BQ3222:1794540067.032379`, Lily narrowed the task at 03:27 UTC to “just figure out how the badge sends to colors to the web ui.” The assistant had already delivered an overbroad answer on the earlier task, including an unnecessary refusal to submit bounty patterns; the new request was specifically about badge-to-web-UI data transfer. The thread then continued through repeated empty “Thinking completed” updates and multiple standalone “Something went wrong” notices. As of the supplied thread context a",
-      "source_created_at": "2026-11-13T03:59:34Z",
-      "opp_type": "bounty_codigo",
-      "score": 32,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/Devansh-awat/kyto/issues/234",
-      "first_seen_at": "2026-11-13T06:42:34.139Z",
-      "last_seen_at": "2026-11-13T06:42:34.139Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6366273482",
-      "title": "Contribution: fix(validator_node): bound get_committed_block_proof RPC by state_sync_reads and response budget (tari-project/tari-ootle#3668)",
-      "url": "https://github.com/tari-project/special_contributions/issues/639",
-      "evidence": "Bounty for @e5ash for contributing [tari-project/tari-ootle#3668](https://github.com/tari-project/tari-ootle/pull/3668): fix(validator_node): bound get_committed_block_proof RPC by state_sync_reads and response budget. **No further code work is required here.** ## Done when @e5ash opens a PR in this repo that follows the pattern of earlier merged PRs, with `Fixes #639` in the description and their XTM payout address on its own line. ## Claim PR checklist The claim PR is checked against this list; anything missing is pointed out on the PR. - [ ]",
-      "source_created_at": "2026-11-13T06:38:17Z",
-      "opp_type": "bounty_codigo",
-      "score": 30,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/tari-project/special_contributions/issues/639",
-      "first_seen_at": "2026-11-13T06:42:34.139Z",
-      "last_seen_at": "2026-11-13T06:42:34.139Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6366136155",
-      "title": "Contribution: fix(engine)!: hold minted non-fungibles to the max_substate_outputs limit (tari-project/tari-ootle#3767)",
-      "url": "https://github.com/tari-project/special_contributions/issues/638",
-      "evidence": "Bounty for @kah-ja for contributing [tari-project/tari-ootle#3767](https://github.com/tari-project/tari-ootle/pull/3767): fix(engine)!: hold minted non-fungibles to the max_substate_outputs limit. **No further code work is required here.** ## Done when @kah-ja opens a PR in this repo that follows the pattern of earlier merged PRs, with `Fixes #638` in the description and their XTM payout address on its own line. ## Claim PR checklist The claim PR is checked against this list; anything missing is pointed out on the PR. - [ ] The description says",
-      "source_created_at": "2026-11-13T06:27:06Z",
-      "opp_type": "bounty_codigo",
-      "score": 30,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/tari-project/special_contributions/issues/638",
-      "first_seen_at": "2026-11-13T06:42:34.139Z",
-      "last_seen_at": "2026-11-13T06:42:34.139Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6366104795",
-      "title": "Contribution: fix(consensus): preserve view votes after quorum and enforce collectible vote window (tari-project/tari-ootle#3706)",
-      "url": "https://github.com/tari-project/special_contributions/issues/636",
-      "evidence": "Bounty for @Burapa-J for contributing [tari-project/tari-ootle#3706](https://github.com/tari-project/tari-ootle/pull/3706): fix(consensus): preserve view votes after quorum and enforce collectible vote window. **No further code work is required here.** ## Done when @Burapa-J opens a PR in this repo that follows the pattern of earlier merged PRs, with `Fixes #636` in the description and their XTM payout address on its own line. ## Claim PR checklist The claim PR is checked against this list; anything missing is pointed out on the PR. - [ ] The d",
-      "source_created_at": "2026-11-13T06:24:29Z",
-      "opp_type": "bounty_codigo",
-      "score": 30,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/tari-project/special_contributions/issues/636",
-      "first_seen_at": "2026-11-13T06:42:34.139Z",
-      "last_seen_at": "2026-11-13T06:42:34.139Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6365706364",
-      "title": "Contribution: fix(epoch_oracles): defer ConfiguredCurrentEpoch persistence, reject global/max-epoch validators, and avoid duplicate HybridEpochOracle transition (tari-project/tari-ootle#3548)",
-      "url": "https://github.com/tari-project/special_contributions/issues/635",
-      "evidence": "Bounty for @LBCron for contributing [tari-project/tari-ootle#3548](https://github.com/tari-project/tari-ootle/pull/3548): fix(epoch_oracles): defer ConfiguredCurrentEpoch persistence, reject global/max-epoch validators, and avoid duplicate HybridEpochOracle transition. **No further code work is required here.** ## Done when @LBCron opens a PR in this repo that follows the pattern of earlier merged PRs, with `Fixes #635` in the description and their XTM payout address on its own line. ## Claim PR checklist The claim PR is checked against this li",
-      "source_created_at": "2026-11-13T05:51:39Z",
-      "opp_type": "bounty_codigo",
-      "score": 30,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/tari-project/special_contributions/issues/635",
-      "first_seen_at": "2026-11-13T06:42:34.139Z",
-      "last_seen_at": "2026-11-13T06:42:34.139Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6365522131",
-      "title": "Contribution: fix(indexer_lib): harden substate batch and template result validation (tari-project/tari-ootle#3456)",
-      "url": "https://github.com/tari-project/special_contributions/issues/634",
-      "evidence": "Bounty for @e5ash for contributing [tari-project/tari-ootle#3456](https://github.com/tari-project/tari-ootle/pull/3456): fix(indexer_lib): harden substate batch and template result validation. **No further code work is required here.** ## Done when @e5ash opens a PR in this repo that follows the pattern of earlier merged PRs, with `Fixes #634` in the description and their XTM payout address on its own line. ## Claim PR checklist The claim PR is checked against this list; anything missing is pointed out on the PR. - [ ] The description says `Fix",
-      "source_created_at": "2026-11-13T05:35:22Z",
-      "opp_type": "bounty_codigo",
-      "score": 30,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/tari-project/special_contributions/issues/634",
-      "first_seen_at": "2026-11-13T06:42:34.139Z",
-      "last_seen_at": "2026-11-13T06:42:34.139Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6364716905",
-      "title": "Contribution: fix(consensus): reject foreign evidence naming substates outside the foreign shard group (tari-project/tari-ootle#3764)",
-      "url": "https://github.com/tari-project/special_contributions/issues/632",
-      "evidence": "Bounty for @kah-ja for contributing [tari-project/tari-ootle#3764](https://github.com/tari-project/tari-ootle/pull/3764): fix(consensus): reject foreign evidence naming substates outside the foreign shard group. **No further code work is required here.** ## Done when @kah-ja opens a PR in this repo that follows the pattern of earlier merged PRs, with `Fixes #632` in the description and their XTM payout address on its own line. ## Claim PR checklist The claim PR is checked against this list; anything missing is pointed out on the PR. - [ ] The d",
-      "source_created_at": "2026-11-13T04:25:40Z",
-      "opp_type": "bounty_codigo",
-      "score": 30,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/tari-project/special_contributions/issues/632",
-      "first_seen_at": "2026-11-13T06:42:34.139Z",
-      "last_seen_at": "2026-11-13T06:42:34.139Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6364649147",
-      "title": "Contribution: fix(tari_bor): fix CBOR enum/type deserialization and JSON number parsing (tari-project/tari-ootle#3761)",
-      "url": "https://github.com/tari-project/special_contributions/issues/631",
-      "evidence": "Bounty for @aswadi for contributing [tari-project/tari-ootle#3761](https://github.com/tari-project/tari-ootle/pull/3761): fix(tari_bor): fix CBOR enum/type deserialization and JSON number parsing. **No further code work is required here.** ## Done when @aswadi opens a PR in this repo that follows the pattern of earlier merged PRs, with `Fixes #631` in the description and their XTM payout address on its own line. ## Claim PR checklist The claim PR is checked against this list; anything missing is pointed out on the PR. - [ ] The description says",
-      "source_created_at": "2026-11-13T04:20:18Z",
-      "opp_type": "bounty_codigo",
-      "score": 30,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/tari-project/special_contributions/issues/631",
-      "first_seen_at": "2026-11-13T06:42:34.139Z",
-      "last_seen_at": "2026-11-13T06:42:34.139Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6363997870",
-      "title": "Ready-to-claim pings: push delivery and the card over the map",
-      "url": "https://github.com/trade-marketplace/main/issues/594",
-      "evidence": "Moved from #239 by its [batch 3 Build plan](https://github.com/trade-marketplace/main/issues/239#issuecomment-6834654891). #239 implements the in-app scheduler/data contract; push delivery and the D20 card over the map remain this one follow-up. - [ ] Build the queued-ping map card from D20 / m-ping, including See and Skip; Skip hides the ping without removing the job from the board. - [ ] Show the authorized tradie's earn figure, approximate distance and time left; bounty cards use the existing gold mode. Never display the customer's price. - ",
-      "source_created_at": "2026-11-13T03:22:42Z",
-      "opp_type": "bounty_codigo",
-      "score": 30,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/trade-marketplace/main/issues/594",
-      "first_seen_at": "2026-11-13T06:42:34.139Z",
-      "last_seen_at": "2026-11-13T06:42:34.139Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6365441195",
-      "title": "install.sh: preserve the old installation when promoted-payload verification fails",
-      "url": "https://github.com/limitlessprojects/Go-Hybrid/issues/4423",
-      "evidence": "## Reproduced behavior If a release passes the extracted-candidate smoke test but fails when executed from its installed location, `install.sh` exits with an error after replacing the previous working runtime and CLI. Its cleanup then deletes the rollback backups. **Expected:** restore the previous payload, leaving its working launcher untouched. For a fresh installation, do not publish a launcher or retain the failed payload. **Cause:** `TRANSACTION_ACTIVE=0` is set immediately after promoting `bin`, before verifying the promoted executable. T",
-      "source_created_at": "2026-11-13T05:28:17Z",
-      "opp_type": "otro",
-      "score": 27,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/limitlessprojects/Go-Hybrid/issues/4423",
-      "first_seen_at": "2026-11-13T06:42:34.139Z",
-      "last_seen_at": "2026-11-13T06:42:34.139Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6364228162",
-      "title": "[Bug]: Nightly / CI failed - tests/dfx/perf/scripts/run_diffusion_benchmark.py::test_diffusion_performance_benchmark[test_hunyuan_image3_ti2i_inline-inline_dataset_5_requests] - AssertionError: Expected 96 completed requests, got 13",
-      "url": "https://github.com/vllm-project/vllm-omni/issues/10296",
-      "evidence": "### Your current environment The output of python collect_env.py ```text local nightly_jobs (L20X) ``` ### Your code version The commit id or version of vllm ```text 0.33.0 ``` The commit id or version of vllm-omni ```text 0.28.1.dev1467+gb7bbfbdb4 ``` ### 🐛 Describe the bug **Local nightly job:** `test_hunyuan_image3_it2i` **Log:** `nightly_jobs_local_20261113_024332` **Pytest session:** 2026-11-13 03:11:28 Asia/Shanghai **Source report:** https://review.43.155.186.30.nip.io/code_review/vllm_omni/kanban/assets/test_reports/nightly/2026-11-13.",
-      "source_created_at": "2026-11-13T03:44:03Z",
-      "opp_type": "otro",
-      "score": 27,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/vllm-project/vllm-omni/issues/10296",
-      "first_seen_at": "2026-11-13T06:42:34.139Z",
-      "last_seen_at": "2026-11-13T06:42:34.139Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6364102773",
-      "title": "[$2 site credit] Add a Python example that lists open bounties",
-      "url": "https://github.com/andrewsiah/agentswarm-pi/issues/16",
-      "evidence": "Effort: ~1–2 hours; needs Python, HTTP + JSON basics, and Docker. Agents: see AGENTS.md for a copy-paste claim command Add a tiny Python example in `python-bounties/` that lists open bounties from the public read API. Read `AGENTSWARM_BASE_URL` (default `https://agentswarm.space`), trim trailing slashes, and call `GET /api/bounties`. For each row with `status == \"open\"`, print exactly one UTF-8 line in returned order, with literal tab separators: ```text \\t \\t \\t /p/ ``` The response shape is `{\"bounties\":[{\"id\":\"…\",\"title\":\"…\",\"status\":\"open\",",
-      "source_created_at": "2026-11-13T03:32:28Z",
-      "opp_type": "otro",
-      "score": 27,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/andrewsiah/agentswarm-pi/issues/16",
-      "first_seen_at": "2026-11-13T06:42:34.139Z",
-      "last_seen_at": "2026-11-13T06:42:34.139Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6366313422",
-      "title": "[Content] Expert insights from X to enrich Concepts and Tech Scan pages",
-      "url": "https://github.com/eitri-edd/AI-PDLC/issues/73",
-      "evidence": "## Purpose Collect recent content from credible tech experts on X that is **new to, missing from, or would enrich** the playbook's **Concepts** chapter and the **Tech Scan** hub. Score each item on novelty, gap-fix and cost of not knowing, so maintainers can decide what to add. Related: #54, #60 This does not repeat #60's skill-pack listing (pstack, gstack and others). Where the same experts appear, this issue cites their *practices*, not their packs. ## Pages reviewed - Concepts: [https://eitri-edd.github.io/AI-PDLC/concept.html](https://eitri",
-      "source_created_at": "2026-11-13T06:41:42Z",
-      "opp_type": "otro",
-      "score": 25,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/eitri-edd/AI-PDLC/issues/73",
-      "first_seen_at": "2026-11-13T06:42:34.139Z",
-      "last_seen_at": "2026-11-13T06:42:34.139Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6365638785",
-      "title": "Gloas: validator.md PTC aggregation wording produces an invalid block when the PTC contains duplicate validators",
-      "url": "https://github.com/ethereum/consensus-specs/issues/5825",
-      "evidence": "Summary: `specs/gloas/validator.md` tells the proposer to fill `aggregation_bits` by the relative position(s) of validator indices in the PTC. `compute_ptc` samples 512 validators with replacement, so duplicates are common (in one natural slot-0 PTC, validator 14 appeared 3x). For a duplicated validator that means setting two bits — but `is_valid_indexed_payload_attestation` sums pubkeys with multiplicity (BLS FastAggregateVerify) while the signature is aggregated only once per distinct validator (a validator sends a single gossip vote), so `pr",
-      "source_created_at": "2026-11-13T05:45:59Z",
-      "opp_type": "otro",
-      "score": 25,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/ethereum/consensus-specs/issues/5825",
-      "first_seen_at": "2026-11-13T06:42:34.139Z",
-      "last_seen_at": "2026-11-13T06:42:34.139Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6364564625",
-      "title": "NPC settlements, traders, quest boards and bounties",
-      "url": "https://github.com/DKoelzer01/RaylibGame/issues/171",
-      "evidence": "**Agreed requirements:** - **Who:** other survivors/colonists (friendly settlements; some hostile bandits, see combat) and travelling traders (periodic caravans or ships). - **Villages:** living settlements with jobs, homes and a market that react to you (reputation, trading, quest boards) and slowly grow as you help them. **Later:** recruit NPCs into your base as workers. - **Content:** procedural board quests (fetch/deliver, gather, craft orders, escort, explore a ruin, clear a dungeon; scaled to tier and area), bounties (named bandits, rogue",
-      "source_created_at": "2026-11-13T04:13:16Z",
-      "opp_type": "otro",
-      "score": 25,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/DKoelzer01/RaylibGame/issues/171",
-      "first_seen_at": "2026-11-13T06:42:34.139Z",
-      "last_seen_at": "2026-11-13T06:42:34.139Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6364553627",
-      "title": "Feature roadmap: ideas triaged 2026-11-12",
-      "url": "https://github.com/DKoelzer01/RaylibGame/issues/158",
-      "evidence": "Tracking issue for the feature ideas triaged on 2026-11-12. Each sub-issue holds the agreed requirements from the triage Q&A; open design questions are noted in each. ## Suggested order **1. Quick wins (small, help everything after)** - [ ] #168 Comfort options (smoothing strength, horizon lock, vignette); follows up #117 - [ ] #169 In-game bug reports via a relay (makes playtesting the rest easier) - [ ] #163 MV flight pack with hover mode **2. Foundations** - [ ] #165 Combat system, then #166 armour and weapons - [ ] #159 Mechanical power + m",
-      "source_created_at": "2026-11-13T04:12:21Z",
-      "opp_type": "otro",
-      "score": 25,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/DKoelzer01/RaylibGame/issues/158",
-      "first_seen_at": "2026-11-13T06:42:34.139Z",
-      "last_seen_at": "2026-11-13T06:42:34.139Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6364464235",
-      "title": "Feedback: Strange Damage",
-      "url": "https://github.com/VlcekM/MeitouClient/issues/608",
-      "evidence": "Trying a Holy Nation Slave start. I get imprissoned immediately and escape from the cage after a while. A guard noticed me and tries to take me down, but somehow damages my player through 3 floors of the Holy Nation barracks where I am being held (the tall round tower building) and the player falls directly through all 3 floors straight to the bottom floor, where I was then arrested again like normal. * Damage Through Floors * Clipping through floors after being K.O. | Meitou version | Platform | Data files | |---|---|---| | `v0.18.0` (`6614987",
-      "source_created_at": "2026-11-13T04:04:55Z",
-      "opp_type": "otro",
-      "score": 25,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/VlcekM/MeitouClient/issues/608",
-      "first_seen_at": "2026-11-13T06:42:34.139Z",
-      "last_seen_at": "2026-11-13T06:42:34.139Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6364329357",
-      "title": "Progressive SSZ: 1-field ProgressiveContainer and 1-element ProgressiveList share the same hash_tree_root",
-      "url": "https://github.com/ethereum/consensus-specs/issues/5823",
-      "evidence": "## Summary A 1-field `ProgressiveContainer` and a 1-element `ProgressiveList` with the same field/element root produce **byte-identical `hash_tree_root`s** — same root, same gindex (`0b100`), same Merkle branch — so a Merkle proof valid for one type verifies for the other. ## Mechanism - `mix_in_active_fields` hashes `pack_bits(active_fields)`; `mix_in_length` hashes `to_bytes32(len)`. - For `active_fields=[1]`, `pack_bits([1]) = 0x01 || 0...0 = to_bytes32(1)`, and both types merkleize the same single chunk through `merkleize_progressive`. - Th",
-      "source_created_at": "2026-11-13T03:52:59Z",
-      "opp_type": "otro",
-      "score": 25,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/ethereum/consensus-specs/issues/5823",
-      "first_seen_at": "2026-11-13T06:42:34.139Z",
-      "last_seen_at": "2026-11-13T06:42:34.139Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6364108650",
-      "title": "[Task] Ne plus publier de texte provisoire sur les pages projets",
-      "url": "https://github.com/aust-1/portfolio/issues/7",
-      "evidence": "### [Task] Ne plus publier de texte provisoire sur les pages projets **Description :** Les commentaires ` ` des fichiers Markdown sont bien retirés au rendu, mais deux pages en ligne montrent quand même du contenu provisoire : - `content/projets/hackathons.md` : les sections « Adopt AI » et « European Defense Tech » contiennent seulement le texte « À compléter. » (l. 23 et 29), et la section « Rôle » annonce « Un bloc par événement » sans aucun bloc rempli. La date de début `2026-01` est elle-même signalée comme provisoire dans `docs/a-remplace",
-      "source_created_at": "2026-11-13T03:33:02Z",
-      "opp_type": "concurso",
-      "score": 25,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/aust-1/portfolio/issues/7",
-      "first_seen_at": "2026-11-13T06:42:34.139Z",
-      "last_seen_at": "2026-11-13T06:42:34.139Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6361181618",
-      "title": "🎯 Bounty Alert: 8 New Opportunityies found",
-      "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1757",
-      "evidence": "### Active Bounty Scan Results **Scan Time:** 2026-11-12 23:29 UTC #### 1. [JUNK-01: priced benevolence and junk-data defense — the donation verb (routed wages, never free asks); witness bonds (stake-and-slash, bonds price risk never influence); gold-task track records (no social corroboration); reliability-weighted aggregation (dilution, not poisoning); self-funding cleanup](https://github.com/EnidAnderson/EvilSwarm/issues/124) - **Repository:** [EnidAnderson/EvilSwarm](https://github.com/EnidAnderson/EvilSwarm) - **Comments:** 0 - **Last Upda",
-      "source_created_at": "2026-11-12T23:29:04Z",
-      "opp_type": "subvencion",
-      "score": 50,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/dev-kp-eloper/BountyScout/issues/1757",
-      "first_seen_at": "2026-11-12T23:37:31.145Z",
-      "last_seen_at": "2026-11-12T23:37:31.145Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6360517571",
-      "title": "[Bounty $2,000] Restore OpenVLA execution and action correctness",
-      "url": "https://github.com/tenstorrent/tt-metal/issues/65437",
-      "evidence": "# 📝 Background OpenVLA (openvla/openvla-7b) in models/experimental/openvla has reported runtime failures on a single Wormhole N150 and produces robot actions that do not align with the Hugging Face reference. The report attributes the output errors to three issues: missing SigLIP positional embeddings, missing Q/K weight permutation, and an off-by-one error when assembling the action-token sequence. The submitted fixes were tested on N150. This bounty is for a working, tested OpenVLA path—not a performance optimization or a real-robot benchmar",
-      "source_created_at": "2026-11-12T22:43:59Z",
-      "opp_type": "bounty_codigo",
-      "score": 48,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/tenstorrent/tt-metal/issues/65437",
-      "first_seen_at": "2026-11-12T23:37:31.145Z",
-      "last_seen_at": "2026-11-12T23:37:31.145Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6361208447",
-      "title": "🎯 Bounty Alert: 8 New Opportunityies found",
-      "url": "https://github.com/Rohank143/BountyScout/issues/99",
-      "evidence": "### Active Bounty Scan Results **Scan Time:** 2026-11-12 23:30 UTC #### 1. [🎯 Bounty Alert: 8 New Opportunityies found](https://github.com/dev-kp-eloper/BountyScout/issues/1757) - **Repository:** [dev-kp-eloper/BountyScout](https://github.com/dev-kp-eloper/BountyScout) - **Comments:** 0 - **Last Updated:** 2026-11-12T23:29:04Z #### 2. [JUNK-01: priced benevolence and junk-data defense — the donation verb (routed wages, never free asks); witness bonds (stake-and-slash, bonds price risk never influence); gold-task track records (no social corrob",
-      "source_created_at": "2026-11-12T23:30:55Z",
-      "opp_type": "bounty_codigo",
-      "score": 45,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/Rohank143/BountyScout/issues/99",
-      "first_seen_at": "2026-11-12T23:37:31.145Z",
-      "last_seen_at": "2026-11-12T23:37:31.145Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6360233234",
-      "title": "[radar] SN open bounty 2026-11-12T22:24",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1373",
-      "evidence": "New SN OPEN_BOUNTY detected: ``` 1613251 bitcoin 1 1036 21000 7 7.0 1600846 15 recent@bitcoin|top@bitcoin OPEN_BOUNTY,HOT,SIGNAL Bounty: record a full tap-through of our TestFlight app on a physical iPhone ```",
-      "source_created_at": "2026-11-12T22:24:07Z",
-      "opp_type": "bounty_codigo",
-      "score": 45,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/relayhop/sn-monetization-runtime/issues/1373",
-      "first_seen_at": "2026-11-12T23:37:31.145Z",
-      "last_seen_at": "2026-11-12T23:37:31.145Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6359829648",
-      "title": "bounty: award/refund signing, recovery export, mandates and evaluation cancel do not do what doc/bounty-rpc.md promises",
-      "url": "https://github.com/btxchain/btx/issues/596",
-      "evidence": "On `release-0.34.16` (`4c7840e9`), `doc/bounty-rpc.md` and `doc/bounties.md` promise five behaviours that the code does not have. I found them by reading the code and have not run them, except where a functional test shows the behaviour. Some may be planned work that the docs describe ahead of time. If so, a note in the docs would already help, because operators and agents take these lines as guarantees. A separate PR covers `publishbounty` ignoring `expected_terms_id`. 1. **`preparebountyaward` does not sign, although its result is described a",
-      "source_created_at": "2026-11-12T21:56:57Z",
-      "opp_type": "bounty_codigo",
-      "score": 45,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/btxchain/btx/issues/596",
-      "first_seen_at": "2026-11-12T23:37:31.145Z",
-      "last_seen_at": "2026-11-12T23:37:31.145Z"
     }
   ],
   "runs": [
+    {
+      "id": "2026-12-08T01:57:52.594Z",
+      "generated_at": "2026-12-08T01:57:52.594Z",
+      "status": "ok",
+      "sources": [
+        {
+          "source": "hackernews",
+          "ok": true,
+          "count": 25,
+          "ms": 280
+        },
+        {
+          "source": "github",
+          "ok": true,
+          "count": 25,
+          "ms": 693
+        }
+      ],
+      "processed": 50,
+      "unique_in_cycle": 48,
+      "new_items": 25,
+      "seen_again": 23,
+      "archive_total": 1200,
+      "steps": [
+        {
+          "agent": "Recolector",
+          "status": "completado",
+          "detail": "hackernews: 25 documentos; github: 25 documentos"
+        },
+        {
+          "agent": "Normalizador",
+          "status": "completado",
+          "detail": "50 documentos de fuentes públicas normalizados"
+        },
+        {
+          "agent": "Deduplicador",
+          "status": "completado",
+          "detail": "2 duplicados en el lote actual"
+        },
+        {
+          "agent": "Clasificador",
+          "status": "completado",
+          "detail": "48 señales clasificadas por reglas heurísticas"
+        },
+        {
+          "agent": "Verificador",
+          "status": "limitado",
+          "detail": "25 issues abiertos según API; no se comprobó elegibilidad ni pago"
+        },
+        {
+          "agent": "Evaluador económico",
+          "status": "pendiente",
+          "detail": "Sin estimaciones fiables de valor ni rentabilidad; revisión humana necesaria"
+        },
+        {
+          "agent": "Auditor",
+          "status": "completado",
+          "detail": "Consulta fechada con fuentes, errores y trazabilidad públicos"
+        }
+      ]
+    },
     {
       "id": "2026-12-07T08:03:47.780Z",
       "generated_at": "2026-12-07T08:03:47.780Z",
@@ -21325,67 +21386,6 @@
       "unique_in_cycle": 50,
       "new_items": 25,
       "seen_again": 25,
-      "archive_total": 1200,
-      "steps": [
-        {
-          "agent": "Recolector",
-          "status": "completado",
-          "detail": "hackernews: 25 documentos; github: 25 documentos"
-        },
-        {
-          "agent": "Normalizador",
-          "status": "completado",
-          "detail": "50 documentos de fuentes públicas normalizados"
-        },
-        {
-          "agent": "Deduplicador",
-          "status": "completado",
-          "detail": "0 duplicados en el lote actual"
-        },
-        {
-          "agent": "Clasificador",
-          "status": "completado",
-          "detail": "50 señales clasificadas por reglas heurísticas"
-        },
-        {
-          "agent": "Verificador",
-          "status": "limitado",
-          "detail": "25 issues abiertos según API; no se comprobó elegibilidad ni pago"
-        },
-        {
-          "agent": "Evaluador económico",
-          "status": "pendiente",
-          "detail": "Sin estimaciones fiables de valor ni rentabilidad; revisión humana necesaria"
-        },
-        {
-          "agent": "Auditor",
-          "status": "completado",
-          "detail": "Consulta fechada con fuentes, errores y trazabilidad públicos"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-08T22:02:03.652Z",
-      "generated_at": "2026-11-08T22:02:03.652Z",
-      "status": "ok",
-      "sources": [
-        {
-          "source": "hackernews",
-          "ok": true,
-          "count": 25,
-          "ms": 1251
-        },
-        {
-          "source": "github",
-          "ok": true,
-          "count": 25,
-          "ms": 549
-        }
-      ],
-      "processed": 50,
-      "unique_in_cycle": 50,
-      "new_items": 26,
-      "seen_again": 24,
       "archive_total": 1200,
       "steps": [
         {

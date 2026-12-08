@@ -1,6 +1,6 @@
 {
   "schema": "apex-prioritized-v1",
-  "generated_at": "2026-12-07T08:03:49.393Z",
+  "generated_at": "2026-12-08T01:57:53.399Z",
   "declaration": "Investigación pública no vinculante. Un issue abierto o una recompensa anunciada NO garantizan elegibilidad, titularidad, pago ni disponibilidad presupuestal. Sin cobros ni transferencias.",
   "methodology": {
     "version": 1,
@@ -493,6 +493,78 @@
         "payment": false
       },
       "published_amount_usd": 10,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "Submit MCP Server: bounty-submitgate",
+      "url": "https://github.com/chatmcp/mcpso/issues/9161",
+      "source_created_at": "2026-12-08T01:01:02Z",
+      "first_seen_at": "2026-12-08T01:57:52.594Z",
+      "last_seen_at": "2026-12-08T01:57:52.594Z",
+      "status": "informativa",
+      "priority": 85,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[Bug bounty] SDK Core / XCM API: Custom chains crash Relay-to-Para transfers with uncaught TypeError (HTTP 500) in validateDestination() and fail hop/reserve resolution in traverseXcmHops() and getAssetReserveChain()",
+      "url": "https://github.com/paraspell/xcm-tools/issues/2777",
+      "source_created_at": "2026-12-08T01:29:18Z",
+      "first_seen_at": "2026-12-08T01:57:52.594Z",
+      "last_seen_at": "2026-12-08T01:57:52.594Z",
+      "status": "informativa",
+      "priority": 85,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[Bug bounty] XCM API / Assets: LocationSchema BigInt coercion crashes compareLocations() and throwDuplicateAssetError() with TypeError (HTTP 500) on valid JSON customAssets",
+      "url": "https://github.com/paraspell/xcm-tools/issues/2776",
+      "source_created_at": "2026-12-08T01:26:03Z",
+      "first_seen_at": "2026-12-08T01:57:52.594Z",
+      "last_seen_at": "2026-12-08T01:57:52.594Z",
+      "status": "informativa",
+      "priority": 85,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
       "monetary_value_received": 0,
       "verified_payment": false
     },
@@ -2081,6 +2153,52 @@
     },
     {
       "source": "github",
+      "title": "Grant Application - Zcash Brazil 2027",
+      "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/630",
+      "source_created_at": "2026-12-08T00:58:09Z",
+      "first_seen_at": "2026-12-08T01:57:52.594Z",
+      "last_seen_at": "2026-12-08T01:57:52.594Z",
+      "status": "informativa",
+      "priority": 82,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 50000,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "Bounty scope request: revalidate the legacy RTX 5080 Qwen3.5-9B 256K recipe",
+      "url": "https://github.com/sybil-solutions/local-ai-registry/issues/683",
+      "source_created_at": "2026-12-07T23:46:43Z",
+      "first_seen_at": "2026-12-08T01:57:52.594Z",
+      "last_seen_at": "2026-12-08T01:57:52.594Z",
+      "status": "informativa",
+      "priority": 82,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 50,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
       "title": "[bounty] stdlib.science tutorial: temperature conversions",
       "url": "https://github.com/bad-antics/lateralus-lang/issues/1496",
       "source_created_at": "2026-12-03T03:59:27Z",
@@ -2973,29 +3091,6 @@
     },
     {
       "source": "github",
-      "title": "[Bounty $2,000] Restore OpenVLA execution and action correctness",
-      "url": "https://github.com/tenstorrent/tt-metal/issues/65437",
-      "source_created_at": "2026-11-12T22:43:59Z",
-      "first_seen_at": "2026-11-12T23:37:31.145Z",
-      "last_seen_at": "2026-11-12T23:37:31.145Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 2000,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
       "title": "[New] RedStone Settle Smart Contracts, API, Webapp — up to $50,000 (score 65/100)",
       "url": "https://github.com/onlyjepe/bounty-scout/issues/10",
       "source_created_at": "2026-11-27T19:55:58Z",
@@ -3148,6 +3243,55 @@
         "payment": false
       },
       "published_amount_usd": 25,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "🎯 Bounty Alert: 25 New Opportunityies found",
+      "url": "https://github.com/freedom-winds/BountyScout/issues/1484",
+      "source_created_at": "2026-12-07T23:35:26Z",
+      "first_seen_at": "2026-12-08T01:57:52.594Z",
+      "last_seen_at": "2026-12-08T01:57:52.594Z",
+      "status": "informativa",
+      "priority": 73,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "Noticia o recopilación, no una oferta directa",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[Bug bounty] SDK Core: Native-asset sufficiency and destination ED checks (verifyEdOnDestination, buildDestInfo, isSufficientOrigin, isSufficientDestination, getMinTransferableAmount) treat SystemPallet spendable balance as raw free",
+      "url": "https://github.com/paraspell/xcm-tools/issues/2778",
+      "source_created_at": "2026-12-08T01:30:41Z",
+      "first_seen_at": "2026-12-08T01:57:52.594Z",
+      "last_seen_at": "2026-12-08T01:57:52.594Z",
+      "status": "informativa",
+      "priority": 73,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
       "monetary_value_received": 0,
       "verified_payment": false
     },
@@ -3623,151 +3767,6 @@
         "Sin enlace a bases de recompensa en el registro",
         "Sin descripción explícita de condiciones de pago",
         "Noticia o recopilación, no una oferta directa",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "🎯 Bounty Alert: 7 New Opportunityies found",
-      "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1829",
-      "source_created_at": "2026-12-05T06:45:15Z",
-      "first_seen_at": "2026-12-05T07:42:32.436Z",
-      "last_seen_at": "2026-12-05T07:42:32.436Z",
-      "status": "informativa",
-      "priority": 73,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "Noticia o recopilación, no una oferta directa",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "XCU top up request for testnet reproduction (bug bounty)",
-      "url": "https://github.com/xeprotocol/xe/issues/1374",
-      "source_created_at": "2026-12-05T06:12:09Z",
-      "first_seen_at": "2026-12-05T07:42:32.436Z",
-      "last_seen_at": "2026-12-05T07:42:32.436Z",
-      "status": "informativa",
-      "priority": 73,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[BOUNTY] Low: ConnectApprove understates the permissions a connected site receives",
-      "url": "https://github.com/paraloom-labs/paraloom-core/issues/1781",
-      "source_created_at": "2026-12-05T01:43:37Z",
-      "first_seen_at": "2026-12-05T07:42:32.436Z",
-      "last_seen_at": "2026-12-05T07:42:32.436Z",
-      "status": "informativa",
-      "priority": 73,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[BOUNTY] Low: SwapApprove misstates where funds end up when reshield is omitted on a token-input swap",
-      "url": "https://github.com/paraloom-labs/paraloom-core/issues/1780",
-      "source_created_at": "2026-12-05T01:42:24Z",
-      "first_seen_at": "2026-12-05T07:42:32.436Z",
-      "last_seen_at": "2026-12-05T07:42:32.436Z",
-      "status": "informativa",
-      "priority": 73,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[BOUNTY] Medium: Concurrent double reshield creates a phantom note — SPL asset spends brick permanently",
-      "url": "https://github.com/paraloom-labs/paraloom-core/issues/1779",
-      "source_created_at": "2026-12-05T01:41:24Z",
-      "first_seen_at": "2026-12-05T07:42:32.436Z",
-      "last_seen_at": "2026-12-05T07:42:32.436Z",
-      "status": "informativa",
-      "priority": 73,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[BOUNTY] Medium: Reconciler resumes a stranded token-input swap as a dust SOL swap — input token stranded, row marked DONE",
-      "url": "https://github.com/paraloom-labs/paraloom-core/issues/1778",
-      "source_created_at": "2026-12-05T01:39:57Z",
-      "first_seen_at": "2026-12-05T07:42:32.436Z",
-      "last_seen_at": "2026-12-05T07:42:32.436Z",
-      "status": "informativa",
-      "priority": 73,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
         "No cumple los criterios mínimos para priorización"
       ],
       "checks": {
