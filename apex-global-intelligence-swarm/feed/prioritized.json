@@ -1,6 +1,6 @@
 {
   "schema": "apex-prioritized-v1",
-  "generated_at": "2026-12-11T15:01:46.407Z",
+  "generated_at": "2026-12-12T09:31:10.417Z",
   "declaration": "Investigación pública no vinculante. Un issue abierto o una recompensa anunciada NO garantizan elegibilidad, titularidad, pago ni disponibilidad presupuestal. Sin cobros ni transferencias.",
   "methodology": {
     "version": 1,
@@ -18,6 +18,52 @@
     "verified_income_usd": 0
   },
   "items": [
+    {
+      "source": "github",
+      "title": "[bounty] port-offline-range-sums: US$25 conditional proposal",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/1846",
+      "source_created_at": "2026-12-12T08:11:48Z",
+      "first_seen_at": "2026-12-12T09:31:09.742Z",
+      "last_seen_at": "2026-12-12T09:31:09.742Z",
+      "status": "informativa",
+      "priority": 90,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 25,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[bounty] benchmark-ingest",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/1843",
+      "source_created_at": "2026-12-12T08:04:51Z",
+      "first_seen_at": "2026-12-12T09:31:09.742Z",
+      "last_seen_at": "2026-12-12T09:31:09.742Z",
+      "status": "informativa",
+      "priority": 90,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 250,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
     {
       "source": "github",
       "title": "[bounty] port-nqueens-bitmask: Python to native Lateralus ($25)",
@@ -476,15 +522,17 @@
     },
     {
       "source": "github",
-      "title": "[bounty] wasm-playground-live",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/86",
-      "source_created_at": "2026-11-15T16:35:50Z",
-      "first_seen_at": "2026-11-15T18:50:06.556Z",
-      "last_seen_at": "2026-11-15T18:50:06.556Z",
+      "title": "[bounty] Binary64 conversion makes an invertible integer matrix singular",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/1842",
+      "source_created_at": "2026-12-12T08:01:45Z",
+      "first_seen_at": "2026-12-12T09:31:09.742Z",
+      "last_seen_at": "2026-12-12T09:31:09.742Z",
       "status": "informativa",
-      "priority": 90,
+      "priority": 85,
       "reasons": [
+        "No aparece un importe publicado en el anuncio",
         "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
         "No cumple los criterios mínimos para priorización"
       ],
       "checks": {
@@ -492,7 +540,7 @@
         "ownership": false,
         "payment": false
       },
-      "published_amount_usd": 300,
+      "published_amount_usd": null,
       "monetary_value_received": 0,
       "verified_payment": false
     },
@@ -3064,75 +3112,6 @@
     },
     {
       "source": "github",
-      "title": "Question: tscircuit/autorouting is archived - is the #92 bounty still claimable?",
-      "url": "https://github.com/tscircuit/tscircuit-autorouter/issues/3824",
-      "source_created_at": "2026-11-15T16:31:43Z",
-      "first_seen_at": "2026-11-15T18:50:06.556Z",
-      "last_seen_at": "2026-11-15T18:50:06.556Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 50,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[bounty] lsp-hover-signatures",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/84",
-      "source_created_at": "2026-11-15T16:28:20Z",
-      "first_seen_at": "2026-11-15T18:50:06.556Z",
-      "last_seen_at": "2026-11-15T18:50:06.556Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 300,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[bounty] rosetta-20 — 23 tasks, PR ready",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/81",
-      "source_created_at": "2026-11-15T16:16:46Z",
-      "first_seen_at": "2026-11-15T18:50:06.556Z",
-      "last_seen_at": "2026-11-15T18:50:06.556Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 150,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
       "title": "[feedback] Funding/claim-state triage for question-bounties: one-command evidence from a screening CLI",
       "url": "https://github.com/Ikalus1988/MisakaNet/issues/6562",
       "source_created_at": "2026-12-10T00:40:56Z",
@@ -3308,6 +3287,54 @@
         "payment": false
       },
       "published_amount_usd": 25,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "One reputation model: standing and bounty per faction; renown, notoriety and the heat meter removed",
+      "url": "https://github.com/416rehman/mythic.obsidian/issues/277",
+      "source_created_at": "2026-12-12T09:07:25Z",
+      "first_seen_at": "2026-12-12T09:31:09.742Z",
+      "last_seen_at": "2026-12-12T09:31:09.742Z",
+      "status": "informativa",
+      "priority": 73,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[Bug bounty] tarsnap(1) says global --print-stats works without a keyfile, but the client requires one",
+      "url": "https://github.com/Tarsnap/tarsnap/issues/1048",
+      "source_created_at": "2026-12-12T08:22:17Z",
+      "first_seen_at": "2026-12-12T09:31:09.742Z",
+      "last_seen_at": "2026-12-12T09:31:09.742Z",
+      "status": "informativa",
+      "priority": 73,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
       "monetary_value_received": 0,
       "verified_payment": false
     },
@@ -3732,30 +3759,6 @@
       "reasons": [
         "No aparece un importe publicado en el anuncio",
         "Sin enlace a bases de recompensa en el registro",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "Hat-gate bounty creation: owner must hold the Hat first",
-      "url": "https://github.com/bettercallzaal/sparkz/issues/593",
-      "source_created_at": "2026-12-09T23:29:00Z",
-      "first_seen_at": "2026-12-10T02:58:36.906Z",
-      "last_seen_at": "2026-12-10T02:58:36.906Z",
-      "status": "informativa",
-      "priority": 73,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
         "No cumple los criterios mínimos para priorización"
       ],
       "checks": {
