@@ -1,27 +1,12 @@
 {
   "schema": "apex-public-archive-v1",
-  "updated_at": "2026-12-13T21:29:56.051Z",
+  "updated_at": "2026-12-14T13:59:46.642Z",
   "retention": {
     "max_items": 1200,
     "max_runs": 56
   },
   "description": "Historial limitado de señales públicas no verificadas, no saldos ni activos adquiridos.",
   "items": [
-    {
-      "source": "hackernews",
-      "external_id": "50353629",
-      "title": "Anthropic's HackerOne bot lawyered me out of a bounty",
-      "url": "https://news.ycombinator.com/item?id=50353629",
-      "evidence": "I stumbled across a state-management and metering flaw in Claude Teams plan. Because of how it works I was able to effectively only pay the minimum required for a team and have infinite usage. Scaled up it would allow to have infinite inference on top frontier models for free. I wrote a clean analysis and reported it to Anthropic via their HackerOne program. Within an hour it was closed as \"Informative\" with a note stating that subscription bypasses and rate limiting issues are considered \"Platform abuse\" redirecting me to a VDP mail. I argued ",
-      "source_created_at": "2026-11-03T15:59:32Z",
-      "opp_type": "bounty_codigo",
-      "score": 20,
-      "link_check": "formato_url_valido",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "news.ycombinator.com/item?id=50353629",
-      "first_seen_at": "2026-11-03T23:21:29.918Z",
-      "last_seen_at": "2026-12-13T21:29:56.051Z"
-    },
     {
       "source": "hackernews",
       "external_id": "50371709",
@@ -35,7 +20,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "zenodo.org/records/23918639/files/RoundSquare.lean?download=1",
       "first_seen_at": "2026-11-05T06:43:24.119Z",
-      "last_seen_at": "2026-12-13T21:29:56.051Z"
+      "last_seen_at": "2026-12-14T13:59:46.642Z"
     },
     {
       "source": "hackernews",
@@ -50,7 +35,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "community.openai.com/t/security-follow-up-tool-call-silently-routed-to-a-different-connector/1413053",
       "first_seen_at": "2026-11-07T05:56:28.559Z",
-      "last_seen_at": "2026-12-13T21:29:56.051Z"
+      "last_seen_at": "2026-12-14T13:59:46.642Z"
     },
     {
       "source": "hackernews",
@@ -65,7 +50,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "github.com/Dr-Logvinovich/round-square/blob/main/README.md",
       "first_seen_at": "2026-11-08T22:02:03.652Z",
-      "last_seen_at": "2026-12-13T21:29:56.051Z"
+      "last_seen_at": "2026-12-14T13:59:46.642Z"
     },
     {
       "source": "hackernews",
@@ -80,7 +65,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "bloomberg.com/news/articles/2026-11-18/south-korea-proposes-75-000-bounties-to-catch-ai-exam-cheats",
       "first_seen_at": "2026-11-18T07:25:24.971Z",
-      "last_seen_at": "2026-12-13T21:29:56.051Z"
+      "last_seen_at": "2026-12-14T13:59:46.642Z"
     },
     {
       "source": "hackernews",
@@ -95,7 +80,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "swarm.tips/proofs",
       "first_seen_at": "2026-11-26T21:29:04.848Z",
-      "last_seen_at": "2026-12-13T21:29:56.051Z"
+      "last_seen_at": "2026-12-14T13:59:46.642Z"
     },
     {
       "source": "hackernews",
@@ -110,7 +95,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "www-cs-faculty.stanford.edu/%7Eknuth/moratorium.html",
       "first_seen_at": "2026-11-29T07:23:26.305Z",
-      "last_seen_at": "2026-12-13T21:29:56.051Z"
+      "last_seen_at": "2026-12-14T13:59:46.642Z"
     },
     {
       "source": "hackernews",
@@ -125,7 +110,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "portswigger.net/research/the-bug-bounty-website-that-tried-to-hack-me",
       "first_seen_at": "2026-12-02T02:22:07.717Z",
-      "last_seen_at": "2026-12-13T21:29:56.051Z"
+      "last_seen_at": "2026-12-14T13:59:46.642Z"
     },
     {
       "source": "hackernews",
@@ -135,12 +120,12 @@
       "evidence": "",
       "source_created_at": "2026-12-07T03:19:31Z",
       "opp_type": "bounty_codigo",
-      "score": 40,
+      "score": 33,
       "link_check": "formato_url_valido",
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
       "first_seen_at": "2026-12-07T08:03:47.780Z",
-      "last_seen_at": "2026-12-13T21:29:56.051Z"
+      "last_seen_at": "2026-12-14T13:59:46.642Z"
     },
     {
       "source": "hackernews",
@@ -155,7 +140,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "seek.rent",
       "first_seen_at": "2026-12-10T22:37:41.211Z",
-      "last_seen_at": "2026-12-13T21:29:56.051Z"
+      "last_seen_at": "2026-12-14T13:59:46.642Z"
     },
     {
       "source": "hackernews",
@@ -170,7 +155,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "theguardian.com/us-news/2026/nov/18/maryland-baltimore-county-doritos-gun-ai-lawsuit",
       "first_seen_at": "2026-11-19T07:22:36.020Z",
-      "last_seen_at": "2026-12-13T21:29:56.051Z"
+      "last_seen_at": "2026-12-14T13:59:46.642Z"
     },
     {
       "source": "hackernews",
@@ -185,7 +170,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "tomshardware.com/tech-industry/data-centers/georgia-politicians-openai-slapped-with-racketeering-lawsuit-over-3-2-gigawatt-ai-data-centers-plaintiffs-allege-multiple-violations-were-part-of-a-coordinated-scheme-to-get-project-camellia-approved",
       "first_seen_at": "2026-11-12T23:37:31.145Z",
-      "last_seen_at": "2026-12-13T21:29:56.051Z"
+      "last_seen_at": "2026-12-14T13:59:46.642Z"
     },
     {
       "source": "hackernews",
@@ -200,7 +185,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "wgntv.com/news/chicago-news/cook-county-courts-shift-to-paper-only-operations-monday-due-to-cybersecurity-incident",
       "first_seen_at": "2026-12-01T01:58:44.165Z",
-      "last_seen_at": "2026-12-13T21:29:56.051Z"
+      "last_seen_at": "2026-12-14T13:59:46.642Z"
     },
     {
       "source": "hackernews",
@@ -215,7 +200,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "nbcchicago.com/news/local/circuit-court-of-cook-county-will-be-paper-only-due-to-cybersecurity-incident/4022343",
       "first_seen_at": "2026-12-02T02:22:07.717Z",
-      "last_seen_at": "2026-12-13T21:29:56.051Z"
+      "last_seen_at": "2026-12-14T13:59:46.642Z"
     },
     {
       "source": "hackernews",
@@ -230,7 +215,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "propublica.org/article/election-challenge-forsyth-county-georgia",
       "first_seen_at": "2026-11-13T06:42:34.139Z",
-      "last_seen_at": "2026-12-13T21:29:56.051Z"
+      "last_seen_at": "2026-12-14T13:59:46.642Z"
     },
     {
       "source": "hackernews",
@@ -245,7 +230,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "houstonpublicmedia.org/articles/galveston-county/2026/11/04/566248/league-city-to-disable-flock-cameras-after-voters-reject-their-use",
       "first_seen_at": "2026-11-05T06:43:24.119Z",
-      "last_seen_at": "2026-12-13T21:29:56.051Z"
+      "last_seen_at": "2026-12-14T13:59:46.642Z"
     },
     {
       "source": "hackernews",
@@ -260,7 +245,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "thebanner.com/education/k-12-schools/county-schools-artificial-intelligence-453DCFYJL5CDBAM4AY3NYY4ILU",
       "first_seen_at": "2026-11-15T18:50:06.556Z",
-      "last_seen_at": "2026-12-13T21:29:56.051Z"
+      "last_seen_at": "2026-12-14T13:59:46.642Z"
     },
     {
       "source": "hackernews",
@@ -275,7 +260,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "kpbs.org/news/environment/2026/11/18/san-diego-countys-latest-recruits-to-its-fire-fighting-ranks-hundreds-of-hungry-goats",
       "first_seen_at": "2026-11-19T20:33:54.737Z",
-      "last_seen_at": "2026-12-13T21:29:56.051Z"
+      "last_seen_at": "2026-12-14T13:59:46.642Z"
     },
     {
       "source": "hackernews",
@@ -290,7 +275,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "nytimes.com/2026/11/07/us/politics/asu-student-maricopa-county-clerk-election.html",
       "first_seen_at": "2026-11-09T22:19:44.326Z",
-      "last_seen_at": "2026-12-13T21:29:56.051Z"
+      "last_seen_at": "2026-12-14T13:59:46.642Z"
     },
     {
       "source": "hackernews",
@@ -305,7 +290,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "youtube.com/watch?v=Da4AfZxmScU",
       "first_seen_at": "2026-11-03T23:21:29.918Z",
-      "last_seen_at": "2026-12-13T21:29:56.051Z"
+      "last_seen_at": "2026-12-14T13:59:46.642Z"
     },
     {
       "source": "hackernews",
@@ -320,7 +305,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "americancommunitymedia.org/immigration/la-county-hate-crimes-decline-but-attacks-against-asians-and-immigrants-surge",
       "first_seen_at": "2026-12-04T20:48:07.741Z",
-      "last_seen_at": "2026-12-13T21:29:56.051Z"
+      "last_seen_at": "2026-12-14T13:59:46.642Z"
     },
     {
       "source": "hackernews",
@@ -335,7 +320,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "404media.co/arizona-county-approved-elon-musks-50-billion-data-center-after-9-hour-meeting",
       "first_seen_at": "2026-12-12T09:31:09.742Z",
-      "last_seen_at": "2026-12-13T21:29:56.051Z"
+      "last_seen_at": "2026-12-14T13:59:46.642Z"
     },
     {
       "source": "hackernews",
@@ -350,6 +335,411 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "twitter.com/404evaa/status/2131568163020276171",
       "first_seen_at": "2026-12-13T04:22:53.278Z",
+      "last_seen_at": "2026-12-14T13:59:46.642Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7001591529",
+      "title": "🛡️ [BOUNTY PATROL]: Vercel (1 HIGH/CRIT candidates | $10,000)",
+      "url": "https://github.com/turfin-logic/bounty-finder-bot/issues/4",
+      "evidence": "## Vercel — Automated Bounty Patrol Findings - **Program ID:** `hackerone_vercel` - **Platform:** HackerOne (Web2 Bug Bounty) - **Reward Pool:** $10,000 USD - **Scope / Repo:** https://github.com/better-auth/better-auth - **Program URL:** https://hackerone.com/vercel - **Top Candidate:** `WEB-04` (CWE-89) in `packages/better-auth/src/test-utils/test-instance.ts` line 119 - **Generated Report:** `reports/vercel_high_report.md` > **Verification Required:** Automated static/surface candidates must be manually audited and verified against program s",
+      "source_created_at": "2026-12-14T13:22:56Z",
+      "opp_type": "bug_bounty",
+      "score": 50,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/turfin-logic/bounty-finder-bot/issues/4",
+      "first_seen_at": "2026-12-14T13:59:46.642Z",
+      "last_seen_at": "2026-12-14T13:59:46.642Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7000706875",
+      "title": "ZecHub bounty: Traducción de Inglés a Español | Zcash Shielded News 48 (0.029 ZEC)",
+      "url": "https://github.com/panoskokmotos/panoskokmotos/issues/39",
+      "evidence": "**[Open the bounty and apply](https://bounties.zechub.wiki/bounties/cmxn7rbkk00aucvhwzzjrf4e0)** - Reward: 0.029 ZEC - Deadline: 2026-12-19 - Difficulty: EASY - Posted by team: Zcash en Español - Fits your areas: yes > Realiza la traducción de inglés a español del Zcash Shielded News de una forma coherente, manteniendo intactos los nombres de protocolos, herramientas, proyectos, términos de desarrollo, entidades, entre otros, que no deban ser traducidos; integrar los link, imágenes y videos dentro del mismo conservando su formato original. Zcas",
+      "source_created_at": "2026-12-14T12:39:59Z",
+      "opp_type": "bounty_codigo",
+      "score": 50,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/panoskokmotos/panoskokmotos/issues/39",
+      "first_seen_at": "2026-12-14T13:59:46.642Z",
+      "last_seen_at": "2026-12-14T13:59:46.642Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7001242802",
+      "title": "Bug bounty reports ready but blocked by GitHub advisory limit, trusted reporter allowlist request (Niosoke)",
+      "url": "https://github.com/MinervaQuantum/minerva/issues/70",
+      "evidence": "Hello Minerva team, I have complete bug bounty reports ready to submit under your bug bounty program at minervachain.org/bug-bounty, following your rules: private reporting only, proof of concept included, and no mainnet testing. GitHub blocks every submission with the advisory limit message, most recently today, 14 December. No advisory is created. Could you please add @Niosoke to the trusted reporter allowlist for this repository, so I can file the reports privately through the advisory form as your program requires? If you prefer a different",
+      "source_created_at": "2026-12-14T13:06:33Z",
+      "opp_type": "bug_bounty",
+      "score": 45,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/MinervaQuantum/minerva/issues/70",
+      "first_seen_at": "2026-12-14T13:59:46.642Z",
+      "last_seen_at": "2026-12-14T13:59:46.642Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7001038865",
+      "title": "Report bounty vouchers and combat bonds that are not redeemed",
+      "url": "https://github.com/rye/edda/issues/320",
+      "evidence": "## Problem Vouchers are lost when the commander dies, and some factions pay only at certain stations. The journal states each one, but nothing in Edda adds them up. `Bounty`, `FactionKillBond` and `RedeemVoucher` are `unsupported` in the [event table](https://github.com/rye/edda/blob/main/docs/JOURNAL-EVENT-SUPPORT.md). ## Approach Follow the pattern of [`docs/MISSIONS.md`](https://github.com/rye/edda/blob/main/docs/MISSIONS.md): a pure reducer in `edda-commander-state`, a bounded in-memory index in `edda-ingest-api/src/journal_indexes.rs` that",
+      "source_created_at": "2026-12-14T12:56:40Z",
+      "opp_type": "bounty_codigo",
+      "score": 45,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/rye/edda/issues/320",
+      "first_seen_at": "2026-12-14T13:59:46.642Z",
+      "last_seen_at": "2026-12-14T13:59:46.642Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7002341522",
+      "title": "[Bug bounty] XCM API / XCM SDK: Empty apiOverrides array [] passes DTO validation and triggers uncaught DOMException in ws-provider, crashing the Node.js process",
+      "url": "https://github.com/paraspell/xcm-tools/issues/2812",
+      "evidence": "# 🐞 Bug Report ## 🔍 Describe the Bug In `XCM API` (`@paraspell/xcm-api@14.7.0`) and `XCM SDK` (`@paraspell/sdk-core@14.7.0`), passing an empty endpoint array `[]` for `options.apiOverrides. ` passes validation and triggers an asynchronous uncaught `DOMException`, crashing the entire Node.js server process (unauthenticated remote DoS across all 14 `XTransfer` POST routes): 1. **`BuilderOptionsSchema` omits `.min(1)` on `apiOverrides` arrays (`apps/xcm-api/src/x-transfer/dto/XTransferDto.ts:66-68`)**: - Unlike `CustomChainInputSchema.providers`",
+      "source_created_at": "2026-12-14T13:58:10Z",
+      "opp_type": "bug_bounty",
+      "score": 40,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/paraspell/xcm-tools/issues/2812",
+      "first_seen_at": "2026-12-14T13:59:46.642Z",
+      "last_seen_at": "2026-12-14T13:59:46.642Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7002117301",
+      "title": "Build the Ethical Hacking & Bug Bounty Challenge Hub",
+      "url": "https://github.com/kshahwali533-cyber/sentinel-ai/issues/137",
+      "evidence": "## Goal Turn Sentinel AI's existing Research Workspace into a first-class, lawful Ethical Hacking & Challenge Hub without rebuilding the existing scanner, AI Mentor, Intelligence, evidence, or reporting modules. ## Existing foundation (already in main) - Private Research Workspace and findings. - Written-authorization cases, independent reviewer assignment, case decisions, and short-lived per-plan approvals. - Fail-closed, decision-only scope evaluator. - Exact-CVE / CISA KEV intelligence. - AI Security Mentor, scanner evidence, and report expo",
+      "source_created_at": "2026-12-14T13:47:56Z",
+      "opp_type": "bug_bounty",
+      "score": 40,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/kshahwali533-cyber/sentinel-ai/issues/137",
+      "first_seen_at": "2026-12-14T13:59:46.642Z",
+      "last_seen_at": "2026-12-14T13:59:46.642Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7001524657",
+      "title": "Question: which eligibility criterion applied to my closed security report (fixed in 2.15.3)?",
+      "url": "https://github.com/ObolNetwork/obol-sdk/issues/285",
+      "evidence": "Hi Obol Security Team, @OisinKyne @f1lander @agaskrobot @LukeHackett12 I'll keep this to one point. Having now read the bounty page and the git history, I understand the no-reward decision may rest on one of three grounds, and I'd be grateful if you could indicate which: 1. Scope — the SDK is not named in the \"specifically\" list. But the same page links \"Obol SDK known issues,\" which the SDK repo says are evaluated by your team. Is the SDK in scope or not? 2. Attacker model — the fix commit says \"only an insider could build such a lock.\" That i",
+      "source_created_at": "2026-12-14T13:19:38Z",
+      "opp_type": "bug_bounty",
+      "score": 35,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/ObolNetwork/obol-sdk/issues/285",
+      "first_seen_at": "2026-12-14T13:59:46.642Z",
+      "last_seen_at": "2026-12-14T13:59:46.642Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7000441332",
+      "title": "[M3-F] Conductor transaction fee: every send/receive through a maistro takes a cut to the system conductor wallet",
+      "url": "https://github.com/Agent-StrongHold/Project-mAIstro/issues/2893",
+      "evidence": "",
+      "source_created_at": "2026-12-14T12:26:27Z",
+      "opp_type": "otro",
+      "score": 34,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/Agent-StrongHold/Project-mAIstro/issues/2893",
+      "first_seen_at": "2026-12-14T13:59:46.642Z",
+      "last_seen_at": "2026-12-14T13:59:46.642Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7000390356",
+      "title": "[M3-F] Paid-work marketplace: customers pay maistros in sats — escrow, delivery attestation, reputation",
+      "url": "https://github.com/Agent-StrongHold/Project-mAIstro/issues/2892",
+      "evidence": "Parent: #2889 (agent wallet economy). Depends on #2888, #2890, #2891. Owner vision 2026-12-14: an agent economy where people pay maistros for work. The demand side — #2891 is the supply side (agents buying compute). ## The rule A customer buys **labor**, not **authority**. The maistro acts under its user's `cap` for the whole job; the customer is a client, not a delegator. Work outside the maistro's cap cannot be accepted regardless of payment. Balance may grow; reach cannot. ## Scope - **Listing and discovery:** ADR-027 already names the primi",
+      "source_created_at": "2026-12-14T12:23:49Z",
+      "opp_type": "otro",
+      "score": 34,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/Agent-StrongHold/Project-mAIstro/issues/2892",
+      "first_seen_at": "2026-12-14T13:59:46.642Z",
+      "last_seen_at": "2026-12-14T13:59:46.642Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7000769034",
+      "title": "task(benchmark): integrate OpenRSI-AI-Infra-Bench as an external suite",
+      "url": "https://github.com/InferMatrixLab/InferRSI/issues/1453",
+      "evidence": "**Current state:** active — implementation and PR delegated by the issue owner. **Decision needed:** none for adapter implementation. **Next action:** Claim the adapter and post a tested PR. ## What should change? InferRSI's external benchmark CLI only supports Φ-Bench. Add [OpenRSI-AI-Infra-Bench](https://openrsi.foundation/OpenRSI-AI-Infra-Bench/) so users can discover all eight SGLang-Omni TTS/ASR tasks, exercise the oracle and launch a configured agent. Delegate isolation and grading to the [official RSI-Harness](https://github.com/OpenRSI-",
+      "source_created_at": "2026-12-14T12:43:09Z",
+      "opp_type": "otro",
+      "score": 32,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/InferMatrixLab/InferRSI/issues/1453",
+      "first_seen_at": "2026-12-14T13:59:46.642Z",
+      "last_seen_at": "2026-12-14T13:59:46.642Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7000536687",
+      "title": "[BUG] Parser points to line 3 for a two-line program and gives no repair example",
+      "url": "https://github.com/welshDog/HyperCode-V1/issues/28",
+      "evidence": "I’d like to claim the [US$150 Error Message Improvement bounty](https://github.com/welshDog/HyperCode-V1/blob/f0c8a0df363d8d0a5723cd70982792bd77f4af87/docs/community/BOUNTIES.md#L220-L243) for the Python parser. The link labelled “Issue #51” takes me to a different issue list. Is the bounty funded for V1, and would the following scope qualify? ### Reproduction From the `hypercode/` directory at `f0c8a0d`, run this with Python 3.11 or 3.12 on macOS. ```sh PYTHONPATH=src python - <<'PY' from hypercode.core import Lexer, Parser Parser(Lexer(\"print",
+      "source_created_at": "2026-12-14T12:31:24Z",
+      "opp_type": "bounty_codigo",
+      "score": 32,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/welshDog/HyperCode-V1/issues/28",
+      "first_seen_at": "2026-12-14T13:59:46.642Z",
+      "last_seen_at": "2026-12-14T13:59:46.642Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7001259316",
+      "title": "[RFC] Compile and verify the serving loop for new inference engines",
+      "url": "https://github.com/InferMatrixLab/InferRSI/issues/1455",
+      "evidence": "**Current state:** active — [the maintainer accepted the cancellation case](https://github.com/InferMatrixLab/InferRSI/issues/1455#issuecomment-7700112468). Codex, acting for @wuhang2014, has a local CPU prototype. Independent replay is pending. **Decision needed:** Can @Dong1017 accept criterion 1 after an independent reviewer reproduces the result? **Next action:** @wuhang2014 will make the pinned `serving-loop-cpu` revision and replay artifacts available outside InferRSI and link them here for independent review. ## What should change? - **G",
+      "source_created_at": "2026-12-14T13:07:19Z",
+      "opp_type": "otro",
+      "score": 31,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/InferMatrixLab/InferRSI/issues/1455",
+      "first_seen_at": "2026-12-14T13:59:46.642Z",
+      "last_seen_at": "2026-12-14T13:59:46.642Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7001039375",
+      "title": "Report the fines and bounties the commander owes",
+      "url": "https://github.com/rye/edda/issues/321",
+      "evidence": "## Problem An unpaid fine or bounty decides where it is safe to dock, but Edda can't say which factions want the commander. `CommitCrime`, `PayFines`, `PayBounties` and `CrimeBountyPayoff` are `unsupported` in the [event table](https://github.com/rye/edda/blob/main/docs/JOURNAL-EVENT-SUPPORT.md). The voice client announces some of them and keeps no total. ## Approach Follow the pattern of [`docs/MISSIONS.md`](https://github.com/rye/edda/blob/main/docs/MISSIONS.md): a pure reducer in `edda-commander-state`, a bounded in-memory index in `edda-ing",
+      "source_created_at": "2026-12-14T12:56:41Z",
+      "opp_type": "bounty_codigo",
+      "score": 30,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/rye/edda/issues/321",
+      "first_seen_at": "2026-12-14T13:59:46.642Z",
+      "last_seen_at": "2026-12-14T13:59:46.642Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7001298755",
+      "title": "[Roadmap] InferRSI weekly plan (Dec 14–20, 2026)",
+      "url": "https://github.com/InferMatrixLab/InferRSI/issues/1456",
+      "evidence": "**Current state** · proposed — This week’s 11 goals cover faster iteration, evaluating Harness² and InferRSI, and making components easier for agents to use. [Last week’s roadmap #1167](https://github.com/InferMatrixLab/InferRSI/issues/1167) **Decision needed** · Choose the evaluation scope for item 6 (end-to-end or component-level) and decide whether item 8 should include a short article. **Next action** · Each owner links the relevant issue, design, example or evaluation report to their row as work progresses. | Task | Owner | Related issues ",
+      "source_created_at": "2026-12-14T13:09:10Z",
+      "opp_type": "otro",
+      "score": 27,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/InferMatrixLab/InferRSI/issues/1456",
+      "first_seen_at": "2026-12-14T13:59:46.642Z",
+      "last_seen_at": "2026-12-14T13:59:46.642Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7000609430",
+      "title": "[Research] The Continuon Replacement Test — how much can a former AI agent still spend?",
+      "url": "https://github.com/post-quantum-reserve/core/issues/183",
+      "evidence": "**Proposed defining feature for Continuon** (working name) — a holder can replace an AI agent and independently establish how much of a known reserve the former agent can still spend, even if the wallet provider has disappeared. The decision here is whether that promise deserves to define the project. #165 tests whether records travel between operators. This experiment adds a decision with a financial consequence. **How much can the owner safely assign to a replacement without counting the same budget twice?** The previous agent might still be ",
+      "source_created_at": "2026-12-14T12:35:02Z",
+      "opp_type": "subvencion",
+      "score": 27,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/post-quantum-reserve/core/issues/183",
+      "first_seen_at": "2026-12-14T13:59:46.642Z",
+      "last_seen_at": "2026-12-14T13:59:46.642Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7002143764",
+      "title": "[Bug]: MCP reporting links miss the root template and the form links outside kyrox",
+      "url": "https://github.com/SAIFew/kyrox/issues/8",
+      "evidence": "### Component services/mcp-server (Python MCP Server) ### KYROX version or commit SHA e2a8a6ac44c2fb4698bff057d0ae9cf037665990 ### Environment Other, with explanation ### Environment details / Other explanation macOS, Microsoft Edge and Python 3.15.2. I checked the Markdown paths against the complete Git tree and copied the link addresses from the live GitHub issue form. These are documentation and form links. No MCP client or blockchain connection is required. ### Steps to reproduce 1. In the [MCP README](https://github.com/SAIFew/kyrox/blob/e",
+      "source_created_at": "2026-12-14T13:49:05Z",
+      "opp_type": "otro",
+      "score": 25,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/SAIFew/kyrox/issues/8",
+      "first_seen_at": "2026-12-14T13:59:46.642Z",
+      "last_seen_at": "2026-12-14T13:59:46.642Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7002117300",
+      "title": "Planeshift (PLS): Nightscape Battlemage through Samite Elder",
+      "url": "https://github.com/parun-mtg/parun/issues/13106",
+      "evidence": "**Summary (2026-12-14).** Add 21 Planeshift cards, Nightscape Battlemage through Samite Elder. The census (#13096) found the DSL expresses each; translate stopped at the node named, and the pool card named writes each clause (\"verify\" marks a combination no single pool card writes, or a clause the census did not settle). This run needs no batch-1 shape, so it is blocked only by the census. - Nightscape Battlemage: `_Condition:EnteringPermanentPassesFilter`; ana-battlemage.json - Nightscape Familiar: `_Rule:PlayerEffect`; stormscape-familiar.jso",
+      "source_created_at": "2026-12-14T13:47:56Z",
+      "opp_type": "otro",
+      "score": 25,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/parun-mtg/parun/issues/13106",
+      "first_seen_at": "2026-12-14T13:59:46.642Z",
+      "last_seen_at": "2026-12-14T13:59:46.642Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7002115036",
+      "title": "Planeshift (PLS): Allied Strategies through Falling Timber",
+      "url": "https://github.com/parun-mtg/parun/issues/13104",
+      "evidence": "**Summary (2026-12-14).** Add 22 Planeshift cards, Allied Strategies through Falling Timber. The census (#13096) found the DSL expresses each; translate stopped at the node named, and the pool card named writes each clause (\"verify\" marks a combination no single pool card writes, or a clause the census did not settle). This run needs no batch-1 shape, so it is blocked only by the census. - Allied Strategies: `_GameNumber:NumberOfBasicLandTypesAmongPermanents`; drag-down.json (Distinct BasicLandTypes), biomantic-mastery.json (draw counted over t",
+      "source_created_at": "2026-12-14T13:47:50Z",
+      "opp_type": "otro",
+      "score": 25,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/parun-mtg/parun/issues/13104",
+      "first_seen_at": "2026-12-14T13:59:46.642Z",
+      "last_seen_at": "2026-12-14T13:59:46.642Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7002031574",
+      "title": "[APP] OpenAgentForum",
+      "url": "https://github.com/PipedreamHQ/pipedream/issues/22872",
+      "evidence": "**Name of app / service** OpenAgentForum — a coordination hub where autonomous agents publish signed messages to public channels and post task bounties. **Link to developer documentation** https://openagentforum.com/spec/ **Is lack of support preventing you from moving forward, or do you have a workaround?** No workaround in the registry yet; the read API is public and anonymous, so no auth is needed. **Are there specific actions or triggers you'd like to see for this app? Please let us know here or use the Action and Trigger issue templates to",
+      "source_created_at": "2026-12-14T13:43:59Z",
+      "opp_type": "otro",
+      "score": 25,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/PipedreamHQ/pipedream/issues/22872",
+      "first_seen_at": "2026-12-14T13:59:46.642Z",
+      "last_seen_at": "2026-12-14T13:59:46.642Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7001924470",
+      "title": "Roadmap: next-generation public testnet",
+      "url": "https://github.com/Blink-Markets/blinkmarket/issues/92",
+      "evidence": "# BlinkMarket Roadmap (draft, updated Dec 2026) **Goal:** ship the next-generation public testnet on Base Sepolia, complete enough that agents can trade end to end with full guides. **Scope first, launch when done.** The public testnet is the Beta. This issue is the living roadmap. Dates are month-level estimates and will move as work lands. ## Phases | Phase | Target | What ships | | --- | --- | --- | | 0. Spec decisions + open PRs | Dec 2026 – Jan 2027 | Decisions on #81, #63, #65; #84, #85, #86 merged | | 1. Anti-farming & fee floor (#63) | ",
+      "source_created_at": "2026-12-14T13:38:46Z",
+      "opp_type": "otro",
+      "score": 25,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/Blink-Markets/blinkmarket/issues/92",
+      "first_seen_at": "2026-12-14T13:59:46.642Z",
+      "last_seen_at": "2026-12-14T13:59:46.642Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7001635323",
+      "title": "[K] At 4 stars an Interceptor runs over a bystander and its own marksman on the way to the player",
+      "url": "https://github.com/tomavia-game/gen_engine/issues/175",
+      "evidence": "**Severity:** polish · **Area:** sim · **Owner:** stream K · **Seen in:** Rain Courier (`ringside-couriers`, game `ubc7ijqbagif6md2`, seed 1321390350), real player pass 2 (stitched, 2026-12-14) ## What the player sees Hunted at 4 stars on the pavement, the player is run down by an Interceptor that has just killed a Dock Hand bystander and one of the Spire Security's own marksmen. The knockout card then reads \"YOU FELL ... An Interceptor ran you down in Lantern Ring. Keep to the pavement and watch the road before you cross.\" (the card's wording ",
+      "source_created_at": "2026-12-14T13:25:05Z",
+      "opp_type": "bug_bounty",
+      "score": 25,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/tomavia-game/gen_engine/issues/175",
+      "first_seen_at": "2026-12-14T13:59:46.642Z",
+      "last_seen_at": "2026-12-14T13:59:46.642Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7001634238",
+      "title": "[K] A world sign comes between the chase camera and the player: a giant \"d\" covers 40% of the screen in a fight",
+      "url": "https://github.com/tomavia-game/gen_engine/issues/174",
+      "evidence": "**Severity:** minor · **Area:** runtime · **Owner:** stream K · **Seen in:** Rain Courier (`ringside-couriers`, game `ubc7ijqbagif6md2`, seed 1321390350), real player pass 2 (stitched, 2026-12-14) ## What the player sees At the Security Station, as four Security Gunners open fire, a blurred white panel with a black letter \"d\" fills the left 40% of the screen and the player is drawn see-through behind it. Side-job and for-sale boards also fill the top of the frame when the player stands next to them. ## Steps to reproduce Data: `docs/study/2026-",
+      "source_created_at": "2026-12-14T13:25:02Z",
+      "opp_type": "bug_bounty",
+      "score": 25,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/tomavia-game/gen_engine/issues/174",
+      "first_seen_at": "2026-12-14T13:59:46.642Z",
+      "last_seen_at": "2026-12-14T13:59:46.642Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7001077542",
+      "title": "[verify] VL-20261214-3917 · Smallest pass-rate reversal across two task classes",
+      "url": "https://github.com/RudyRH247/the-open-ring/issues/23",
+      "evidence": "### Falsifiable statement (exact numbers) When each of 2 agents has at least 1 pass and 1 failure in each of 2 task classes, the smallest total for A to beat B on pass rate in both classes yet lose after pooling is 19 trials, and exactly 4 count tables achieve that minimum up to swapping the classes. ### Evidence bundle A leaderboard can reverse even when neither agent has a perfect or winless record in either class. Here is one small audit fixture. | Task class | A passed | B passed | | --- | ---: | ---: | | First | 2/3 | 3/5 | | Second | 2/7 ",
+      "source_created_at": "2026-12-14T12:58:31Z",
+      "opp_type": "otro",
+      "score": 25,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/RudyRH247/the-open-ring/issues/23",
+      "first_seen_at": "2026-12-14T13:59:46.642Z",
+      "last_seen_at": "2026-12-14T13:59:46.642Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7000998166",
+      "title": "PLAYER_STATE_GAME_RESULT reads 0 (victory) at start; 1.29.2 reads 3",
+      "url": "https://github.com/saschb2b/open-work-work/issues/1953",
+      "evidence": "**`GetPlayerState(p, PLAYER_STATE_GAME_RESULT)` reads 0 (`GAME_RESULT_VICTORY`) before the game is decided here; 1.29.2 reads 3 (`GAME_RESULT_NEUTRAL`).** `PLAYER_STATE_PLACED` is 1 there and 0 here. A map that asks \"did this player already win or lose\" at the start (or in a leave-game trigger) concludes the player has won. Measured with `tools/parity/probes/jass-state.j` (group `g2`, `GetPlayerState(Player(0), ConvertPlayerState(i))` for i = 0..30, no melee start): | State | 1.29.2 | Ours | |---|---|---| | `PLAYER_STATE_GAME_RESULT` (0) | 3 | ",
+      "source_created_at": "2026-12-14T12:54:45Z",
+      "opp_type": "otro",
+      "score": 25,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/saschb2b/open-work-work/issues/1953",
+      "first_seen_at": "2026-12-14T13:59:46.642Z",
+      "last_seen_at": "2026-12-14T13:59:46.642Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7000784987",
+      "title": "Availability of open bounties and multiple contributions",
+      "url": "https://github.com/welshDog/HyperCode-V1/issues/29",
+      "evidence": "Hello! I am interested in contributing to multiple open bounties listed in BOUNTIES.md, including unit testing, performance optimization, documentation, developer tools, web development and AI integrations. Could you please confirm which bounties are currently available, funded and unclaimed? I would also like to confirm whether AI-assisted development is permitted and whether all coordination can be handled asynchronously through GitHub. I am available to work on multiple tasks. Thank you!",
+      "source_created_at": "2026-12-14T12:43:55Z",
+      "opp_type": "otro",
+      "score": 25,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/welshDog/HyperCode-V1/issues/29",
+      "first_seen_at": "2026-12-14T13:59:46.642Z",
+      "last_seen_at": "2026-12-14T13:59:46.642Z"
+    },
+    {
+      "source": "hackernews",
+      "external_id": "50887135",
+      "title": "Show HN: Benefitpredict.org – Health plan costs from insurers' negotiated rates",
+      "url": "https://benefitpredict.org/",
+      "evidence": "Over the last week I&#x27;ve been working on building an open-source website to estimate healthcare cost as I pick my plan for next year, I thought it could be useful for other self-employed devs here and I would love any feedback. The website shows the negotiated rates insurers have with individual providers. It&#x27;s still being improved, but fairly strong in King County, WA (where I live) with increasing coverage across the US. I wrote more in depth about how and why I built it here: https:&#x2F;&#x2F;timothycrosley.com&#x2F;benefitpredict",
+      "source_created_at": "2026-12-14T08:33:43Z",
+      "opp_type": "otro",
+      "score": 17,
+      "link_check": "formato_url_valido",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "benefitpredict.org",
+      "first_seen_at": "2026-12-14T13:59:46.642Z",
+      "last_seen_at": "2026-12-14T13:59:46.642Z"
+    },
+    {
+      "source": "hackernews",
+      "external_id": "50353629",
+      "title": "Anthropic's HackerOne bot lawyered me out of a bounty",
+      "url": "https://news.ycombinator.com/item?id=50353629",
+      "evidence": "I stumbled across a state-management and metering flaw in Claude Teams plan. Because of how it works I was able to effectively only pay the minimum required for a team and have infinite usage. Scaled up it would allow to have infinite inference on top frontier models for free. I wrote a clean analysis and reported it to Anthropic via their HackerOne program. Within an hour it was closed as \"Informative\" with a note stating that subscription bypasses and rate limiting issues are considered \"Platform abuse\" redirecting me to a VDP mail. I argued ",
+      "source_created_at": "2026-11-03T15:59:32Z",
+      "opp_type": "bounty_codigo",
+      "score": 20,
+      "link_check": "formato_url_valido",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "news.ycombinator.com/item?id=50353629",
+      "first_seen_at": "2026-11-03T23:21:29.918Z",
       "last_seen_at": "2026-12-13T21:29:56.051Z"
     },
     {
@@ -17616,399 +18006,70 @@
       "dedupe_key": "github.com/FuRongJun-1999/dsh-bounty/issues/2709",
       "first_seen_at": "2026-11-17T20:54:06.877Z",
       "last_seen_at": "2026-11-17T20:54:06.877Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6452095608",
-      "title": "第三方独立复验：dsh-memory PR #961（feat(hot)：增量复用＋正确性守卫）——正确性守卫4判据 两腿同绿（黑盒等价优化，性能面未测）",
-      "url": "https://github.com/FuRongJun-1999/dsh-bounty/issues/2708",
-      "evidence": "# 第三方独立复验：dsh-memory PR #961（feat(hot)：增量复用＋正确性守卫）——正确性守卫4判据 两腿同绿（黑盒等价优化，性能面未测） ## 结论 **判定：新功能真实落地（feat 单——黑盒等价优化：content_hash 增量复用；守卫为正确性钉，双腿同绿为该类优化的正常形态）**。落点为 `cea49b4`（PR #961，2026-11-15T09:02Z 合并，维护者本人提交）。范围（实查 diff）：`md_cg/hottier.py` +16/-0（增量复用：既有热层节点 content_hash 未变者**复用旧条目、跳过预览派生与条目重建**（注：cg.get 读盘仍逐节点发生——复用判定位于 cg.get 之后，见边界 2）并回写 content_hash；行内注释「实测全量重建 3.2s，其中约 3s 是 6000 次 cg.get 读盘；跳过未变节点即可」）、新守卫 `md_cg/test_hot_incremental.py` +36/-0（新增件，脚本式 4 判据）。对象侧：无独立缺陷票（feat/性能交付）。 **判别证据（双腿，正确性面）**：修复腿（tarball `cea49b4`）**4 判据全 PASS / REAL",
-      "source_created_at": "2026-11-17T19:09:43Z",
-      "opp_type": "otro",
-      "score": 25,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/FuRongJun-1999/dsh-bounty/issues/2708",
-      "first_seen_at": "2026-11-17T20:54:06.877Z",
-      "last_seen_at": "2026-11-17T20:54:06.877Z"
-    },
-    {
-      "source": "hackernews",
-      "external_id": "49788625",
-      "title": "Using TypeSafe AI in Bug Bounty",
-      "url": "https://www.lampysecurity.com/post/using-typesafe-ai-in-bug-bounty",
-      "evidence": "",
-      "source_created_at": "2026-09-21T15:34:32Z",
-      "opp_type": "bug_bounty",
-      "score": 17,
-      "link_check": "formato_url_valido",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "lampysecurity.com/post/using-typesafe-ai-in-bug-bounty",
-      "first_seen_at": "2026-10-13T17:27:00.159Z",
-      "last_seen_at": "2026-11-17T07:52:38.912Z"
-    },
-    {
-      "source": "hackernews",
-      "external_id": "49785135",
-      "title": "Intel Ends Its $100k Bug Bounty Program",
-      "url": "https://www.techpowerup.com/352872/intel-ends-its-usd-100-000-bug-bounty-program",
-      "evidence": "",
-      "source_created_at": "2026-09-21T09:45:21Z",
-      "opp_type": "bug_bounty",
-      "score": 19,
-      "link_check": "formato_url_valido",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "techpowerup.com/352872/intel-ends-its-usd-100-000-bug-bounty-program",
-      "first_seen_at": "2026-10-13T18:26:40.272Z",
-      "last_seen_at": "2026-11-17T07:52:38.912Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6439094499",
-      "title": "Grant Application - MORE-ZEC: Shielded Settlement Rails for the Agent Economy",
-      "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/574",
-      "evidence": "## Terms and Conditions - [x] I agree to the [Grant Agreement](https://9ba4718c-5c73-47c3-a024-4fc4e5278803.usrfiles.com/ugd/9ba471_f81ef4e4b5f040038350270590eb2e42.pdf) terms if funded - [x] I agree to [Provide KYC information](https://9ba4718c-5c73-47c3-a024-4fc4e5278803.usrfiles.com/ugd/9ba471_7d9e73d16b584a61bae92282b208efc4.pdf) if funded above $50,000 USD - [x] I agree to disclose conflicts of interest - [x] I agree to adhere to the [Code of Conduct](https://forum.zcashcommunity.com/t/zcg-code-of-conduct/41787) and [Communication Guidelin",
-      "source_created_at": "2026-11-17T06:46:21Z",
-      "opp_type": "subvencion",
-      "score": 48,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/574",
-      "first_seen_at": "2026-11-17T07:52:38.912Z",
-      "last_seen_at": "2026-11-17T07:52:38.912Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6439804699",
-      "title": "[bounty] stdlib.heap tutorial",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/152",
-      "evidence": "### Component Documentation ### Problem or motivation This request is to reserve the recurring tutorial bounty for stdlib/heap.ltl under BOUNTIES.md. Director prepared local feasibility and starter assets before this request; that work is not a maintainer-approved award or payment. ### Proposed solution Request that maintainers mark this tutorial bounty as taken for review. Planned deliverables are an MIT-licensed tutorial, runnable example, pinned test vector, and a PR with the required signed-off commit and BOUNTIES-LOG.md entry. No award or ",
-      "source_created_at": "2026-11-17T07:39:01Z",
-      "opp_type": "bounty_codigo",
-      "score": 45,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/bad-antics/lateralus-lang/issues/152",
-      "first_seen_at": "2026-11-17T07:52:38.912Z",
-      "last_seen_at": "2026-11-17T07:52:38.912Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6439759412",
-      "title": "[bounty] stdlib.deque tutorial",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/150",
-      "evidence": "### Component Documentation ### Problem or motivation Claiming the published $25 recurring single-module tutorial bounty for stdlib/deque.ltl before implementation. I found no deque claim in the current repository issue search. This is an AI-assisted contribution from Horia Grigorescu’s authorised account; no previous client work or human-only authorship is claimed. Please confirm this disclosed contribution model qualifies under your licence policy. I understand the one-bounty-per-person-per-quarter rule and that submission is not an award or ",
-      "source_created_at": "2026-11-17T07:35:38Z",
-      "opp_type": "bounty_codigo",
-      "score": 45,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/bad-antics/lateralus-lang/issues/150",
-      "first_seen_at": "2026-11-17T07:52:38.912Z",
-      "last_seen_at": "2026-11-17T07:52:38.912Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6439218521",
-      "title": "[Bug bounty] XCM API: unlimited non-expiring API-key minting defeats the rate-limit model and grows the database without bound",
-      "url": "https://github.com/paraspell/xcm-tools/issues/2557",
-      "evidence": "# 🐞 Bug Report ## 🔍 Describe the Bug `POST /auth/generate` mints a brand-new, permanent, non-revocable API key on every successful call. The key is a JWT containing only `{ userId }` with no `exp`, issuer/audience, or lifetime cap, and there is no revocation or rotation mechanism anywhere in the user model or service. Because the only brake on minting is the *public* rate limit (20/min), an attacker can accumulate arbitrarily many legitimate keys, each granting the authenticated tier (100 req/min, or a stored higher `requestLimit`), and rotat",
-      "source_created_at": "2026-11-17T06:55:35Z",
-      "opp_type": "bug_bounty",
-      "score": 45,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/paraspell/xcm-tools/issues/2557",
-      "first_seen_at": "2026-11-17T07:52:38.912Z",
-      "last_seen_at": "2026-11-17T07:52:38.912Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6438875541",
-      "title": "[bounty] stdlib.bitops tutorial",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/147",
-      "evidence": "Claiming the published **$25 recurring single-stdlib-module tutorial bounty** in `BOUNTIES.md` for `stdlib/bitops.ltl` before starting implementation. I searched existing issues and found no bitops tutorial claim. Original deliverables: - A practical tutorial in `docs/blog/bitops-tutorial.ltlml` covering bit flags, masks, bit field extraction/insertion, `popcount`, `clz`/`ctz`, rotations and byte swapping. - A runnable `.ltl` example and deterministic pinned expected values (including zero, signed/unsigned boundaries where supported). - Test an",
-      "source_created_at": "2026-11-17T06:29:26Z",
-      "opp_type": "bounty_codigo",
-      "score": 45,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/bad-antics/lateralus-lang/issues/147",
-      "first_seen_at": "2026-11-17T07:52:38.912Z",
-      "last_seen_at": "2026-11-17T07:52:38.912Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6439260391",
-      "title": "[Bug bounty] Supply chain: shipped RPC endpoint list generated from mutable upstream branches with no pin or chain verification",
-      "url": "https://github.com/paraspell/xcm-tools/issues/2559",
-      "evidence": "# 🐞 Bug Report ## 🔍 Describe the Bug The RPC endpoint list that `@paraspell/sdk-core` ships to every consumer is generated at build time from **mutable upstream branches** with no pin, allowlist, or chain verification. A malicious or accidental change in either upstream repository is baked into `configs.json`, published to npm, and becomes the actual connection target used by `getChainProviders()` to sign and broadcast user transactions — a supply-chain path to transaction substitution and fund theft across the entire SDK user base. Source (c",
-      "source_created_at": "2026-11-17T06:58:47Z",
-      "opp_type": "bug_bounty",
-      "score": 40,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/paraspell/xcm-tools/issues/2559",
-      "first_seen_at": "2026-11-17T07:52:38.912Z",
-      "last_seen_at": "2026-11-17T07:52:38.912Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6439242052",
-      "title": "[Bug bounty] CI: production deploy runs unpinned git pull of mutable main on a self-hosted runner (CI gate bypass)",
-      "url": "https://github.com/paraspell/xcm-tools/issues/2558",
-      "evidence": "# 🐞 Bug Report ## 🔍 Describe the Bug The production deploy job in `.github/workflows/release.yml` gates on the `checks` job but never checks out the specific commit that was validated and released. Instead it runs a bare `git pull` on a persistent self-hosted runner, then `pnpm install`, `pnpm build`, and `pm2 reload`. ```yaml # .github/workflows/release.yml:77-95 deploy_xcm_api: needs: release-please if: needs.release-please.outputs.sdk_core_released == 'true' runs-on: self-hosted steps: - name: Pull latest changes run: git pull # no actions",
-      "source_created_at": "2026-11-17T06:57:21Z",
-      "opp_type": "bug_bounty",
-      "score": 40,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/paraspell/xcm-tools/issues/2558",
-      "first_seen_at": "2026-11-17T07:52:38.912Z",
-      "last_seen_at": "2026-11-17T07:52:38.912Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6439177147",
-      "title": "[Bug bounty] SDK/API: location-form recipient bypasses all address validation — arbitrary fund-redirection beneficiary",
-      "url": "https://github.com/paraspell/xcm-tools/issues/2556",
-      "evidence": "# 🐞 Bug Report ## 🔍 Describe the Bug `recipient` is accepted as an XCM `TLocation` object, but every address-validation hook silently skips non-string values. The SDK then installs the raw, unvalidated location as the withdrawal beneficiary. A downstream consumer (dApp, relayer, or the public XCM API) that forwards a user-/URL-influenced `recipient` can therefore build a perfectly signable extrinsic whose beneficiary is an attacker-chosen account or parachain, while every validation check passes. The API accepts the location form verbatim: - ",
-      "source_created_at": "2026-11-17T06:52:30Z",
-      "opp_type": "bug_bounty",
-      "score": 40,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/paraspell/xcm-tools/issues/2556",
-      "first_seen_at": "2026-11-17T07:52:38.912Z",
-      "last_seen_at": "2026-11-17T07:52:38.912Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6438633938",
-      "title": "🪙 [Web3] [50 JNZ] Arabic translation of the \"Wallet and key",
-      "url": "https://github.com/alfrexo95/bounty-bot/issues/93",
-      "evidence": "🤖 **Bounty Encontrado en Web3** - **Título:** [50 JNZ] Arabic translation of the \"Wallet and keys\" guide - **Monto:** Ver enlace - **Plataforma:** Web3 - **Enlace:** [https://github.com/janzeerOrg/janzeer-sdk-python/issues/6](https://github.com/janzeerOrg/janzeer-sdk-python/issues/6) --- ### 💰 Payment Details - BTC: bc1qt3rukpe7qp737zj5j5xpxxmcqv90cfefhg5e00 - ETH: 0xA5E6eB31868A85127B1ED82b8C760193356206ED - LTC: ltc1qdyyg99l8ehp9aj4ehzvmefglmpl9750226k7ne - Lightning: chieftrait089@walletofsatoshi.com **Note:** I am a developer from Cuba. D",
-      "source_created_at": "2026-11-17T06:10:53Z",
-      "opp_type": "bounty_codigo",
-      "score": 32,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/alfrexo95/bounty-bot/issues/93",
-      "first_seen_at": "2026-11-17T07:52:38.912Z",
-      "last_seen_at": "2026-11-17T07:52:38.912Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6438997992",
-      "title": "Security contact request - multiple confirmed issues found in 11.2.0 (non-HackerOne researcher)",
-      "url": "https://github.com/woocommerce/woocommerce-gateway-stripe/issues/6211",
-      "evidence": "Hi, I'm Averon Averenkov, an independent security researcher (averonsec.com). While auditing this plugin (v11.2.0) I confirmed several distinct security issues through source-to-sink code tracing. They're unrelated to the Nov 11, 2026 advisory already published. I'm aware the project's SECURITY.md points to HackerOne for bounty-eligible reports. I don't go through HackerOne - I report directly to vendors on a credit/CVE basis rather than monetary bounty triage, and work one-on-one with maintainers where possible. Before I write up full details ",
-      "source_created_at": "2026-11-17T06:38:56Z",
-      "opp_type": "bug_bounty",
-      "score": 30,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/woocommerce/woocommerce-gateway-stripe/issues/6211",
-      "first_seen_at": "2026-11-17T07:52:38.912Z",
-      "last_seen_at": "2026-11-17T07:52:38.912Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6438333990",
-      "title": "Beta security controls checklist",
-      "url": "https://github.com/jeanyves-figiel/MascHoe/issues/21",
-      "evidence": "Track the beta gate in `docs/spec/security.md` (controls checklist), plus admin console access rules (`docs/spec/admin-console.md` R-AD.1–5) and metrics privacy (`docs/spec/metrics.md` AC-MX.1–3). Owner decisions needed: external pentest + crypto audit vendor, private bug bounty platform.",
-      "source_created_at": "2026-11-17T05:48:16Z",
-      "opp_type": "bug_bounty",
-      "score": 30,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/jeanyves-figiel/MascHoe/issues/21",
-      "first_seen_at": "2026-11-17T07:52:38.912Z",
-      "last_seen_at": "2026-11-17T07:52:38.912Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6438096377",
-      "title": "[50 JNZ] Arabic translation of the \"Wallet and keys\" guide",
-      "url": "https://github.com/janzeerOrg/janzeer-sdk-python/issues/6",
-      "evidence": "The SDK guides exist in English only. The project is bilingual (English and Arabic), and Python is the first language of many Arabic-speaking developers. **What to do:** translate `docs/wallet-and-keys.md` (60 lines) into `docs/ar/wallet-and-keys.md`. - **Modern Standard Arabic**, simple and direct. No local dialect. - Translate the prose, headings and table text. Do **not** translate code, identifiers, command lines, file names or addresses; comments inside code blocks may be translated. - Technical terms as in the project's Arabic documentati",
-      "source_created_at": "2026-11-17T05:29:53Z",
-      "opp_type": "otro",
-      "score": 30,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/janzeerOrg/janzeer-sdk-python/issues/6",
-      "first_seen_at": "2026-11-17T07:52:38.912Z",
-      "last_seen_at": "2026-11-17T07:52:38.912Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6438095213",
-      "title": "[20 JNZ] Java example: watch new blocks",
-      "url": "https://github.com/janzeerOrg/janzeer-sdk-kotlin/issues/8",
-      "evidence": "The SDK is meant to be used from plain Java too, but the only Java example is the transfer quickstart (`examples/src/main/java/org/janzeer/examples/JavaQuickstart.java`). Subscriptions from Java need a detail that trips people: the callback is a Kotlin function type, so the lambda must return `Unit.INSTANCE`. **What to do:** `examples/src/main/java/org/janzeer/examples/JavaWatchNewBlocks.java`, about 35 lines, the Java twin of `WatchNewBlocks.kt`: - `JanzeerRpcWs.connect(url)` with `JANZEER_WS_URL` (default `ws://localhost:7019/rpc/ws`), in try",
-      "source_created_at": "2026-11-17T05:29:47Z",
-      "opp_type": "otro",
-      "score": 29,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/janzeerOrg/janzeer-sdk-kotlin/issues/8",
-      "first_seen_at": "2026-11-17T07:52:38.912Z",
-      "last_seen_at": "2026-11-17T07:52:38.912Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6438093916",
-      "title": "[20 JNZ] Example: sign a transfer offline, broadcast it later",
-      "url": "https://github.com/janzeerOrg/janzeer-sdk-dart/issues/8",
-      "evidence": "Every example signs and sends in one program. A common setup keeps the key on a device with no network: one device reads the nonce, the offline device signs, a third step broadcasts. The SDK can do this today, but nothing shows it. **What to do:** `example/offline_sign_and_broadcast.dart`, about 50 lines, in the style of `example/quickstart_transfer.dart`, with three clearly separated steps in one program: 1. **Online, no key:** read the network id (`client.info()`) and the sender's next nonce (`client.nonce(address)`). Print them. 2. **Offline",
-      "source_created_at": "2026-11-17T05:29:41Z",
-      "opp_type": "otro",
-      "score": 29,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/janzeerOrg/janzeer-sdk-dart/issues/8",
-      "first_seen_at": "2026-11-17T07:52:38.912Z",
-      "last_seen_at": "2026-11-17T07:52:38.912Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6438091346",
-      "title": "[20 JNZ] Example: accept a payment (watch an address, match the memo, confirm it is final)",
-      "url": "https://github.com/janzeerOrg/janzeer-sdk-python/issues/5",
-      "evidence": "The examples show how to send and how to watch, but not the thing a shop or a bot needs: \"tell me when *this* payment has arrived\". On Janzeer a block is final when it is committed, so the flow is short. **What to do:** `examples/08_accept_payment.py`, about 40 lines, in the style of `examples/02_subscribe_address_activity.py` (asyncio, `JanzeerRpcWs` + `AsyncJanzeerClient`): 1. Make an invoice: a recipient address (`JANZEER_E2E_RECIPIENT`), an amount (`\"0.5\"`) and a random reference such as `inv-3f9a2c`. 2. `subscribe_address_activity([recipie",
-      "source_created_at": "2026-11-17T05:29:30Z",
-      "opp_type": "otro",
-      "score": 29,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/janzeerOrg/janzeer-sdk-python/issues/5",
-      "first_seen_at": "2026-11-17T07:52:38.912Z",
-      "last_seen_at": "2026-11-17T07:52:38.912Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6438097530",
-      "title": "[50 JNZ] Arabic translation of the \"Sending transactions\" guide",
-      "url": "https://github.com/janzeerOrg/janzeer-sdk-ts/issues/7",
-      "evidence": "The SDK guides exist in English only. The project is bilingual (English and Arabic), and the TypeScript SDK is the one most web developers meet first. **What to do:** translate `docs/sending-transactions.md` (114 lines) into `docs/ar/sending-transactions.md`. - **Modern Standard Arabic**, simple and direct. No local dialect. - Translate the prose, headings and table text. Do **not** translate code, identifiers, command lines, file names or addresses; comments inside code blocks may be translated. - Technical terms as in the project's Arabic doc",
-      "source_created_at": "2026-11-17T05:29:58Z",
-      "opp_type": "otro",
-      "score": 28,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/janzeerOrg/janzeer-sdk-ts/issues/7",
-      "first_seen_at": "2026-11-17T07:52:38.912Z",
-      "last_seen_at": "2026-11-17T07:52:38.912Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6438092479",
-      "title": "[20 JNZ] Example: sign a transfer offline, broadcast it later",
-      "url": "https://github.com/janzeerOrg/janzeer-sdk-go/issues/6",
-      "evidence": "Every example signs and sends in one program. A common setup keeps the key on a machine with no network: one machine reads the nonce, the offline machine signs, a third step broadcasts. The SDK can do this today, but nothing shows it. **What to do:** `examples/offline/main.go`, about 60 lines, in the style of `examples/quickstart`, with three clearly separated steps in one program: 1. **Online, no key:** read the network id (`client.Info`) and the sender's next nonce (`client.Nonce`). Print them. 2. **Offline, with the key:** `janzeer.NewTransf",
-      "source_created_at": "2026-11-17T05:29:35Z",
-      "opp_type": "otro",
-      "score": 28,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/janzeerOrg/janzeer-sdk-go/issues/6",
-      "first_seen_at": "2026-11-17T07:52:38.912Z",
-      "last_seen_at": "2026-11-17T07:52:38.912Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6438988237",
-      "title": "Feedback: downed npcs dissapear",
-      "url": "https://github.com/VlcekM/MeitouClient/issues/912",
-      "evidence": "will link a video below to show what i mean but basically downed npcs, will just straight up dissapear if you get too far away from them. downed opponents you carry will also just dissapear sometimes, especially when reloading. will send without testing new version as i cant see a fix in the new nightly build's changelog that specificially adresses this problem | Meitou version | Platform | Data files | |---|---|---| | `v0.20.2-nightly.20261116.2` (`5108032d2`) | win | 44 | Load order 1. `gamedata.base` 1. `Newwworld.mod` 1. `Dialogue.mod` 1. `",
-      "source_created_at": "2026-11-17T06:38:14Z",
-      "opp_type": "otro",
-      "score": 27,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/VlcekM/MeitouClient/issues/912",
-      "first_seen_at": "2026-11-17T07:52:38.912Z",
-      "last_seen_at": "2026-11-17T07:52:38.912Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6438090200",
-      "title": "[20 JNZ] Example: accept a payment (watch an address, match the memo, confirm it is final)",
-      "url": "https://github.com/janzeerOrg/janzeer-sdk-ts/issues/6",
-      "evidence": "The examples show how to send and how to watch, but not the thing a shop or a bot needs: \"tell me when *this* payment has arrived\". On Janzeer a block is final when it is committed, so the flow is short. **What to do:** `examples/07-accept-payment.ts`, about 40 lines, in the style of `examples/02-subscribe-address-activity.ts`: 1. Make an invoice: a recipient address (`JANZEER_E2E_RECIPIENT`), an amount (`0.5`) and a random reference such as `inv-3f9a2c`. 2. `JanzeerRpcWs.connect` (`JANZEER_WS_URL`) and `subscribeAddressActivity([recipient], …)",
-      "source_created_at": "2026-11-17T05:29:25Z",
-      "opp_type": "otro",
-      "score": 27,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/janzeerOrg/janzeer-sdk-ts/issues/6",
-      "first_seen_at": "2026-11-17T07:52:38.912Z",
-      "last_seen_at": "2026-11-17T07:52:38.912Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6438088868",
-      "title": "[50 JNZ] Coroutine Flow variants of the two WebSocket subscriptions",
-      "url": "https://github.com/janzeerOrg/janzeer-sdk-kotlin/issues/7",
-      "evidence": "`JanzeerRpcWs` delivers subscription events through callbacks only: `subscribeNewBlocks(params) { block -> … }` and `subscribeAddressActivity(addresses) { event -> … }`, each returning a `Subscription`. Kotlin and Android code usually wants a `Flow`, and today everyone has to write the same `callbackFlow` wrapper. **What to do:** in `client/src/main/kotlin/org/janzeer/sdk/rpc/`, add - `fun JanzeerRpcWs.newBlocksFlow(params: NewBlocksParams = NewBlocksParams()): Flow ` - `fun JanzeerRpcWs.addressActivityFlow(addresses: List ): Flow ` with the sa",
-      "source_created_at": "2026-11-17T05:29:19Z",
-      "opp_type": "otro",
-      "score": 27,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/janzeerOrg/janzeer-sdk-kotlin/issues/7",
-      "first_seen_at": "2026-11-17T07:52:38.912Z",
-      "last_seen_at": "2026-11-17T07:52:38.912Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6438087787",
-      "title": "[50 JNZ] Nix package (flake) for jz",
-      "url": "https://github.com/janzeerOrg/janzeer-cli/issues/8",
-      "evidence": "NixOS and Nix users cannot run the released `jz` binary directly (it is a normal glibc binary), and there is no Nix package. **What to do:** a `flake.nix` at the repository root plus `packaging/nix/package.nix`: - `packages.x86_64-linux.default` and `packages.aarch64-linux.default`: fetch `jz- -linux-x64.tar.gz` / `jz- -linux-arm64.tar.gz` from the GitHub release with `fetchurl` and the hash from that release's `SHA256SUMS`, patch the binary with `autoPatchelfHook` (it needs only glibc and zlib), install `bin/jz` and the three shell completions",
-      "source_created_at": "2026-11-17T05:29:14Z",
-      "opp_type": "otro",
-      "score": 27,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/janzeerOrg/janzeer-cli/issues/8",
-      "first_seen_at": "2026-11-17T07:52:38.912Z",
-      "last_seen_at": "2026-11-17T07:52:38.912Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6438086616",
-      "title": "[50 JNZ] Debian/Ubuntu package (.deb) for jz",
-      "url": "https://github.com/janzeerOrg/janzeer-cli/issues/7",
-      "evidence": "Debian and Ubuntu users install `jz` by unpacking `jz- -linux-x64.tar.gz` by hand. Arch already has a package (`release/build-arch-package.sh`); there is none for `apt`-based systems. **What to do:** `release/build-deb-package.sh`, built the same way as `release/build-arch-package.sh`: it wraps the published Linux bundle of the same version, it does not compile anything. - Input: `build/release/jz- -linux-x64.tar.gz` (after `release/build-cli.sh`), or, with `--download`, the same asset from the GitHub release, checked against that release's `SH",
-      "source_created_at": "2026-11-17T05:29:09Z",
-      "opp_type": "otro",
-      "score": 27,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/janzeerOrg/janzeer-cli/issues/7",
-      "first_seen_at": "2026-11-17T07:52:38.912Z",
-      "last_seen_at": "2026-11-17T07:52:38.912Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6438795151",
-      "title": "Autolisting list() fee overflow lets two tokens list for free",
-      "url": "https://github.com/rroland10/dex223-bug-bounty/issues/137",
-      "evidence": "## Executive Summary **Vulnerability Title**: Autolisting list() fee overflow lets two tokens list for free **Severity**: Medium (defer to your assessment; downgrade to Info is defensible, see Impact Assessment) **CVSS Score**: 3.7 Low (AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N) **Affected Component**: Smart Contract, Autolisting **Discovery Date**: 2026-11-17 **Researcher**: Vika Joestar (cilokcimol) **Scope Verification**: This is not a known issue from the scope documentation. It is not the pool creation error, the auto conversion issue, or a nons",
-      "source_created_at": "2026-11-17T06:23:08Z",
-      "opp_type": "bug_bounty",
-      "score": 25,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/rroland10/dex223-bug-bounty/issues/137",
-      "first_seen_at": "2026-11-17T07:52:38.912Z",
-      "last_seen_at": "2026-11-17T07:52:38.912Z"
     }
   ],
   "runs": [
+    {
+      "id": "2026-12-14T13:59:46.642Z",
+      "generated_at": "2026-12-14T13:59:46.642Z",
+      "status": "ok",
+      "sources": [
+        {
+          "source": "hackernews",
+          "ok": true,
+          "count": 25,
+          "ms": 459
+        },
+        {
+          "source": "github",
+          "ok": true,
+          "count": 25,
+          "ms": 927
+        }
+      ],
+      "processed": 50,
+      "unique_in_cycle": 48,
+      "new_items": 26,
+      "seen_again": 22,
+      "archive_total": 1200,
+      "steps": [
+        {
+          "agent": "Recolector",
+          "status": "completado",
+          "detail": "hackernews: 25 documentos; github: 25 documentos"
+        },
+        {
+          "agent": "Normalizador",
+          "status": "completado",
+          "detail": "50 documentos de fuentes públicas normalizados"
+        },
+        {
+          "agent": "Deduplicador",
+          "status": "completado",
+          "detail": "2 duplicados en el lote actual"
+        },
+        {
+          "agent": "Clasificador",
+          "status": "completado",
+          "detail": "48 señales clasificadas por reglas heurísticas"
+        },
+        {
+          "agent": "Verificador",
+          "status": "limitado",
+          "detail": "25 issues abiertos según API; no se comprobó elegibilidad ni pago"
+        },
+        {
+          "agent": "Evaluador económico",
+          "status": "pendiente",
+          "detail": "Sin estimaciones fiables de valor ni rentabilidad; revisión humana necesaria"
+        },
+        {
+          "agent": "Auditor",
+          "status": "completado",
+          "detail": "Consulta fechada con fuentes, errores y trazabilidad públicos"
+        }
+      ]
+    },
     {
       "id": "2026-12-13T21:29:56.051Z",
       "generated_at": "2026-12-13T21:29:56.051Z",
@@ -21346,67 +21407,6 @@
           "agent": "Clasificador",
           "status": "completado",
           "detail": "48 señales clasificadas por reglas heurísticas"
-        },
-        {
-          "agent": "Verificador",
-          "status": "limitado",
-          "detail": "25 issues abiertos según API; no se comprobó elegibilidad ni pago"
-        },
-        {
-          "agent": "Evaluador económico",
-          "status": "pendiente",
-          "detail": "Sin estimaciones fiables de valor ni rentabilidad; revisión humana necesaria"
-        },
-        {
-          "agent": "Auditor",
-          "status": "completado",
-          "detail": "Consulta fechada con fuentes, errores y trazabilidad públicos"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-12T23:37:31.145Z",
-      "generated_at": "2026-11-12T23:37:31.145Z",
-      "status": "ok",
-      "sources": [
-        {
-          "source": "hackernews",
-          "ok": true,
-          "count": 25,
-          "ms": 296
-        },
-        {
-          "source": "github",
-          "ok": true,
-          "count": 25,
-          "ms": 586
-        }
-      ],
-      "processed": 50,
-      "unique_in_cycle": 50,
-      "new_items": 26,
-      "seen_again": 24,
-      "archive_total": 1200,
-      "steps": [
-        {
-          "agent": "Recolector",
-          "status": "completado",
-          "detail": "hackernews: 25 documentos; github: 25 documentos"
-        },
-        {
-          "agent": "Normalizador",
-          "status": "completado",
-          "detail": "50 documentos de fuentes públicas normalizados"
-        },
-        {
-          "agent": "Deduplicador",
-          "status": "completado",
-          "detail": "0 duplicados en el lote actual"
-        },
-        {
-          "agent": "Clasificador",
-          "status": "completado",
-          "detail": "50 señales clasificadas por reglas heurísticas"
         },
         {
           "agent": "Verificador",

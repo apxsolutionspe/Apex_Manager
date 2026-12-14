@@ -1,6 +1,6 @@
 {
   "schema": "apex-prioritized-v1",
-  "generated_at": "2026-12-13T21:29:56.894Z",
+  "generated_at": "2026-12-14T13:59:47.708Z",
   "declaration": "Investigación pública no vinculante. Un issue abierto o una recompensa anunciada NO garantizan elegibilidad, titularidad, pago ni disponibilidad presupuestal. Sin cobros ni transferencias.",
   "methodology": {
     "version": 1,
@@ -12,8 +12,8 @@
   "summary": {
     "total_evaluated": 1200,
     "investigar": 0,
-    "informativa": 1156,
-    "descartar": 44,
+    "informativa": 1154,
+    "descartar": 46,
     "verified_payouts": 0,
     "verified_income_usd": 0
   },
@@ -539,6 +539,54 @@
         "payment": false
       },
       "published_amount_usd": 50,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "Report bounty vouchers and combat bonds that are not redeemed",
+      "url": "https://github.com/rye/edda/issues/320",
+      "source_created_at": "2026-12-14T12:56:40Z",
+      "first_seen_at": "2026-12-14T13:59:46.642Z",
+      "last_seen_at": "2026-12-14T13:59:46.642Z",
+      "status": "informativa",
+      "priority": 85,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[Bug bounty] XCM API / XCM SDK: Empty apiOverrides array [] passes DTO validation and triggers uncaught DOMException in ws-provider, crashing the Node.js process",
+      "url": "https://github.com/paraspell/xcm-tools/issues/2812",
+      "source_created_at": "2026-12-14T13:58:10Z",
+      "first_seen_at": "2026-12-14T13:59:46.642Z",
+      "last_seen_at": "2026-12-14T13:59:46.642Z",
+      "status": "informativa",
+      "priority": 85,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
       "monetary_value_received": 0,
       "verified_payment": false
     },
@@ -2270,17 +2318,15 @@
     },
     {
       "source": "github",
-      "title": "[Bug bounty] XCM API: unlimited non-expiring API-key minting defeats the rate-limit model and grows the database without bound",
-      "url": "https://github.com/paraspell/xcm-tools/issues/2557",
-      "source_created_at": "2026-11-17T06:55:35Z",
-      "first_seen_at": "2026-11-17T07:52:38.912Z",
-      "last_seen_at": "2026-11-17T07:52:38.912Z",
+      "title": "🛡️ [BOUNTY PATROL]: Vercel (1 HIGH/CRIT candidates | $10,000)",
+      "url": "https://github.com/turfin-logic/bounty-finder-bot/issues/4",
+      "source_created_at": "2026-12-14T13:22:56Z",
+      "first_seen_at": "2026-12-14T13:59:46.642Z",
+      "last_seen_at": "2026-12-14T13:59:46.642Z",
       "status": "informativa",
-      "priority": 85,
+      "priority": 82,
       "reasons": [
-        "No aparece un importe publicado en el anuncio",
         "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
         "No cumple los criterios mínimos para priorización"
       ],
       "checks": {
@@ -2288,31 +2334,7 @@
         "ownership": false,
         "payment": false
       },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[Bug bounty] SDK/API: location-form recipient bypasses all address validation — arbitrary fund-redirection beneficiary",
-      "url": "https://github.com/paraspell/xcm-tools/issues/2556",
-      "source_created_at": "2026-11-17T06:52:30Z",
-      "first_seen_at": "2026-11-17T07:52:38.912Z",
-      "last_seen_at": "2026-11-17T07:52:38.912Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
+      "published_amount_usd": 10000,
       "monetary_value_received": 0,
       "verified_payment": false
     },
@@ -3092,13 +3114,13 @@
     },
     {
       "source": "github",
-      "title": "Grant Application - MORE-ZEC: Shielded Settlement Rails for the Agent Economy",
-      "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/574",
-      "source_created_at": "2026-11-17T06:46:21Z",
-      "first_seen_at": "2026-11-17T07:52:38.912Z",
-      "last_seen_at": "2026-11-17T07:52:38.912Z",
+      "title": "[BUG] Parser points to line 3 for a two-line program and gives no repair example",
+      "url": "https://github.com/welshDog/HyperCode-V1/issues/28",
+      "source_created_at": "2026-12-14T12:31:24Z",
+      "first_seen_at": "2026-12-14T13:59:46.642Z",
+      "last_seen_at": "2026-12-14T13:59:46.642Z",
       "status": "informativa",
-      "priority": 82,
+      "priority": 79,
       "reasons": [
         "Sin enlace a bases de recompensa en el registro",
         "Sin descripción explícita de condiciones de pago",
@@ -3109,53 +3131,7 @@
         "ownership": false,
         "payment": false
       },
-      "published_amount_usd": 50000,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[bounty] stdlib.deque tutorial",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/150",
-      "source_created_at": "2026-11-17T07:35:38Z",
-      "first_seen_at": "2026-11-17T07:52:38.912Z",
-      "last_seen_at": "2026-11-17T07:52:38.912Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 25,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[bounty] stdlib.bitops tutorial",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/147",
-      "source_created_at": "2026-11-17T06:29:26Z",
-      "first_seen_at": "2026-11-17T07:52:38.912Z",
-      "last_seen_at": "2026-11-17T07:52:38.912Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 25,
+      "published_amount_usd": 150,
       "monetary_value_received": 0,
       "verified_payment": false
     },
@@ -3336,6 +3312,55 @@
         "payment": false
       },
       "published_amount_usd": 25,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "ZecHub bounty: Traducción de Inglés a Español | Zcash Shielded News 48 (0.029 ZEC)",
+      "url": "https://github.com/panoskokmotos/panoskokmotos/issues/39",
+      "source_created_at": "2026-12-14T12:39:59Z",
+      "first_seen_at": "2026-12-14T13:59:46.642Z",
+      "last_seen_at": "2026-12-14T13:59:46.642Z",
+      "status": "informativa",
+      "priority": 73,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "Noticia o recopilación, no una oferta directa",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "Bug bounty reports ready but blocked by GitHub advisory limit, trusted reporter allowlist request (Niosoke)",
+      "url": "https://github.com/MinervaQuantum/minerva/issues/70",
+      "source_created_at": "2026-12-14T13:06:33Z",
+      "first_seen_at": "2026-12-14T13:59:46.642Z",
+      "last_seen_at": "2026-12-14T13:59:46.642Z",
+      "status": "informativa",
+      "priority": 73,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
       "monetary_value_received": 0,
       "verified_payment": false
     },
@@ -3729,30 +3754,6 @@
       "title": "Bug bounty reports ready but blocked by GitHub advisory daily limit — allowlist request (armahes4)",
       "url": "https://github.com/MinervaQuantum/minerva/issues/50",
       "source_created_at": "2026-12-13T02:03:18Z",
-      "first_seen_at": "2026-12-13T04:22:53.278Z",
-      "last_seen_at": "2026-12-13T04:22:53.278Z",
-      "status": "informativa",
-      "priority": 73,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[bug bounty] kvlds: deserialize() lacks bounds checks for the matching-prefix and root-header bytes (heap-buffer-overflow on corrupt or malicious LBS pages)",
-      "url": "https://github.com/Tarsnap/kivaloo/issues/466",
-      "source_created_at": "2026-12-13T03:13:46Z",
       "first_seen_at": "2026-12-13T04:22:53.278Z",
       "last_seen_at": "2026-12-13T04:22:53.278Z",
       "status": "informativa",
