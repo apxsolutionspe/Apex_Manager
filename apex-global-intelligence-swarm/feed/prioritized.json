@@ -1,6 +1,6 @@
 {
   "schema": "apex-prioritized-v1",
-  "generated_at": "2026-12-14T13:59:47.708Z",
+  "generated_at": "2026-12-15T13:54:26.162Z",
   "declaration": "Investigación pública no vinculante. Un issue abierto o una recompensa anunciada NO garantizan elegibilidad, titularidad, pago ni disponibilidad presupuestal. Sin cobros ni transferencias.",
   "methodology": {
     "version": 1,
@@ -12,8 +12,8 @@
   "summary": {
     "total_evaluated": 1200,
     "investigar": 0,
-    "informativa": 1154,
-    "descartar": 46,
+    "informativa": 1159,
+    "descartar": 41,
     "verified_payouts": 0,
     "verified_income_usd": 0
   },
@@ -539,6 +539,54 @@
         "payment": false
       },
       "published_amount_usd": 50,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[bounty] ltlfmt --diff produces a corrupt patch when the input lacks a final newline",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/2007",
+      "source_created_at": "2026-12-15T11:08:46Z",
+      "first_seen_at": "2026-12-15T13:54:25.175Z",
+      "last_seen_at": "2026-12-15T13:54:25.175Z",
+      "status": "informativa",
+      "priority": 85,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[bounty] Python backend: linspace can replace finite endpoints with NaN, infinity or zero",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/2005",
+      "source_created_at": "2026-12-15T09:50:02Z",
+      "first_seen_at": "2026-12-15T13:54:25.175Z",
+      "last_seen_at": "2026-12-15T13:54:25.175Z",
+      "status": "informativa",
+      "priority": 85,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
       "monetary_value_received": 0,
       "verified_payment": false
     },
@@ -2270,15 +2318,14 @@
     },
     {
       "source": "github",
-      "title": "[Bug Bounty] /risk 500 on 1 daily return: reproducible fix + 4 regression tests",
-      "url": "https://github.com/Ayush441-python/AUREN/issues/22",
-      "source_created_at": "2026-11-17T20:29:57Z",
-      "first_seen_at": "2026-11-17T20:54:06.877Z",
-      "last_seen_at": "2026-11-17T20:54:06.877Z",
+      "title": "[bounty] stdlib.channel tutorial: buffered channels, select, and pipelines",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/2011",
+      "source_created_at": "2026-12-15T13:47:43Z",
+      "first_seen_at": "2026-12-15T13:54:25.175Z",
+      "last_seen_at": "2026-12-15T13:54:25.175Z",
       "status": "informativa",
-      "priority": 85,
+      "priority": 82,
       "reasons": [
-        "No aparece un importe publicado en el anuncio",
         "Sin enlace a bases de recompensa en el registro",
         "Sin descripción explícita de condiciones de pago",
         "No cumple los criterios mínimos para priorización"
@@ -2288,31 +2335,7 @@
         "ownership": false,
         "payment": false
       },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[Bug Bounty] Finite positive weights overflow normalization into zero weights",
-      "url": "https://github.com/Ayush441-python/AUREN/issues/14",
-      "source_created_at": "2026-11-17T19:39:19Z",
-      "first_seen_at": "2026-11-17T20:54:06.877Z",
-      "last_seen_at": "2026-11-17T20:54:06.877Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
+      "published_amount_usd": 25,
       "monetary_value_received": 0,
       "verified_payment": false
     },
@@ -3045,75 +3068,6 @@
     },
     {
       "source": "github",
-      "title": "[bounty] qgram tutorial for typo-tolerant search",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/176",
-      "source_created_at": "2026-11-17T20:44:44Z",
-      "first_seen_at": "2026-11-17T20:54:06.877Z",
-      "last_seen_at": "2026-11-17T20:54:06.877Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 25,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[Bounty] [Escrowed $450 USDC] Correct packet frame boundary clamp and 0.5-ULP FMA range-r",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4370",
-      "source_created_at": "2026-11-17T19:54:34Z",
-      "first_seen_at": "2026-11-17T20:54:06.877Z",
-      "last_seen_at": "2026-11-17T20:54:06.877Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 450,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[Bounty] [Escrowed $600 USDC] Align WGSL constant-eval Horner polynomial rounding with ru",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4369",
-      "source_created_at": "2026-11-17T19:54:33Z",
-      "first_seen_at": "2026-11-17T20:54:06.877Z",
-      "last_seen_at": "2026-11-17T20:54:06.877Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 600,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
       "title": "[BUG] Parser points to line 3 for a two-line program and gives no repair example",
       "url": "https://github.com/welshDog/HyperCode-V1/issues/28",
       "source_created_at": "2026-12-14T12:31:24Z",
@@ -3229,15 +3183,17 @@
     },
     {
       "source": "github",
-      "title": "[API Integration] Standalone CLI client for AUREN /risk (two-portfolio comparison, reproducible offline demo)",
-      "url": "https://github.com/Ayush441-python/AUREN/issues/11",
-      "source_created_at": "2026-11-17T19:05:25Z",
-      "first_seen_at": "2026-11-17T20:54:06.877Z",
-      "last_seen_at": "2026-11-17T20:54:06.877Z",
+      "title": "ZecHub bounty: Descubriendo ZecGlobe – Explora la red de Zcash en un globo interactivo (0.05 ZEC)",
+      "url": "https://github.com/panoskokmotos/panoskokmotos/issues/40",
+      "source_created_at": "2026-12-15T11:51:25Z",
+      "first_seen_at": "2026-12-15T13:54:25.175Z",
+      "last_seen_at": "2026-12-15T13:54:25.175Z",
       "status": "informativa",
-      "priority": 79,
+      "priority": 73,
       "reasons": [
+        "No aparece un importe publicado en el anuncio",
         "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
         "No cumple los criterios mínimos para priorización"
       ],
       "checks": {
@@ -3245,20 +3201,21 @@
         "ownership": false,
         "payment": false
       },
-      "published_amount_usd": 25,
+      "published_amount_usd": null,
       "monetary_value_received": 0,
       "verified_payment": false
     },
     {
       "source": "github",
-      "title": "[API Integration] On-Chain Base Wallet Risk Sentinel & Stress-Test Auditor for AUREN /risk",
-      "url": "https://github.com/Ayush441-python/AUREN/issues/20",
-      "source_created_at": "2026-11-17T20:02:31Z",
-      "first_seen_at": "2026-11-17T20:54:06.877Z",
-      "last_seen_at": "2026-11-17T20:54:06.877Z",
+      "title": "[BOUNTY] Suggestion #1378",
+      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1470",
+      "source_created_at": "2026-12-15T12:38:41Z",
+      "first_seen_at": "2026-12-15T13:54:25.175Z",
+      "last_seen_at": "2026-12-15T13:54:25.175Z",
       "status": "informativa",
-      "priority": 79,
+      "priority": 73,
       "reasons": [
+        "No aparece un importe publicado en el anuncio",
         "Sin enlace a bases de recompensa en el registro",
         "No cumple los criterios mínimos para priorización"
       ],
@@ -3267,21 +3224,23 @@
         "ownership": false,
         "payment": false
       },
-      "published_amount_usd": 25,
+      "published_amount_usd": null,
       "monetary_value_received": 0,
       "verified_payment": false
     },
     {
       "source": "github",
-      "title": "[API Integration] Autonomous Risk Guard & Portfolio De-Escalation Agent for AUREN /risk (Slot #5)",
-      "url": "https://github.com/Ayush441-python/AUREN/issues/17",
-      "source_created_at": "2026-11-17T19:51:05Z",
-      "first_seen_at": "2026-11-17T20:54:06.877Z",
-      "last_seen_at": "2026-11-17T20:54:06.877Z",
+      "title": "Bug bounty: private submission channel request (named contacts unreachable)",
+      "url": "https://github.com/Dgetsylver/TurboLong/issues/354",
+      "source_created_at": "2026-12-15T11:28:15Z",
+      "first_seen_at": "2026-12-15T13:54:25.175Z",
+      "last_seen_at": "2026-12-15T13:54:25.175Z",
       "status": "informativa",
-      "priority": 79,
+      "priority": 73,
       "reasons": [
+        "No aparece un importe publicado en el anuncio",
         "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
         "No cumple los criterios mínimos para priorización"
       ],
       "checks": {
@@ -3289,20 +3248,45 @@
         "ownership": false,
         "payment": false
       },
-      "published_amount_usd": 25,
+      "published_amount_usd": null,
       "monetary_value_received": 0,
       "verified_payment": false
     },
     {
       "source": "github",
-      "title": "[API Integration] MCP server for AUREN /risk (stdio tools + live demo)",
-      "url": "https://github.com/Ayush441-python/AUREN/issues/15",
-      "source_created_at": "2026-11-17T19:41:43Z",
-      "first_seen_at": "2026-11-17T20:54:06.877Z",
-      "last_seen_at": "2026-11-17T20:54:06.877Z",
+      "title": "Bug bounty reports ready but blocked by GitHub advisory limit - trusted reporter allowlist request (@superadit98)",
+      "url": "https://github.com/MinervaQuantum/minerva/issues/84",
+      "source_created_at": "2026-12-15T11:17:40Z",
+      "first_seen_at": "2026-12-15T13:54:25.175Z",
+      "last_seen_at": "2026-12-15T13:54:25.175Z",
       "status": "informativa",
-      "priority": 79,
+      "priority": 73,
       "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "bounty-concierge in the Cryptonisation AI Tools catalog",
+      "url": "https://github.com/Scottcjn/bounty-concierge/issues/83",
+      "source_created_at": "2026-12-15T09:56:08Z",
+      "first_seen_at": "2026-12-15T13:54:25.175Z",
+      "last_seen_at": "2026-12-15T13:54:25.175Z",
+      "status": "informativa",
+      "priority": 73,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
         "Sin enlace a bases de recompensa en el registro",
         "No cumple los criterios mínimos para priorización"
       ],
@@ -3311,7 +3295,55 @@
         "ownership": false,
         "payment": false
       },
-      "published_amount_usd": 25,
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "Bug bounty program: phase one, steps 2 to 9",
+      "url": "https://github.com/sbomify/sbomify/issues/2178",
+      "source_created_at": "2026-12-15T09:38:08Z",
+      "first_seen_at": "2026-12-15T13:54:25.175Z",
+      "last_seen_at": "2026-12-15T13:54:25.175Z",
+      "status": "informativa",
+      "priority": 73,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[Bug bounty] Swap: amount 'ALL' quotes 2 plancks and reports 'Pool not found' for DOT to USDC on AssetHubPolkadot",
+      "url": "https://github.com/paraspell/xcm-tools/issues/2820",
+      "source_created_at": "2026-12-15T11:45:44Z",
+      "first_seen_at": "2026-12-15T13:54:25.175Z",
+      "last_seen_at": "2026-12-15T13:54:25.175Z",
+      "status": "informativa",
+      "priority": 73,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
       "monetary_value_received": 0,
       "verified_payment": false
     },
@@ -3730,30 +3762,6 @@
       "title": "Bug bounty reports ready but blocked by GitHub advisory limit - allowlist request (neroisagod-jpg)",
       "url": "https://github.com/MinervaQuantum/minerva/issues/51",
       "source_created_at": "2026-12-13T02:42:09Z",
-      "first_seen_at": "2026-12-13T04:22:53.278Z",
-      "last_seen_at": "2026-12-13T04:22:53.278Z",
-      "status": "informativa",
-      "priority": 73,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "Bug bounty reports ready but blocked by GitHub advisory daily limit — allowlist request (armahes4)",
-      "url": "https://github.com/MinervaQuantum/minerva/issues/50",
-      "source_created_at": "2026-12-13T02:03:18Z",
       "first_seen_at": "2026-12-13T04:22:53.278Z",
       "last_seen_at": "2026-12-13T04:22:53.278Z",
       "status": "informativa",
