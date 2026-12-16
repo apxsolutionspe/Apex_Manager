@@ -1,7 +1,7 @@
 {
   "schema": "apex-crypto-health-v1",
-  "generated_at": "2026-12-15T05:18:29.388Z",
-  "observed_at": "2026-12-15T05:18:27.879Z",
+  "generated_at": "2026-12-16T01:20:46.267Z",
+  "observed_at": "2026-12-16T01:20:44.130Z",
   "automation": "bounded scheduled public-source monitoring; not unrestricted browsing",
   "health": {
     "sources_configured": 24,
@@ -65,13 +65,13 @@
     "native_classifier_confirmed": true
   },
   "triage": {
-    "announcements_seen": 32,
+    "announcements_seen": 35,
     "classified": {
       "security_blocked": 0,
-      "capital_or_trading": 3,
+      "capital_or_trading": 4,
       "historical_reference": 9,
       "work_or_security_review": 11,
-      "project_grant_not_passive": 5,
+      "project_grant_not_passive": 7,
       "gas_fee_and_conditions_review": 0,
       "manual_participation": 1,
       "informational_not_passive": 2,
