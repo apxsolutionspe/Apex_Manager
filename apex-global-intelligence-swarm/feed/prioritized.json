@@ -1,6 +1,6 @@
 {
   "schema": "apex-prioritized-v1",
-  "generated_at": "2026-12-19T17:01:36.690Z",
+  "generated_at": "2026-12-19T21:15:27.880Z",
   "declaration": "Investigación pública no vinculante. Un issue abierto o una recompensa anunciada NO garantizan elegibilidad, titularidad, pago ni disponibilidad presupuestal. Sin cobros ni transferencias.",
   "methodology": {
     "version": 1,
@@ -12,8 +12,8 @@
   "summary": {
     "total_evaluated": 1200,
     "investigar": 0,
-    "informativa": 1153,
-    "descartar": 47,
+    "informativa": 1152,
+    "descartar": 48,
     "verified_payouts": 0,
     "verified_income_usd": 0
   },
@@ -2786,30 +2786,6 @@
     },
     {
       "source": "github",
-      "title": "[Bug Bounty] Audit drawer reports penalties the risk engine did not apply",
-      "url": "https://github.com/Ayush441-python/AUREN/issues/268",
-      "source_created_at": "2026-11-23T20:07:37Z",
-      "first_seen_at": "2026-11-23T23:51:26.929Z",
-      "last_seen_at": "2026-11-23T23:51:26.929Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
       "title": "[BOUNTY CLAIM] Show a compact Go package coverage table on fork and same-repo PRs",
       "url": "https://github.com/NoFxAiOS/nofx/issues/1597",
       "source_created_at": "2026-12-19T11:05:50Z",
@@ -3308,29 +3284,6 @@
     },
     {
       "source": "github",
-      "title": "A $100,000 bug bounty opens on HackerOne",
-      "url": "https://github.com/parker-brown-family/omarchy-news/issues/2",
-      "source_created_at": "2026-11-23T21:22:58Z",
-      "first_seen_at": "2026-11-23T23:51:26.929Z",
-      "last_seen_at": "2026-11-23T23:51:26.929Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 100000,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
       "title": "[TASK_FOR_RUMI] #T41 make.fun GRATIS: Sharpe desk $250, DONE+submit 22 Des sebelum 21:00 WIB",
       "url": "https://github.com/Agstp08/muse-app-builder/issues/97",
       "source_created_at": "2026-12-17T03:31:25Z",
@@ -3464,6 +3417,79 @@
         "payment": false
       },
       "published_amount_usd": 5,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "🎯 Bounty Alert: 12 New Opportunityies found",
+      "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1865",
+      "source_created_at": "2026-12-19T20:05:18Z",
+      "first_seen_at": "2026-12-19T21:15:25.589Z",
+      "last_seen_at": "2026-12-19T21:15:25.589Z",
+      "status": "informativa",
+      "priority": 73,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "Noticia o recopilación, no una oferta directa",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[P2] FIFO at bounty-wallet.json / license.json hangs wallet and license reads with no file-type guard",
+      "url": "https://github.com/SorriSystems/vouchd/issues/838",
+      "source_created_at": "2026-12-19T19:46:02Z",
+      "first_seen_at": "2026-12-19T21:15:25.589Z",
+      "last_seen_at": "2026-12-19T21:15:25.589Z",
+      "status": "informativa",
+      "priority": 73,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[Bounty Proposal] Add system dark mode to the Flutter app",
+      "url": "https://github.com/nick-transition/fitapp/issues/229",
+      "source_created_at": "2026-12-19T19:26:47Z",
+      "first_seen_at": "2026-12-19T21:15:25.589Z",
+      "last_seen_at": "2026-12-19T21:15:25.589Z",
+      "status": "informativa",
+      "priority": 73,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
       "monetary_value_received": 0,
       "verified_payment": false
     },
@@ -3746,30 +3772,6 @@
       "reasons": [
         "No aparece un importe publicado en el anuncio",
         "Sin enlace a bases de recompensa en el registro",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[radar] SN open bounty 2026-12-18T12:30",
-      "url": "https://github.com/relayhop/sn-monetization-runtime/issues/1478",
-      "source_created_at": "2026-12-18T12:30:21Z",
-      "first_seen_at": "2026-12-18T12:41:20.922Z",
-      "last_seen_at": "2026-12-18T12:41:20.922Z",
-      "status": "informativa",
-      "priority": 73,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
         "No cumple los criterios mínimos para priorización"
       ],
       "checks": {
