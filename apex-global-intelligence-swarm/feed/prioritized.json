@@ -1,6 +1,6 @@
 {
   "schema": "apex-prioritized-v1",
-  "generated_at": "2026-12-19T12:00:42.897Z",
+  "generated_at": "2026-12-19T17:01:36.690Z",
   "declaration": "Investigación pública no vinculante. Un issue abierto o una recompensa anunciada NO garantizan elegibilidad, titularidad, pago ni disponibilidad presupuestal. Sin cobros ni transferencias.",
   "methodology": {
     "version": 1,
@@ -12,12 +12,58 @@
   "summary": {
     "total_evaluated": 1200,
     "investigar": 0,
-    "informativa": 1151,
-    "descartar": 49,
+    "informativa": 1153,
+    "descartar": 47,
     "verified_payouts": 0,
     "verified_income_usd": 0
   },
   "items": [
+    {
+      "source": "github",
+      "title": "[bounty] bug-report: `let` immutability is not enforced — reassigning an immutable binding compiles and runs",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/2465",
+      "source_created_at": "2026-12-19T16:55:15Z",
+      "first_seen_at": "2026-12-19T17:01:27.495Z",
+      "last_seen_at": "2026-12-19T17:01:27.495Z",
+      "status": "informativa",
+      "priority": 90,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 10,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[bounty] Python port — critical path method (CPM) scheduling",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/2454",
+      "source_created_at": "2026-12-19T16:15:49Z",
+      "first_seen_at": "2026-12-19T17:01:27.495Z",
+      "last_seen_at": "2026-12-19T17:01:27.495Z",
+      "status": "informativa",
+      "priority": 90,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 25,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
     {
       "source": "github",
       "title": "[bounty] stats.min_max_normalize rejects distinct values when the range is below 1e-12",
@@ -820,14 +866,40 @@
     },
     {
       "source": "github",
-      "title": "[bounty] Port a two-pass city-block distance transform to Lateralus",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/834",
-      "source_created_at": "2026-11-23T05:45:31Z",
-      "first_seen_at": "2026-11-23T07:34:22.502Z",
-      "last_seen_at": "2026-11-23T07:34:22.502Z",
+      "title": "🎯 Bounty Alert: 21 New Opportunityies found",
+      "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1864",
+      "source_created_at": "2026-12-19T16:42:52Z",
+      "first_seen_at": "2026-12-19T17:01:27.495Z",
+      "last_seen_at": "2026-12-19T17:01:27.495Z",
       "status": "informativa",
-      "priority": 90,
+      "priority": 85,
       "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "Noticia o recopilación, no una oferta directa",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[bounty] [Bug] PatternParser rejects negative upper bounds in -5..-1 and -5..<-1",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/2462",
+      "source_created_at": "2026-12-19T16:49:43Z",
+      "first_seen_at": "2026-12-19T17:01:27.495Z",
+      "last_seen_at": "2026-12-19T17:01:27.495Z",
+      "status": "informativa",
+      "priority": 85,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
         "Sin enlace a bases de recompensa en el registro",
         "Sin descripción explícita de condiciones de pago",
         "No cumple los criterios mínimos para priorización"
@@ -837,7 +909,103 @@
         "ownership": false,
         "payment": false
       },
-      "published_amount_usd": 25,
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[bounty] Python data.set_intersection returns a different value type when operands are reversed",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/2461",
+      "source_created_at": "2026-12-19T16:43:41Z",
+      "first_seen_at": "2026-12-19T17:01:27.495Z",
+      "last_seen_at": "2026-12-19T17:01:27.495Z",
+      "status": "informativa",
+      "priority": 85,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[bounty] Notebook.save destroys the previous .ltlnb when JSON serialization fails",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/2456",
+      "source_created_at": "2026-12-19T16:27:12Z",
+      "first_seen_at": "2026-12-19T17:01:27.495Z",
+      "last_seen_at": "2026-12-19T17:01:27.495Z",
+      "status": "informativa",
+      "priority": 85,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[bounty] Query loses dotted field values across pluck, projection and aggregation",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/2450",
+      "source_created_at": "2026-12-19T15:56:10Z",
+      "first_seen_at": "2026-12-19T17:01:27.495Z",
+      "last_seen_at": "2026-12-19T17:01:27.495Z",
+      "status": "informativa",
+      "priority": 85,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[bounty] Notebook.author is empty after saving and reopening a notebook",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/2449",
+      "source_created_at": "2026-12-19T15:52:27Z",
+      "first_seen_at": "2026-12-19T17:01:27.495Z",
+      "last_seen_at": "2026-12-19T17:01:27.495Z",
+      "status": "informativa",
+      "priority": 85,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
       "monetary_value_received": 0,
       "verified_payment": false
     },
@@ -3163,51 +3331,6 @@
     },
     {
       "source": "github",
-      "title": "[bounty] Base64 is_valid accepts padding in arbitrary positions",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/835",
-      "source_created_at": "2026-11-23T06:31:11Z",
-      "first_seen_at": "2026-11-23T07:34:22.502Z",
-      "last_seen_at": "2026-11-23T07:34:22.502Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 10,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "ci/kv_cache: Fix KV frame chunk ceiling and reconcile multi-head block stride congruences - Reward $75 USDC",
-      "url": "https://github.com/IES-BoilerRoom/vllm-paged-kv-verifier/issues/1",
-      "source_created_at": "2026-11-23T05:14:48Z",
-      "first_seen_at": "2026-11-23T07:34:22.502Z",
-      "last_seen_at": "2026-11-23T07:34:22.502Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 75,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
       "title": "[TASK_FOR_RUMI] #T41 make.fun GRATIS: Sharpe desk $250, DONE+submit 22 Des sebelum 21:00 WIB",
       "url": "https://github.com/Agstp08/muse-app-builder/issues/97",
       "source_created_at": "2026-12-17T03:31:25Z",
@@ -3341,6 +3464,54 @@
         "payment": false
       },
       "published_amount_usd": 5,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[Bounty Proposal 0.0300 ZEC] Japanese translation of Wallets.md",
+      "url": "https://github.com/ZecHub/zechub/issues/3111",
+      "source_created_at": "2026-12-19T16:52:37Z",
+      "first_seen_at": "2026-12-19T17:01:27.495Z",
+      "last_seen_at": "2026-12-19T17:01:27.495Z",
+      "status": "informativa",
+      "priority": 73,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[Bug bounty] Assets: compareLocations() rejects custom GeneralIndex strings with multiple thousands separators",
+      "url": "https://github.com/paraspell/xcm-tools/issues/2853",
+      "source_created_at": "2026-12-19T16:09:53Z",
+      "first_seen_at": "2026-12-19T17:01:27.495Z",
+      "last_seen_at": "2026-12-19T17:01:27.495Z",
+      "status": "informativa",
+      "priority": 73,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
       "monetary_value_received": 0,
       "verified_payment": false
     },
@@ -3599,177 +3770,6 @@
         "No aparece un importe publicado en el anuncio",
         "Sin enlace a bases de recompensa en el registro",
         "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "🎯 Bounty Alert: 16 New Opportunityies found",
-      "url": "https://github.com/Rohank143/BountyScout/issues/200",
-      "source_created_at": "2026-12-18T11:00:23Z",
-      "first_seen_at": "2026-12-18T12:41:20.922Z",
-      "last_seen_at": "2026-12-18T12:41:20.922Z",
-      "status": "informativa",
-      "priority": 73,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "Noticia o recopilación, no una oferta directa",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[Bounty Proposal] Start a rest timer without leaving Log Session",
-      "url": "https://github.com/nick-transition/fitapp/issues/213",
-      "source_created_at": "2026-12-18T11:54:05Z",
-      "first_seen_at": "2026-12-18T12:41:20.922Z",
-      "last_seen_at": "2026-12-18T12:41:20.922Z",
-      "status": "informativa",
-      "priority": 73,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[bounty] ltlfmt appends a trailing comma to `return expr` before a closing `}`",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/2340",
-      "source_created_at": "2026-12-18T10:42:20Z",
-      "first_seen_at": "2026-12-18T12:41:20.922Z",
-      "last_seen_at": "2026-12-18T12:41:20.922Z",
-      "status": "informativa",
-      "priority": 73,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "🎯 Bounty Alert: 14 New Opportunityies found",
-      "url": "https://github.com/Rohank143/BountyScout/issues/199",
-      "source_created_at": "2026-12-18T04:41:28Z",
-      "first_seen_at": "2026-12-18T05:18:30.815Z",
-      "last_seen_at": "2026-12-18T05:18:30.815Z",
-      "status": "informativa",
-      "priority": 73,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "Noticia o recopilación, no una oferta directa",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[Bounty Proposal] Validate rep counts before logging or editing a session",
-      "url": "https://github.com/nick-transition/fitapp/issues/206",
-      "source_created_at": "2026-12-18T04:47:19Z",
-      "first_seen_at": "2026-12-18T05:18:30.815Z",
-      "last_seen_at": "2026-12-18T05:18:30.815Z",
-      "status": "informativa",
-      "priority": 73,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "`bounty::evidence` reports a generic error when the evidence hash does not match the submitted payload",
-      "url": "https://github.com/Refract-Protocol/refract-contracts/issues/782",
-      "source_created_at": "2026-12-17T21:02:13Z",
-      "first_seen_at": "2026-12-17T22:02:35.523Z",
-      "last_seen_at": "2026-12-17T22:02:35.523Z",
-      "status": "informativa",
-      "priority": 73,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "🎯 Bounty Alert: 16 New Opportunityies found",
-      "url": "https://github.com/freedom-winds/BountyScout/issues/1503",
-      "source_created_at": "2026-12-17T20:57:17Z",
-      "first_seen_at": "2026-12-17T22:02:35.523Z",
-      "last_seen_at": "2026-12-17T22:02:35.523Z",
-      "status": "informativa",
-      "priority": 73,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "Noticia o recopilación, no una oferta directa",
         "No cumple los criterios mínimos para priorización"
       ],
       "checks": {
