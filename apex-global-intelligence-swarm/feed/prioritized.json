@@ -1,6 +1,6 @@
 {
   "schema": "apex-prioritized-v1",
-  "generated_at": "2026-12-23T05:58:14.126Z",
+  "generated_at": "2026-12-23T13:44:48.686Z",
   "declaration": "Investigación pública no vinculante. Un issue abierto o una recompensa anunciada NO garantizan elegibilidad, titularidad, pago ni disponibilidad presupuestal. Sin cobros ni transferencias.",
   "methodology": {
     "version": 1,
@@ -18,6 +18,30 @@
     "verified_income_usd": 0
   },
   "items": [
+    {
+      "source": "github",
+      "title": "🎯 Bounty Alert: 16 New Opportunityies found",
+      "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1880",
+      "source_created_at": "2026-12-23T13:20:29Z",
+      "first_seen_at": "2026-12-23T13:44:47.545Z",
+      "last_seen_at": "2026-12-23T13:44:47.545Z",
+      "status": "informativa",
+      "priority": 90,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "Noticia o recopilación, no una oferta directa",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 50,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
     {
       "source": "github",
       "title": "[BOUNTY][Docs] Simplified Chinese (zh-CN) exchange API setup guides (OKX / Binance / Bybit) — $75 proposal",
@@ -1004,14 +1028,16 @@
     },
     {
       "source": "github",
-      "title": "[API Integration Bounty] Autonomous Multi-Endpoint Risk Sentinel & Institutional Stress Engine Demo ($25 USDC)",
-      "url": "https://github.com/Ayush441-python/AUREN/issues/448",
-      "source_created_at": "2026-11-29T06:43:14Z",
-      "first_seen_at": "2026-11-29T07:23:26.305Z",
-      "last_seen_at": "2026-11-29T07:23:26.305Z",
+      "title": "[Bounty] Detect outdated examples after a release - Docs Drift",
+      "url": "https://github.com/alwaystrueio/devx-bounties/issues/23",
+      "source_created_at": "2026-12-23T13:29:27Z",
+      "first_seen_at": "2026-12-23T13:44:47.545Z",
+      "last_seen_at": "2026-12-23T13:44:47.545Z",
       "status": "informativa",
-      "priority": 90,
+      "priority": 85,
       "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
         "Sin descripción explícita de condiciones de pago",
         "No cumple los criterios mínimos para priorización"
       ],
@@ -1020,7 +1046,79 @@
         "ownership": false,
         "payment": false
       },
-      "published_amount_usd": 25,
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[Bounty] Build and test an owner-only spending validator - OpShin",
+      "url": "https://github.com/alwaystrueio/devx-bounties/issues/13",
+      "source_created_at": "2026-12-23T13:29:02Z",
+      "first_seen_at": "2026-12-23T13:44:47.545Z",
+      "last_seen_at": "2026-12-23T13:44:47.545Z",
+      "status": "informativa",
+      "priority": 85,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[BOUNTY][Docs] Simplified Chinese (zh-CN) QA Journeys guide — ¥500 proposal",
+      "url": "https://github.com/AI-WorkDeck/aiworkdeck/issues/2578",
+      "source_created_at": "2026-12-23T13:36:26Z",
+      "first_seen_at": "2026-12-23T13:44:47.545Z",
+      "last_seen_at": "2026-12-23T13:44:47.545Z",
+      "status": "informativa",
+      "priority": 85,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[Bug bounty] SDK Core: computeOverridenAmount uses IEEE 754 Number() addition when abstractDecimals is enabled, corrupting wei-level precision and dropping >53-bit digits",
+      "url": "https://github.com/paraspell/xcm-tools/issues/2877",
+      "source_created_at": "2026-12-23T13:23:15Z",
+      "first_seen_at": "2026-12-23T13:44:47.545Z",
+      "last_seen_at": "2026-12-23T13:44:47.545Z",
+      "status": "informativa",
+      "priority": 85,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
       "monetary_value_received": 0,
       "verified_payment": false
     },
@@ -2804,80 +2902,6 @@
     },
     {
       "source": "github",
-      "title": "[bounty] bug-report: struct patterns accept unrelated dataclasses with matching fields",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/1258",
-      "source_created_at": "2026-11-29T05:23:08Z",
-      "first_seen_at": "2026-11-29T07:23:26.305Z",
-      "last_seen_at": "2026-11-29T07:23:26.305Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "🎯 Bounty Alert: 7 New Opportunityies found",
-      "url": "https://github.com/freedom-winds/BountyScout/issues/1465",
-      "source_created_at": "2026-11-29T02:48:41Z",
-      "first_seen_at": "2026-11-29T07:23:26.305Z",
-      "last_seen_at": "2026-11-29T07:23:26.305Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "Noticia o recopilación, no una oferta directa",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "🎯 Bounty Alert: 18 New Opportunityies found",
-      "url": "https://github.com/Rohank143/BountyScout/issues/157",
-      "source_created_at": "2026-11-29T00:17:09Z",
-      "first_seen_at": "2026-11-29T07:23:26.305Z",
-      "last_seen_at": "2026-11-29T07:23:26.305Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "Noticia o recopilación, no una oferta directa",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
       "title": "Question: payout method (Indonesia) and AI-assisted report eligibility for the soundness bounty",
       "url": "https://github.com/vjeux/slean/issues/12",
       "source_created_at": "2026-12-21T05:13:27Z",
@@ -3557,29 +3581,6 @@
     },
     {
       "source": "github",
-      "title": "[bounty] stdlib.datetime tutorial: leap years and date arithmetic",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/1259",
-      "source_created_at": "2026-11-29T05:29:18Z",
-      "first_seen_at": "2026-11-29T07:23:26.305Z",
-      "last_seen_at": "2026-11-29T07:23:26.305Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 25,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
       "title": "[TASK_FOR_RUMI] #T41 make.fun GRATIS: Sharpe desk $250, DONE+submit 22 Des sebelum 21:00 WIB",
       "url": "https://github.com/Agstp08/muse-app-builder/issues/97",
       "source_created_at": "2026-12-17T03:31:25Z",
@@ -3649,36 +3650,11 @@
     },
     {
       "source": "github",
-      "title": "🎯 Bounty Alert: 16 New Opportunityies found",
-      "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1879",
-      "source_created_at": "2026-12-23T05:19:05Z",
-      "first_seen_at": "2026-12-23T05:58:13.195Z",
-      "last_seen_at": "2026-12-23T05:58:13.195Z",
-      "status": "informativa",
-      "priority": 73,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "Noticia o recopilación, no una oferta directa",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[BOUNTY][Docs] Simplified Chinese translation of EVIDENCE_CONTRACT.md + SKILL_SPEC.md — ¥500 proposal",
-      "url": "https://github.com/AI-WorkDeck/aiworkdeck/issues/2540",
-      "source_created_at": "2026-12-23T05:04:28Z",
-      "first_seen_at": "2026-12-23T05:58:13.195Z",
-      "last_seen_at": "2026-12-23T05:58:13.195Z",
+      "title": "[Bounty] Test whether agents can combine payment inputs - Transaction and wallet SDK evaluation",
+      "url": "https://github.com/alwaystrueio/devx-bounties/issues/26",
+      "source_created_at": "2026-12-23T13:29:35Z",
+      "first_seen_at": "2026-12-23T13:44:47.545Z",
+      "last_seen_at": "2026-12-23T13:44:47.545Z",
       "status": "informativa",
       "priority": 73,
       "reasons": [
@@ -3697,11 +3673,11 @@
     },
     {
       "source": "github",
-      "title": "[Docs][Bounty proposal] Indonesian guide: running AI WorkDeck from source (Docker, Java, Node, PostgreSQL)",
-      "url": "https://github.com/AI-WorkDeck/aiworkdeck/issues/2537",
-      "source_created_at": "2026-12-23T04:50:13Z",
-      "first_seen_at": "2026-12-23T05:58:13.195Z",
-      "last_seen_at": "2026-12-23T05:58:13.195Z",
+      "title": "[Bounty] Test whether agents can adapt a spending rule - Validator tooling evaluation",
+      "url": "https://github.com/alwaystrueio/devx-bounties/issues/25",
+      "source_created_at": "2026-12-23T13:29:32Z",
+      "first_seen_at": "2026-12-23T13:44:47.545Z",
+      "last_seen_at": "2026-12-23T13:44:47.545Z",
       "status": "informativa",
       "priority": 73,
       "reasons": [
@@ -3721,11 +3697,11 @@
     },
     {
       "source": "github",
-      "title": "Codex CLI blocks authorized web application security testing and bug bounty prompts",
-      "url": "https://github.com/openai/codex/issues/70235",
-      "source_created_at": "2026-12-23T04:48:26Z",
-      "first_seen_at": "2026-12-23T05:58:13.195Z",
-      "last_seen_at": "2026-12-23T05:58:13.195Z",
+      "title": "[Bounty] Report parameter changes at the effective epoch - Protocol Parameter Alert",
+      "url": "https://github.com/alwaystrueio/devx-bounties/issues/24",
+      "source_created_at": "2026-12-23T13:29:29Z",
+      "first_seen_at": "2026-12-23T13:44:47.545Z",
+      "last_seen_at": "2026-12-23T13:44:47.545Z",
       "status": "informativa",
       "priority": 73,
       "reasons": [
@@ -3745,16 +3721,41 @@
     },
     {
       "source": "github",
-      "title": "[BOUNTY] Suggestion #1384",
-      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1483",
-      "source_created_at": "2026-12-22T22:41:23Z",
-      "first_seen_at": "2026-12-22T23:03:14.523Z",
-      "last_seen_at": "2026-12-22T23:03:14.523Z",
+      "title": "[Bounty] Look up a UTxO by transaction reference - Ogmios",
+      "url": "https://github.com/alwaystrueio/devx-bounties/issues/22",
+      "source_created_at": "2026-12-23T13:29:25Z",
+      "first_seen_at": "2026-12-23T13:44:47.545Z",
+      "last_seen_at": "2026-12-23T13:44:47.545Z",
       "status": "informativa",
       "priority": 73,
       "reasons": [
         "No aparece un importe publicado en el anuncio",
         "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[Bounty] Find unspent outputs for an address - Kupo",
+      "url": "https://github.com/alwaystrueio/devx-bounties/issues/21",
+      "source_created_at": "2026-12-23T13:29:22Z",
+      "first_seen_at": "2026-12-23T13:44:47.545Z",
+      "last_seen_at": "2026-12-23T13:44:47.545Z",
+      "status": "informativa",
+      "priority": 73,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
         "No cumple los criterios mínimos para priorización"
       ],
       "checks": {
