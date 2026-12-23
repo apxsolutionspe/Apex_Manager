@@ -1,16 +1,16 @@
 {
   "schema": "apex-crypto-health-v1",
-  "generated_at": "2026-12-22T22:07:43.363Z",
-  "observed_at": "2026-12-22T22:07:41.389Z",
+  "generated_at": "2026-12-23T02:33:10.951Z",
+  "observed_at": "2026-12-23T02:33:09.172Z",
   "automation": "bounded scheduled public-source monitoring; not unrestricted browsing",
   "health": {
     "sources_configured": 24,
-    "sources_read": 15,
-    "sources_unavailable": 9,
+    "sources_read": 14,
+    "sources_unavailable": 10,
     "failure_types": {
       "access_denied": 1,
       "upstream_error": 1,
-      "network_failure": 4,
+      "network_failure": 5,
       "size_limit": 2,
       "unexpected_type": 0,
       "other": 1
@@ -31,6 +31,10 @@
       {
         "source": "kraken-product",
         "reason": "other"
+      },
+      {
+        "source": "okx-help",
+        "reason": "network_failure"
       },
       {
         "source": "ethereum-grants",
@@ -57,10 +61,10 @@
     "native_classifier_confirmed": true
   },
   "triage": {
-    "announcements_seen": 41,
+    "announcements_seen": 36,
     "classified": {
       "security_blocked": 0,
-      "capital_or_trading": 11,
+      "capital_or_trading": 6,
       "historical_reference": 9,
       "work_or_security_review": 11,
       "project_grant_not_passive": 6,
