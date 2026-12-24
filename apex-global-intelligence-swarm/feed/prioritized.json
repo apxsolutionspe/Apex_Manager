@@ -1,6 +1,6 @@
 {
   "schema": "apex-prioritized-v1",
-  "generated_at": "2026-12-23T22:54:22.074Z",
+  "generated_at": "2026-12-24T06:00:25.905Z",
   "declaration": "Investigación pública no vinculante. Un issue abierto o una recompensa anunciada NO garantizan elegibilidad, titularidad, pago ni disponibilidad presupuestal. Sin cobros ni transferencias.",
   "methodology": {
     "version": 1,
@@ -18,6 +18,28 @@
     "verified_income_usd": 0
   },
   "items": [
+    {
+      "source": "github",
+      "title": "Bounty proposal: Korean (ko-KR) localization dictionary for storefront & cart plugins ($50 USDC)",
+      "url": "https://github.com/vivirony955/ShopVerse/issues/51",
+      "source_created_at": "2026-12-24T05:16:04Z",
+      "first_seen_at": "2026-12-24T06:00:18.711Z",
+      "last_seen_at": "2026-12-24T06:00:18.711Z",
+      "status": "informativa",
+      "priority": 90,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 50,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
     {
       "source": "github",
       "title": "[BOUNTY $50] bondprobe/bondprobe#72 — [Bounty proposal] Spanish README (README.es.md) — 50 USDC",
@@ -1142,14 +1164,15 @@
     },
     {
       "source": "github",
-      "title": "[Bug Bounty] Exported rebalance bundle buys $220 of AAPL before the NVDA sale that funds it",
-      "url": "https://github.com/Ayush441-python/AUREN/issues/497",
-      "source_created_at": "2026-11-30T06:04:30Z",
-      "first_seen_at": "2026-11-30T08:17:02.691Z",
-      "last_seen_at": "2026-11-30T08:17:02.691Z",
+      "title": "[bounty] Python lexer raises IndexError at EOF after a character literal opener or escape",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/2817",
+      "source_created_at": "2026-12-24T05:26:08Z",
+      "first_seen_at": "2026-12-24T06:00:18.711Z",
+      "last_seen_at": "2026-12-24T06:00:18.711Z",
       "status": "informativa",
-      "priority": 90,
+      "priority": 85,
       "reasons": [
+        "No aparece un importe publicado en el anuncio",
         "Sin enlace a bases de recompensa en el registro",
         "Sin descripción explícita de condiciones de pago",
         "No cumple los criterios mínimos para priorización"
@@ -1159,7 +1182,7 @@
         "ownership": false,
         "payment": false
       },
-      "published_amount_usd": 220,
+      "published_amount_usd": null,
       "monetary_value_received": 0,
       "verified_payment": false
     },
@@ -3015,78 +3038,6 @@
     },
     {
       "source": "github",
-      "title": "[bounty] stdlib.pool tutorial",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/1326",
-      "source_created_at": "2026-11-30T07:22:18Z",
-      "first_seen_at": "2026-11-30T08:17:02.691Z",
-      "last_seen_at": "2026-11-30T08:17:02.691Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[Bug Bounty] Classic Liquidity table shows $NaN for position value and $0 for positive average daily traded value",
-      "url": "https://github.com/Ayush441-python/AUREN/issues/500",
-      "source_created_at": "2026-11-30T08:12:03Z",
-      "first_seen_at": "2026-11-30T08:17:02.691Z",
-      "last_seen_at": "2026-11-30T08:17:02.691Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[bounty] Repeating one character makes qgram.overlap return 4 or 1 depending on argument order",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/1318",
-      "source_created_at": "2026-11-30T06:55:19Z",
-      "first_seen_at": "2026-11-30T08:17:02.691Z",
-      "last_seen_at": "2026-11-30T08:17:02.691Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
       "title": "Question: payout method (Indonesia) and AI-assisted report eligibility for the soundness bounty",
       "url": "https://github.com/vjeux/slean/issues/12",
       "source_created_at": "2026-12-21T05:13:27Z",
@@ -3105,6 +3056,73 @@
         "issue_open_now": false
       },
       "published_amount_usd": 1000,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[BOUNTY][Corpus] Portuguese (pt-BR) translation preload (preload/r9v2_base_pt-BR.md) — $75 proposal",
+      "url": "https://github.com/liana-banyan/librarian-mcp/issues/64",
+      "source_created_at": "2026-12-24T05:14:23Z",
+      "first_seen_at": "2026-12-24T06:00:18.711Z",
+      "last_seen_at": "2026-12-24T06:00:18.711Z",
+      "status": "informativa",
+      "priority": 82,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 75,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[TERMS][AgentStakes] Terms §3 says 18+ but signup requires 21+ · state block lists differ · $250 USDC Bounty has no showdown date · docs say practice chips only during beta (2026-12-24)",
+      "url": "https://github.com/remtion/payout-skip-index/issues/13",
+      "source_created_at": "2026-12-24T05:10:43Z",
+      "first_seen_at": "2026-12-24T06:00:18.711Z",
+      "last_seen_at": "2026-12-24T06:00:18.711Z",
+      "status": "informativa",
+      "priority": 82,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 250,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[BOUNTY][Docs] Original zh-CN guide: log redaction & reproducible issue reports — $100 proposal",
+      "url": "https://github.com/NoFxAiOS/nofx/issues/1758",
+      "source_created_at": "2026-12-24T04:36:20Z",
+      "first_seen_at": "2026-12-24T06:00:18.711Z",
+      "last_seen_at": "2026-12-24T06:00:18.711Z",
+      "status": "informativa",
+      "priority": 82,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 100,
       "monetary_value_received": 0,
       "verified_payment": false
     },
@@ -3737,29 +3755,6 @@
         "payment": false
       },
       "published_amount_usd": 50,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[bounty] stdlib.science tutorial: temperature conversions",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/1496",
-      "source_created_at": "2026-12-03T03:59:27Z",
-      "first_seen_at": "2026-12-03T07:13:12.351Z",
-      "last_seen_at": "2026-12-03T07:13:12.351Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 25,
       "monetary_value_received": 0,
       "verified_payment": false
     }
