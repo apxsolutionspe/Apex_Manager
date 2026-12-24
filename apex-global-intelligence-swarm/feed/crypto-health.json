@@ -1,14 +1,14 @@
 {
   "schema": "apex-crypto-health-v1",
-  "generated_at": "2026-12-24T03:25:57.458Z",
-  "observed_at": "2026-12-24T03:25:55.678Z",
+  "generated_at": "2026-12-24T11:39:46.492Z",
+  "observed_at": "2026-12-24T11:39:44.580Z",
   "automation": "bounded scheduled public-source monitoring; not unrestricted browsing",
   "health": {
     "sources_configured": 24,
-    "sources_read": 14,
-    "sources_unavailable": 10,
+    "sources_read": 13,
+    "sources_unavailable": 11,
     "failure_types": {
-      "access_denied": 1,
+      "access_denied": 2,
       "upstream_error": 1,
       "network_failure": 5,
       "size_limit": 2,
@@ -51,6 +51,10 @@
       {
         "source": "base-announcements",
         "reason": "network_failure"
+      },
+      {
+        "source": "hackenproof-bounties",
+        "reason": "access_denied"
       },
       {
         "source": "galxe-quests",
