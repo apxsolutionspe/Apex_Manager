@@ -1,6 +1,6 @@
 {
   "schema": "apex-prioritized-v1",
-  "generated_at": "2026-12-24T06:00:25.905Z",
+  "generated_at": "2026-12-24T13:49:36.845Z",
   "declaration": "Investigación pública no vinculante. Un issue abierto o una recompensa anunciada NO garantizan elegibilidad, titularidad, pago ni disponibilidad presupuestal. Sin cobros ni transferencias.",
   "methodology": {
     "version": 1,
@@ -12,8 +12,8 @@
   "summary": {
     "total_evaluated": 1200,
     "investigar": 0,
-    "informativa": 1150,
-    "descartar": 50,
+    "informativa": 1151,
+    "descartar": 49,
     "verified_payouts": 0,
     "verified_income_usd": 0
   },
@@ -1159,6 +1159,30 @@
         "payment": false
       },
       "published_amount_usd": 15,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[BOUNTY CLAIM]",
+      "url": "https://github.com/NoFxAiOS/nofx/issues/1767",
+      "source_created_at": "2026-12-24T12:17:25Z",
+      "first_seen_at": "2026-12-24T13:49:34.642Z",
+      "last_seen_at": "2026-12-24T13:49:34.642Z",
+      "status": "informativa",
+      "priority": 85,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
       "monetary_value_received": 0,
       "verified_payment": false
     },
@@ -2990,54 +3014,6 @@
     },
     {
       "source": "github",
-      "title": "Bounty #3 (Drop 1): make the Python and JavaScript verifiers disagree - note receipts, mandates, private envelopes",
-      "url": "https://github.com/fitzss/valun-open/issues/9",
-      "source_created_at": "2026-11-30T23:23:30Z",
-      "first_seen_at": "2026-12-01T01:58:44.165Z",
-      "last_seen_at": "2026-12-01T01:58:44.165Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "Bounty #2 (Drop 1): zero-plaintext private deal across agent frameworks - two agents, one owner mandate, one note passed on",
-      "url": "https://github.com/fitzss/valun-open/issues/8",
-      "source_created_at": "2026-11-30T23:23:28Z",
-      "first_seen_at": "2026-12-01T01:58:44.165Z",
-      "last_seen_at": "2026-12-01T01:58:44.165Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
       "title": "Question: payout method (Indonesia) and AI-assisted report eligibility for the soundness bounty",
       "url": "https://github.com/vjeux/slean/issues/12",
       "source_created_at": "2026-12-21T05:13:27Z",
@@ -3056,6 +3032,51 @@
         "issue_open_now": false
       },
       "published_amount_usd": 1000,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[BOUNTY][Docs] Simplified Chinese (zh-CN) MCP integration guide — x402/Base USDC quickstart ($50 proposal)",
+      "url": "https://github.com/Hobie1Kenobi/agentic-crypto-swarm-prototype/issues/50",
+      "source_created_at": "2026-12-24T13:24:10Z",
+      "first_seen_at": "2026-12-24T13:49:34.642Z",
+      "last_seen_at": "2026-12-24T13:49:34.642Z",
+      "status": "informativa",
+      "priority": 82,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 50,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[bounty] frame_of_reference tutorial - Lossless timestamp batch recovery",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/2837",
+      "source_created_at": "2026-12-24T12:14:22Z",
+      "first_seen_at": "2026-12-24T13:49:34.642Z",
+      "last_seen_at": "2026-12-24T13:49:34.642Z",
+      "status": "informativa",
+      "priority": 82,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 25,
       "monetary_value_received": 0,
       "verified_payment": false
     },
@@ -3732,29 +3753,6 @@
         "payment": false
       },
       "published_amount_usd": 50000,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "Bounty scope request: revalidate the legacy RTX 5080 Qwen3.5-9B 256K recipe",
-      "url": "https://github.com/sybil-solutions/local-ai-registry/issues/683",
-      "source_created_at": "2026-12-07T23:46:43Z",
-      "first_seen_at": "2026-12-08T01:57:52.594Z",
-      "last_seen_at": "2026-12-08T01:57:52.594Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 50,
       "monetary_value_received": 0,
       "verified_payment": false
     }
