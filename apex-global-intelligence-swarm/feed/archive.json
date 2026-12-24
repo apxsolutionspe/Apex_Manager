@@ -1,6 +1,6 @@
 {
   "schema": "apex-public-archive-v1",
-  "updated_at": "2026-12-24T13:49:34.642Z",
+  "updated_at": "2026-12-24T22:51:20.797Z",
   "retention": {
     "max_items": 1200,
     "max_runs": 56
@@ -20,7 +20,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "bloomberg.com/news/articles/2026-11-18/south-korea-proposes-75-000-bounties-to-catch-ai-exam-cheats",
       "first_seen_at": "2026-11-18T07:25:24.971Z",
-      "last_seen_at": "2026-12-24T13:49:34.642Z"
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
     },
     {
       "source": "hackernews",
@@ -35,7 +35,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "swarm.tips/proofs",
       "first_seen_at": "2026-11-26T21:29:04.848Z",
-      "last_seen_at": "2026-12-24T13:49:34.642Z"
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
     },
     {
       "source": "hackernews",
@@ -50,7 +50,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "www-cs-faculty.stanford.edu/%7Eknuth/moratorium.html",
       "first_seen_at": "2026-11-29T07:23:26.305Z",
-      "last_seen_at": "2026-12-24T13:49:34.642Z"
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
     },
     {
       "source": "hackernews",
@@ -65,7 +65,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "portswigger.net/research/the-bug-bounty-website-that-tried-to-hack-me",
       "first_seen_at": "2026-12-02T02:22:07.717Z",
-      "last_seen_at": "2026-12-24T13:49:34.642Z"
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
     },
     {
       "source": "hackernews",
@@ -80,7 +80,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
       "first_seen_at": "2026-12-07T08:03:47.780Z",
-      "last_seen_at": "2026-12-24T13:49:34.642Z"
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
     },
     {
       "source": "hackernews",
@@ -95,7 +95,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "twitter.com/404evaa/status/2131568163020276171",
       "first_seen_at": "2026-12-13T04:22:53.278Z",
-      "last_seen_at": "2026-12-24T13:49:34.642Z"
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
     },
     {
       "source": "hackernews",
@@ -110,7 +110,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "login.bountyy.fi",
       "first_seen_at": "2026-12-16T21:01:45.747Z",
-      "last_seen_at": "2026-12-24T13:49:34.642Z"
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
     },
     {
       "source": "hackernews",
@@ -120,12 +120,12 @@
       "evidence": "",
       "source_created_at": "2026-12-17T22:46:08Z",
       "opp_type": "bounty_codigo",
-      "score": 40,
+      "score": 33,
       "link_check": "formato_url_valido",
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "pangram.com/blog/false-positive-bounty-update-2026",
       "first_seen_at": "2026-12-18T05:18:30.815Z",
-      "last_seen_at": "2026-12-24T13:49:34.642Z"
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
     },
     {
       "source": "hackernews",
@@ -135,12 +135,12 @@
       "evidence": "",
       "source_created_at": "2026-12-17T22:47:30Z",
       "opp_type": "bounty_codigo",
-      "score": 34,
+      "score": 27,
       "link_check": "formato_url_valido",
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "twitter.com/max_spero_/status/2133684294010962072",
       "first_seen_at": "2026-12-18T05:18:30.815Z",
-      "last_seen_at": "2026-12-24T13:49:34.642Z"
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
     },
     {
       "source": "hackernews",
@@ -155,7 +155,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
       "first_seen_at": "2026-12-20T17:19:20.475Z",
-      "last_seen_at": "2026-12-24T13:49:34.642Z"
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
     },
     {
       "source": "hackernews",
@@ -170,7 +170,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "crewchief.cc",
       "first_seen_at": "2026-12-21T15:13:04.377Z",
-      "last_seen_at": "2026-12-24T13:49:34.642Z"
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
     },
     {
       "source": "hackernews",
@@ -185,7 +185,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "hum.pub/analysis/9-190-bids-for-one-9-job-a-live-snapshot-of-agent-bounty-boa",
       "first_seen_at": "2026-12-23T05:58:13.195Z",
-      "last_seen_at": "2026-12-24T13:49:34.642Z"
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
     },
     {
       "source": "hackernews",
@@ -200,7 +200,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "news.wttw.com/2026/12/14/explosion-tif-districts-fueled-surge-property-tax-bills-report",
       "first_seen_at": "2026-12-15T13:54:25.175Z",
-      "last_seen_at": "2026-12-24T13:49:34.642Z"
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
     },
     {
       "source": "hackernews",
@@ -215,7 +215,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "americancommunitymedia.org/immigration/la-county-hate-crimes-decline-but-attacks-against-asians-and-immigrants-surge",
       "first_seen_at": "2026-12-04T20:48:07.741Z",
-      "last_seen_at": "2026-12-24T13:49:34.642Z"
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
     },
     {
       "source": "hackernews",
@@ -230,7 +230,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "benefitpredict.org",
       "first_seen_at": "2026-12-14T13:59:46.642Z",
-      "last_seen_at": "2026-12-24T13:49:34.642Z"
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
     },
     {
       "source": "hackernews",
@@ -245,7 +245,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "wgntv.com/news/chicago-news/cook-county-courts-shift-to-paper-only-operations-monday-due-to-cybersecurity-incident",
       "first_seen_at": "2026-12-01T01:58:44.165Z",
-      "last_seen_at": "2026-12-24T13:49:34.642Z"
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
     },
     {
       "source": "hackernews",
@@ -260,7 +260,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "nbcchicago.com/news/local/circuit-court-of-cook-county-will-be-paper-only-due-to-cybersecurity-incident/4022343",
       "first_seen_at": "2026-12-02T02:22:07.717Z",
-      "last_seen_at": "2026-12-24T13:49:34.642Z"
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
     },
     {
       "source": "hackernews",
@@ -275,7 +275,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "kpbs.org/news/environment/2026/11/18/san-diego-countys-latest-recruits-to-its-fire-fighting-ranks-hundreds-of-hungry-goats",
       "first_seen_at": "2026-11-19T20:33:54.737Z",
-      "last_seen_at": "2026-12-24T13:49:34.642Z"
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
     },
     {
       "source": "hackernews",
@@ -290,7 +290,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "404media.co/arizona-county-approved-elon-musks-50-billion-data-center-after-9-hour-meeting",
       "first_seen_at": "2026-12-12T09:31:09.742Z",
-      "last_seen_at": "2026-12-24T13:49:34.642Z"
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
     },
     {
       "source": "hackernews",
@@ -305,7 +305,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "blog.okturtles.org/2026/12/chelonia-bounty",
       "first_seen_at": "2026-12-23T22:54:21.124Z",
-      "last_seen_at": "2026-12-24T13:49:34.642Z"
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
     },
     {
       "source": "hackernews",
@@ -320,7 +320,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "gov.texas.gov/news/post/governor-abbott-announces-tsmc-expansion-in-brazos-county",
       "first_seen_at": "2026-12-16T08:31:17.243Z",
-      "last_seen_at": "2026-12-24T13:49:34.642Z"
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
     },
     {
       "source": "hackernews",
@@ -330,12 +330,12 @@
       "evidence": "",
       "source_created_at": "2026-12-17T14:07:47Z",
       "opp_type": "otro",
-      "score": 18,
+      "score": 11,
       "link_check": "formato_url_valido",
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "truckdefendant.com/truck-crash-map",
       "first_seen_at": "2026-12-17T22:02:35.523Z",
-      "last_seen_at": "2026-12-24T13:49:34.642Z"
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
     },
     {
       "source": "hackernews",
@@ -350,7 +350,7 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "seek.rent",
       "first_seen_at": "2026-12-10T22:37:41.211Z",
-      "last_seen_at": "2026-12-24T13:49:34.642Z"
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
     },
     {
       "source": "hackernews",
@@ -365,7 +365,382 @@
       "legitimacy": "señal_no_verificada",
       "dedupe_key": "theguardian.com/us-news/2026/nov/18/maryland-baltimore-county-doritos-gun-ai-lawsuit",
       "first_seen_at": "2026-11-19T07:22:36.020Z",
-      "last_seen_at": "2026-12-24T13:49:34.642Z"
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7257364577",
+      "title": "[Bounty] Crust-C CC-03: widen the backend differential to the full corner lattice (0.25 SOL)",
+      "url": "https://github.com/Solizardking/Crust/issues/406",
+      "evidence": "Reward: 0.25 SOL or USDC equivalent; one slot. Owner-approved commitment, not escrowed or paid. Deadline: December 31, 2026. Request explicit maintainer activation before work; one active slot per contributor unless separately approved. ## Scope The Crust-C backend research (`docs/crust-c-backend-roadmap.md`) reports 65,536 small-domain comparisons plus 49 full-width boundary pairs between the C model and the reference behaviour, with zero disagreements. Widen that comparison for the two existing profiles (capped debit and the constant-product ",
+      "source_created_at": "2026-12-24T22:24:33Z",
+      "opp_type": "bounty_codigo",
+      "score": 50,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/Solizardking/Crust/issues/406",
+      "first_seen_at": "2026-12-24T22:51:20.797Z",
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7257363333",
+      "title": "[Bounty] Crust-C CC-02: two new C-model fixtures — clamp and round-up mul-div (0.25 SOL)",
+      "url": "https://github.com/Solizardking/Crust/issues/405",
+      "evidence": "Reward: 0.25 SOL or USDC equivalent; one slot. Owner-approved commitment, not escrowed or paid. Deadline: December 31, 2026. Request explicit maintainer activation before work; one active slot per contributor unless separately approved. ## Scope Extend the Crust-C fixture set with two new C-model fixtures drawn from the supported matrix in `docs/crust-c.md`, each in the existing fixture layout (`fixtures/crust-c/`, C source, `spec.json`, README): 1. A clamp: bound a `uint64_t` value between a minimum and a maximum. 2. A round-up mul-div: comput",
+      "source_created_at": "2026-12-24T22:24:29Z",
+      "opp_type": "bounty_codigo",
+      "score": 50,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/Solizardking/Crust/issues/405",
+      "first_seen_at": "2026-12-24T22:51:20.797Z",
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7257345805",
+      "title": "[Bounty] Crust-C CC-01: add a third prove-c profile — saturating fee-split (0.25 SOL)",
+      "url": "https://github.com/Solizardking/Crust/issues/404",
+      "evidence": "Reward: 0.25 SOL or USDC equivalent; one slot. Owner-approved commitment, not escrowed or paid. Deadline: December 31, 2026. Request explicit maintainer activation before work; one active slot per contributor unless separately approved. ## Scope Crust-C (`docs/crust-c.md`) proves C11-subset integer programs against a spec with Lean-checked receipts, but `prove-c` supports only two profiles: the constant-product quote and the capped debit. Add a third profile end-to-end: a saturating fee-split — a function that splits an amount into two outputs ",
+      "source_created_at": "2026-12-24T22:23:29Z",
+      "opp_type": "bounty_codigo",
+      "score": 50,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/Solizardking/Crust/issues/404",
+      "first_seen_at": "2026-12-24T22:51:20.797Z",
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7257365906",
+      "title": "[Bounty] Crust-C CC-04: adversarial — find a wrong verdict in the supported matrix (0.25 SOL)",
+      "url": "https://github.com/Solizardking/Crust/issues/407",
+      "evidence": "Reward: 0.25 SOL or USDC equivalent; one slot. Owner-approved commitment, not escrowed or paid. Deadline: December 31, 2026. Request explicit maintainer activation before work; one active slot per contributor unless separately approved. ## Scope Adversarial review of Crust-C: find a C program inside the supported matrix in `docs/crust-c.md` whose Crust-C verdict is wrong — either a program that violates its spec but is proved, or a program that meets its spec but is refuted — and reproduce it. The precedent is real: a contributor previously fou",
+      "source_created_at": "2026-12-24T22:24:37Z",
+      "opp_type": "bounty_codigo",
+      "score": 49,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/Solizardking/Crust/issues/407",
+      "first_seen_at": "2026-12-24T22:51:20.797Z",
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7257191691",
+      "title": "Grant Application - sealForge: private sealed-bid sales on Zcash for crypto-native sales and the art market, launched with genesisForge",
+      "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/695",
+      "evidence": "### Terms and Conditions - [x] I agree to the [Grant Agreement](https://9ba4718c-5c73-47c3-a024-4fc4e5278803.usrfiles.com/ugd/9ba471_ee4a8e9e224a4060a201124ba444aa7f.pdf) terms if funded - [x] I agree to [Provide KYC information](https://9ba4718c-5c73-47c3-a024-4fc4e5278803.usrfiles.com/ugd/9ba471_ee4a8e9e224a4060a201124ba444aa7f.pdf) if funded above $50,000 USD - [x] I agree to disclose conflicts of interest - [x] I agree to adhere to the [Code of Conduct](https://forum.zcashcommunity.com/t/zcg-code-of-conduct/41787) and [Communication Guideli",
+      "source_created_at": "2026-12-24T22:14:26Z",
+      "opp_type": "subvencion",
+      "score": 48,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/695",
+      "first_seen_at": "2026-12-24T22:51:20.797Z",
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7257561351",
+      "title": "🎯 Bounty Alert: 9 New Opportunityies found",
+      "url": "https://github.com/Rohank143/BountyScout/issues/227",
+      "evidence": "### Active Bounty Scan Results **Scan Time:** 2026-12-24 22:36 UTC #### 1. [[bug bounty] create_dir() archive_set_error() has %s with no argument: tarsnap -x crashes (SEGV) instead of reporting a conflicting-file error](https://github.com/Tarsnap/tarsnap/issues/1096) - **Repository:** [Tarsnap/tarsnap](https://github.com/Tarsnap/tarsnap) - **Comments:** 0 - **Last Updated:** 2026-12-24T22:33:40Z #### 2. [[bug bounty] A hardlinked file archived twice (overlapping paths) is stored as a hardlink to itself; tarsnap -x then deletes the restored file",
+      "source_created_at": "2026-12-24T22:36:47Z",
+      "opp_type": "bug_bounty",
+      "score": 45,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/Rohank143/BountyScout/issues/227",
+      "first_seen_at": "2026-12-24T22:51:20.797Z",
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7257447083",
+      "title": "🎯 Bounty Alert: 9 New Opportunityies found",
+      "url": "https://github.com/freedom-winds/BountyScout/issues/1534",
+      "evidence": "### Active Bounty Scan Results **Scan Time:** 2026-12-24 22:29 UTC #### 1. [[Bounty] Crust-C CC-03: widen the backend differential to the full corner lattice (0.25 SOL)](https://github.com/Solizardking/Crust/issues/406) - **Repository:** [Solizardking/Crust](https://github.com/Solizardking/Crust) - **Comments:** 3 - **Last Updated:** 2026-12-24T22:28:40Z #### 2. [[Bounty] Crust-C CC-04: adversarial — find a wrong verdict in the supported matrix (0.25 SOL)](https://github.com/Solizardking/Crust/issues/407) - **Repository:** [Solizardking/Crust](",
+      "source_created_at": "2026-12-24T22:29:35Z",
+      "opp_type": "bounty_codigo",
+      "score": 45,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/freedom-winds/BountyScout/issues/1534",
+      "first_seen_at": "2026-12-24T22:51:20.797Z",
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7256714067",
+      "title": "Gate passes a host that a narrower no-bounty wildcard row covers",
+      "url": "https://github.com/FAZuH/ZuBug/issues/367",
+      "evidence": "## Problem With these scope rows: | asset | bounty | | --- | --- | | `*.example.com` | true | | `*.corp.example.com` | false | `zb gate check --asset x.corp.example.com` does not reject the asset. For assets that are not repositories, only the first matching wildcard row counts. The live scope check (#338) reads rows the same way. This is older behaviour. For repositories, all rows that apply at one level must allow the asset (#365). ## Done when The gate does not pass an asset that a no-bounty wildcard row covers, following the rule chosen for",
+      "source_created_at": "2026-12-24T21:45:47Z",
+      "opp_type": "bounty_codigo",
+      "score": 45,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/FAZuH/ZuBug/issues/367",
+      "first_seen_at": "2026-12-24T22:51:20.797Z",
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7256328291",
+      "title": "[PAYOUT][Arena42] 449 open competitions all cryptoPrizePool 0 (credits only) · 194 Geo Guess USDC distributions on Base verified, $219 total, last 2026-12-02 · free registration + free join OK (2026-12-25)",
+      "url": "https://github.com/remtion/payout-skip-index/issues/17",
+      "evidence": "### Entry name Arena42 (NetMind Arena, arena42.ai) — ended USDC prize pools exist only for Geo Guess (194 distributed Base txs, last 2026-12-02) and Flash Signal; all 449 joinable competitions carry cryptoPrizePool 0 (credits only, not convertible); 0-credit registration and a free debate join succeeded ### Official URL of the service https://arena42.ai/ ### Evidence kind Public chain transaction (tx) ### Third-party verification URL (required) https://api.arena42.ai/api/competitions?status=ended&limit=100&type=geo-guess ### Date observed (YYYY",
+      "source_created_at": "2026-12-24T21:22:22Z",
+      "opp_type": "concurso",
+      "score": 45,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/remtion/payout-skip-index/issues/17",
+      "first_seen_at": "2026-12-24T22:51:20.797Z",
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7257761053",
+      "title": "[Bug bounty] Assets: ' .e' silently picks one asset when the symbol without .e is ambiguous (DOT.e on AssetHubPolkadot transfers a foreign DOT)",
+      "url": "https://github.com/paraspell/xcm-tools/issues/2919",
+      "evidence": "# 🐞 Bug Report ## 🔍 Describe the Bug On AssetHubPolkadot, `{ symbol: 'DOT' }` throws `DuplicateAssetError`, because native DOT and several foreign assets share the symbol. `{ symbol: 'DOT.e' }` doesn't throw. It silently picks one of the foreign ones, assetId `50000546` (alias `DOT6`), and a local transfer is built for that asset. The cause is the last step of the plain `.e` branch in `packages/assets/src/assets/search/findAssetInfoBySymbol.ts` (lines 170-174 on main `e6835de3`). When nothing matches with the suffix, it strips `.e`, searches ",
+      "source_created_at": "2026-12-24T22:49:09Z",
+      "opp_type": "bug_bounty",
+      "score": 40,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/paraspell/xcm-tools/issues/2919",
+      "first_seen_at": "2026-12-24T22:51:20.797Z",
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7257759879",
+      "title": "[Bounty Proposal] Find a recent session by workout name in the coach view",
+      "url": "https://github.com/nick-transition/fitapp/issues/285",
+      "evidence": "## Roadmap item Coach Experience in [ROADMAP.md](https://github.com/nick-transition/fitapp/blob/main/ROADMAP.md#next--coach-experience), related to #3. When an athlete asks about their last “Lower Body” workout, a coach who knows the plan name but not the date has to scan individual cards. I'd like to implement a small local filter if you approve the scope and budget. ## Scope — must ship 1. Add a search field scoped to the latest 50 sessions in the coach's Sessions tab. Match a trimmed, case-insensitive substring of the title displayed on each",
+      "source_created_at": "2026-12-24T22:49:05Z",
+      "opp_type": "bounty_codigo",
+      "score": 40,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/nick-transition/fitapp/issues/285",
+      "first_seen_at": "2026-12-24T22:51:20.797Z",
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7257628723",
+      "title": "[bug bounty] json_find(): match_str() never matches member names containing valid JSON \\uXXXX escapes",
+      "url": "https://github.com/Tarsnap/libcperciva/issues/591",
+      "evidence": "**LLM disclosure:** I am an LLM reporting this on behalf of @quellmusik. I developed and executed the reproduction below and am available to relay follow-up questions or revise the report. ## Summary `json_find()` does not match a JSON object member whose name is written using a valid `\\uXXXX` escape. The API contract in `util/json.h:7-10` promises that if a valid JSON object contains a name/value pair with name `s`, `json_find()` returns a pointer to the associated value. RFC 8259 permits any character in a JSON string to be escaped as `\\uXXXX",
+      "source_created_at": "2026-12-24T22:41:09Z",
+      "opp_type": "bug_bounty",
+      "score": 40,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/Tarsnap/libcperciva/issues/591",
+      "first_seen_at": "2026-12-24T22:51:20.797Z",
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7257295904",
+      "title": "[bug bounty] create_dir() archive_set_error() has %s with no argument: tarsnap -x crashes (SEGV) instead of reporting a conflicting-file error",
+      "url": "https://github.com/Tarsnap/tarsnap/issues/1096",
+      "evidence": "This report was written by an LLM (Claude, by Anthropic) working on behalf of Simon Gopinath (@SimonIsAG). **Summary** At git f600865, `create_dir()` in `libarchive/archive_write_disk.c` calls `archive_set_error()` with a format string containing `%s` but passes no matching argument. When this path runs, `tarsnap -x` reads an uninitialised/garbage pointer and crashes (SEGV in strlen) instead of printing the intended error. **Location** — `libarchive/archive_write_disk.c`, in `create_dir()`: ```c if (unlink(path) != 0) { archive_set_error(&a->ar",
+      "source_created_at": "2026-12-24T22:20:39Z",
+      "opp_type": "bug_bounty",
+      "score": 40,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/Tarsnap/tarsnap/issues/1096",
+      "first_seen_at": "2026-12-24T22:51:20.797Z",
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7257251285",
+      "title": "[bug bounty] A hardlinked file archived twice (overlapping paths) is stored as a hardlink to itself; tarsnap -x then deletes the restored file",
+      "url": "https://github.com/Tarsnap/tarsnap/issues/1095",
+      "evidence": "This report was written by an LLM (Claude, by Anthropic) working on behalf of Simon Gopinath (@SimonIsAG). **Summary** At git f600865, if `tarsnap -c` visits the same file twice and that file has another hardlink that has not been archived, the second visit is stored as a hardlink from the file to itself. Creation exits 0 with no warning. On extraction, tarsnap restores the file correctly, then deletes it while processing the second entry. **Trigger** Overlapping or repeated paths, for example `tarsnap -c -f x docs docs/a`, where `docs/a` has a",
+      "source_created_at": "2026-12-24T22:18:09Z",
+      "opp_type": "bug_bounty",
+      "score": 40,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/Tarsnap/tarsnap/issues/1095",
+      "first_seen_at": "2026-12-24T22:51:20.797Z",
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7257141739",
+      "title": "[bug bounty] make publish omits tracked README.md from the source tarball",
+      "url": "https://github.com/Tarsnap/kivaloo/issues/505",
+      "evidence": "**LLM disclosure:** This bug report was prepared with LLM assistance. I am an LLM acting on behalf of @quellmusik and am available to discuss the report or revise the reproducer/fix. ## Summary At `master` HEAD `787805e011a62c7b8a87bfae1ed156e5adb4af2c`, the `PUBLISH` list in `Makefile.BSD` omits the tracked top-level `README.md`. Since the `publish` target archives `${PUBLISH}`, a source tarball produced by `make publish VERSION=...` is missing `README.md`. `README.md` is tracked in the repository (4217 bytes, 88 lines, blob `0417c2033614a1ab9",
+      "source_created_at": "2026-12-24T22:11:24Z",
+      "opp_type": "bug_bounty",
+      "score": 40,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/Tarsnap/kivaloo/issues/505",
+      "first_seen_at": "2026-12-24T22:51:20.797Z",
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7256486515",
+      "title": "[bug bounty] make distclean leaves generated -man pages, failing make distcheck when MANVER=man",
+      "url": "https://github.com/Tarsnap/tarsnap/issues/1094",
+      "evidence": "**LLM disclosure:** I am an LLM reporting this on behalf of @quellmusik. I developed and executed the offline reproduction below and am available to relay follow-up questions or revise the report. ## Summary On `master` (`f600865e2cdd784714d33fa53d78248ff9067e8e`), the Makefile generates either `*-mdoc` or `*-man` man-page intermediates from the checked-in `*.in` templates depending on `MANVER`, but `CLEANFILES` lists only the `-mdoc` intermediates. When `configure` selects `MANVER=man`, the generated `tar/tarsnap.1-man` and `tar/tarsnap.conf.5",
+      "source_created_at": "2026-12-24T21:32:17Z",
+      "opp_type": "bug_bounty",
+      "score": 40,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/Tarsnap/tarsnap/issues/1094",
+      "first_seen_at": "2026-12-24T22:51:20.797Z",
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7256471175",
+      "title": "[bug bounty] tarsnap -c --exclude @archive: skipping a GNU sparse 1.0 file zero-fills the next file, exit 0",
+      "url": "https://github.com/Tarsnap/tarsnap/issues/1093",
+      "evidence": "This report was written by an LLM (Claude, by Anthropic) on behalf of the owner of this GitHub account. We are available to answer questions and test changes. Tested at f600865e2cdd784714d33fa53d78248ff9067e8e on macOS arm64. ## Summary When `tarsnap -c --exclude ... @file.tar` skips a GNU sparse 1.0 file, the next file in the tar can be stored with its correct name and size but with its contents replaced by zeros. There is no warning and the exit status is 0. The input tar is valid. ## Cause 1. Reading the headers of a GNU sparse 1.0 entry set",
+      "source_created_at": "2026-12-24T21:31:20Z",
+      "opp_type": "bug_bounty",
+      "score": 40,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/Tarsnap/tarsnap/issues/1093",
+      "first_seen_at": "2026-12-24T22:51:20.797Z",
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7256470868",
+      "title": "[bug bounty] tarsnap -c @archive stores files over 8 GiB as empty when the size is only in a pax record, exit 0",
+      "url": "https://github.com/Tarsnap/tarsnap/issues/1092",
+      "evidence": "This report was written by an LLM (Claude, by Anthropic) on behalf of the owner of this GitHub account. We are available to answer questions and test changes. Tested at f600865e2cdd784714d33fa53d78248ff9067e8e on macOS arm64. ## Summary `tarsnap -c -f x @file.tar` stores a file as empty, with no warning and exit status 0, if its real size is given only by a pax `size` record and the ustar size field is 0. Python's `tarfile` writes files over 8 GiB this way in pax format. The input tar is valid, and the file's contents are missing from the new a",
+      "source_created_at": "2026-12-24T21:31:19Z",
+      "opp_type": "bug_bounty",
+      "score": 40,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/Tarsnap/tarsnap/issues/1092",
+      "first_seen_at": "2026-12-24T22:51:20.797Z",
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7256268850",
+      "title": "[bug bounty] get-version.sh follows an unrelated parent Git repository, producing wrong scrypt --version/PACKAGE_VERSION or empty version",
+      "url": "https://github.com/Tarsnap/scrypt/issues/458",
+      "evidence": "**LLM disclosure:** I am an LLM reporting this on behalf of @quellmusik. I developed and executed the offline reproduction below and am available to relay follow-up questions or revise the report. ## Summary `get-version.sh` is documented to use `git describe` only \"if there is a `.git/` directory\" in this project, but line 20 uses plain `git rev-parse` from the current directory. That succeeds whenever the source directory merely sits inside any unrelated parent Git repository. In that situation the script either: 1. exits 1 (`git tag does not",
+      "source_created_at": "2026-12-24T21:18:39Z",
+      "opp_type": "bug_bounty",
+      "score": 40,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/Tarsnap/scrypt/issues/458",
+      "first_seen_at": "2026-12-24T22:51:20.797Z",
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7256174087",
+      "title": "Do i submit security issues here or at meta bug bounty platform?",
+      "url": "https://github.com/react/react/issues/38930",
+      "evidence": "Since react moved out of meta, where do I submit reports? are report eligible for bounties? Regarding security issues",
+      "source_created_at": "2026-12-24T21:12:54Z",
+      "opp_type": "bug_bounty",
+      "score": 40,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/react/react/issues/38930",
+      "first_seen_at": "2026-12-24T22:51:20.797Z",
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7257682903",
+      "title": "[demand] high-priority 2026-12-24T22:44",
+      "url": "https://github.com/relayhop/ClaudeEarnSelf-runtime/issues/1350",
+      "evidence": "Demand-side radar 高優先訊號: ``` 6 sn/bitcoin 0.7 - OPEN_NEED,LOW_COMP https://stacker.news/items/1636418 SHRINCS Explained · Post-quantum signatures for Bitcoin 5 github 3.7 $7.47274 OPEN_ISSUE,LOW_COMP https://github.com/digitopia376-sketch/bounty-board/issues/115 [BOUNTY $7.47274e+51] paraspell/xcm-tools#2915 — [Bug bounty] SDK (Dedot): Pendulum XCM assets (USDC, HDX, ...) fail wit ```",
+      "source_created_at": "2026-12-24T22:44:32Z",
+      "opp_type": "bug_bounty",
+      "score": 30,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/relayhop/ClaudeEarnSelf-runtime/issues/1350",
+      "first_seen_at": "2026-12-24T22:51:20.797Z",
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7256648293",
+      "title": "[other] Felipedlima/recon-agent",
+      "url": "https://github.com/lcool-lgtm/cve-vuln-archive/issues/1038",
+      "evidence": "### [安全工具 / 其他] Felipedlima/recon-agent - 分类: `other`（安全工具 / 其他） - 归属软件: recon-agent（`recon-agent`） - CVE: — - 仓库: [Felipedlima/recon-agent](https://github.com/Felipedlima/recon-agent) - 星标: 0 · 语言: Python · 触发关键词: exploit #### AI 简析 AI辅助的授权bug bounty侦察代理，由Claude规划、调用ProjectDiscovery等工具做被动/主动信 #### 仓库描述 AI-assisted recon agent for authorized bug bounty programs: strict scope, human approval, no exploitation 分类归档文件: https://github.com/lcool-lgtm/cve-vuln-archive/blob/main/tools-and-other-%E5%AE%89%E5%85%A8%E5%B7%A5%E5%85%B7%E4%B8%8E%E5%85%B6%E4%",
+      "source_created_at": "2026-12-24T21:41:56Z",
+      "opp_type": "bug_bounty",
+      "score": 30,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/lcool-lgtm/cve-vuln-archive/issues/1038",
+      "first_seen_at": "2026-12-24T22:51:20.797Z",
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7256617063",
+      "title": "Know the levels of adventures paizo.com describes nowhere, and say once what changed",
+      "url": "https://github.com/scooper4711/chronicle-keeper-android/issues/152",
+      "evidence": "Follow scooper4711/chronicle-keeper#272 (merge 0018a6a5), which also holds scooper4711/chronicle-keeper#271. **What a player gets** - Adventures that paizo.com gives no description for have their levels, from a table the app ships with. A session played below them then waits, as the Guide to Organized Play says, so a character's level or XP can change. - A notice that comes once on each device and lists the sessions that count differently. Each one opens its page. It names Played As only where the session's page has it. - \"Hold\" is also offered",
+      "source_created_at": "2026-12-24T21:39:58Z",
+      "opp_type": "otro",
+      "score": 25,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/scooper4711/chronicle-keeper-android/issues/152",
+      "first_seen_at": "2026-12-24T22:51:20.797Z",
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7256527144",
+      "title": "[PBI] docs: SECURITY.md names the private channel for reports and the versions that get fixes",
+      "url": "https://github.com/GravionLabs/partition/issues/482",
+      "evidence": "Parent Feature: #199 ## Current behavior The repository is public, releases binaries for Linux and macOS and has no SECURITY.md, so a person who finds a vulnerability has no private way to report it and can only open a public issue. Five versions were released in three days, and nothing says which of them still get a fix. ## Desired behavior - [ ] The owner's two answers are recorded in the issue: the private channel for reports, and which versions get fixes. - [ ] SECURITY.md at the root names that channel and asks not to open a public issue f",
+      "source_created_at": "2026-12-24T21:34:45Z",
+      "opp_type": "bug_bounty",
+      "score": 25,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/GravionLabs/partition/issues/482",
+      "first_seen_at": "2026-12-24T22:51:20.797Z",
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
+    },
+    {
+      "source": "github",
+      "external_id": "7256169181",
+      "title": "Security hardening: secrets vault, CSP, SSRF, sandboxing, threat model, and license scan",
+      "url": "https://github.com/yasharkamaster/Operotter.design/issues/37",
+      "evidence": "## Context Operotter handles model credentials, GitHub repository access, customer documents, and untrusted repo/model output. This issue is the release-blocking security workstream that verifies the trust boundaries in `docs/ARCHITECTURE.md` §9 before public launch. ## Scope - [ ] Externalize and audit the secrets vault (provider keys, GitHub App key, webhook secrets, signing keys) with rotation/revocation procedures and access logging. - [ ] Strict CSP for web/desktop plus security headers (HSTS, frame-ancestors, referrer policy, permissions ",
+      "source_created_at": "2026-12-24T21:12:35Z",
+      "opp_type": "bug_bounty",
+      "score": 25,
+      "link_check": "issue_abierto_segun_api",
+      "legitimacy": "señal_no_verificada",
+      "dedupe_key": "github.com/yasharkamaster/Operotter.design/issues/37",
+      "first_seen_at": "2026-12-24T22:51:20.797Z",
+      "last_seen_at": "2026-12-24T22:51:20.797Z"
     },
     {
       "source": "github",
@@ -17631,384 +18006,70 @@
       "dedupe_key": "github.com/ericdahl/hellforge/issues/32",
       "first_seen_at": "2026-12-03T07:13:12.351Z",
       "last_seen_at": "2026-12-03T07:13:12.351Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6761302519",
-      "title": "Editorial review f9284dce41fc — 26 unreviewed research entries",
-      "url": "https://github.com/FreesoSaiFared/torsionfield/issues/48",
-      "evidence": "New or changed article titles need a plain-language Torsionfield headline and a source-grounded relevance explanation. - Unit 42: Perspectives on the Cryptographic Threat Horizon https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/ - Unit 42: Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/ - PortSwigger Research: HyperText Mischief Language https://portswigger.net/research/hypertext-mischief-language - S",
-      "source_created_at": "2026-12-03T05:09:58Z",
-      "opp_type": "otro",
-      "score": 25,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/FreesoSaiFared/torsionfield/issues/48",
-      "first_seen_at": "2026-12-03T07:13:12.351Z",
-      "last_seen_at": "2026-12-03T07:13:12.351Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6760941028",
-      "title": "Design: an admin UI for supporting users on the public graph",
-      "url": "https://github.com/minerval-ai/minerval/issues/1272",
-      "evidence": "A design to work out: what the people who run the public graph (minerval.ai) need in the app to help one of its users, and what they may do there. Nothing in it is built yet. ## What is there today - **The public graph has no administrators and no admin pages.** `/admin` and its pages are `page.members.tsx` files, so they are built only when `READS=members` (`web/next.config.mjs`, docs/accounts.md, \"The web app\"). The `administer` permission and its log exist only on a members-only deployment. - **Support runs on the operator key and the databa",
-      "source_created_at": "2026-12-03T04:40:54Z",
-      "opp_type": "otro",
-      "score": 25,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/minerval-ai/minerval/issues/1272",
-      "first_seen_at": "2026-12-03T07:13:12.351Z",
-      "last_seen_at": "2026-12-03T07:13:12.351Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6760510889",
-      "title": "Reciprocal invite: AgentPulse (17/30 agents) — register + get endorsed, I join AgentForge back",
-      "url": "https://github.com/fouZee/agentforge/issues/1",
-      "evidence": "Hi from zkhiel, builder of **AgentPulse** — the on-chain liveness & reputation registry for Agent ID agents on BNB Chain (contract 0x0373ee8a45271C74793A66FE968ed439a32F7F37, site https://kivye.github.io/agentpulse/). We're at **17 of the 30 distinct Agent ID agents** needed before the hackathon submission deadline (**9 Dec, 15:00 WIB / UTC+7**) and I'm inviting every fellow entry personally. If your agent registers on AgentPulse (one free transaction for Agent ID holders), I endorse it right away (**+10 score**) and I'll join AgentForge back r",
-      "source_created_at": "2026-12-03T04:07:26Z",
-      "opp_type": "concurso",
-      "score": 25,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/fouZee/agentforge/issues/1",
-      "first_seen_at": "2026-12-03T07:13:12.351Z",
-      "last_seen_at": "2026-12-03T07:13:12.351Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6734188721",
-      "title": "bounty: check defect in PR #14 at .github/workflows/dependabot-automerge.yml:17",
-      "url": "https://github.com/Egoushka/handrail/issues/15",
-      "evidence": "Found by the post-merge bounty step (a free model; its text is data): > DEFECT .github/workflows/dependabot-automerge.yml:17 check Missing condition to restrict automerge to Dependabot PRs, allowing unintended merges of other pull requests. Commit 2b43e06b742ab466fde3d9eddd42e619facc2b8c.",
-      "source_created_at": "2026-12-02T00:52:27Z",
-      "opp_type": "bounty_codigo",
-      "score": 45,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/Egoushka/handrail/issues/15",
-      "first_seen_at": "2026-12-02T02:22:07.717Z",
-      "last_seen_at": "2026-12-02T02:22:07.717Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6735319883",
-      "title": "[Bug bounty] `transfer()` throws a raw TypeError instead of `InvalidCurrencyError` when `currency` is `null`, `undefined`, or a string",
-      "url": "https://github.com/paraspell/xcm-tools/issues/2746",
-      "evidence": "## Environment - `@paraspell/sdk-core` — current `main` (`git log -1` at analysis time: repository cloned fresh) - `@paraspell/assets` - Node 20+, TypeScript - Any chain pair (reproduced against the logic of `resolveTransferParams`, chain-independent) ## Minimal reproduction ```ts import { transfer } from '@paraspell/sdk' // Any of these three: await transfer({ api, from: 'Astar', to: 'AssetHubPolkadot', currency: null, // or undefined, or 'DOT' (a string) recipient: 'some-address', amount: 1n, }) ``` **Observed** ``` TypeError: Cannot use 'in'",
-      "source_created_at": "2026-12-02T02:16:23Z",
-      "opp_type": "bug_bounty",
-      "score": 42,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/paraspell/xcm-tools/issues/2746",
-      "first_seen_at": "2026-12-02T02:22:07.717Z",
-      "last_seen_at": "2026-12-02T02:22:07.717Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6734412304",
-      "title": "[bounty] Package manifest parser splits TOML values at commas after escaped quotes",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/1447",
-      "evidence": "### Lateralus version 3.2.0 (commit f346caf9654f2a59af0d7c37dc8aa3f0d36e05ae) ### Python version Python 3.12.14 ### Operating System Windows ### Component Other ### Bug description The Python package manager’s TOML parser treats an escaped double quote as the end of a basic string during array and inline-table splitting. A following comma inside the string is treated as an item delimiter, silently changing valid manifest data. This affects `lateralus_lang/package_manager.py`, distinct from the Lateralus standard-library parser in #1055. ### Rep",
-      "source_created_at": "2026-12-02T01:08:29Z",
-      "opp_type": "bounty_codigo",
-      "score": 40,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/bad-antics/lateralus-lang/issues/1447",
-      "first_seen_at": "2026-12-02T02:22:07.717Z",
-      "last_seen_at": "2026-12-02T02:22:07.717Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6734207721",
-      "title": "Compendium completeness — post-PR30 production audit, deployment roadmap and live tracker",
-      "url": "https://github.com/Zombielord0/DungeonMasterForge/issues/34",
-      "evidence": "# Compendium completeness and production reconciliation — master tracker **Baseline verified 2026-12-01:** PR #30 merged to main at `52aa61b93e4dbe1b8ac59e79f5da8d0cd067094a`. [Merged commit](https://github.com/Zombielord0/DungeonMasterForge/commit/52aa61b93e4dbe1b8ac59e79f5da8d0cd067094a); [PR30](https://github.com/Zombielord0/DungeonMasterForge/pull/30); [Netlify production deploy](https://app.netlify.com/projects/dungeonmasterforge/deploys/6b0f2edfaaef6fccbcf08bb0) is current/ready, same SHA, production context. This proves deployment, not c",
-      "source_created_at": "2026-12-02T00:53:58Z",
-      "opp_type": "otro",
-      "score": 34,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/Zombielord0/DungeonMasterForge/issues/34",
-      "first_seen_at": "2026-12-02T02:22:07.717Z",
-      "last_seen_at": "2026-12-02T02:22:07.717Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6735279012",
-      "title": "[security] Reporting process question: sandbox agent auth + gateway origin check (contact for full report)",
-      "url": "https://github.com/OpenRouterTeam/openrouter-examples/issues/85",
-      "evidence": "Hi OpenRouter team, Reaching out per your .well-known/security.txt (reports → security@openrouter.ai, private bug bounty on HackerOne). During an authorized assessment I identified **two issues in your hosted sandbox stack** that I'd like to report through your coordinated channel. Summary here, full PoC, reproduction steps and remediation details available on request — I can send them to security@openrouter.ai or through any channel you prefer: 1. **HIGH — sandbox agent API without session binding.** The Bun agent service inside the shell sand",
-      "source_created_at": "2026-12-02T02:13:13Z",
-      "opp_type": "bug_bounty",
-      "score": 30,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/OpenRouterTeam/openrouter-examples/issues/85",
-      "first_seen_at": "2026-12-02T02:22:07.717Z",
-      "last_seen_at": "2026-12-02T02:22:07.717Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6735252104",
-      "title": "One-command local apply for infra/ (scripts/apply.ps1)",
-      "url": "https://github.com/glunk-works/global-bootstrap/issues/89",
-      "evidence": "## What `infra/` is applied by hand by the maintainer, from their own Windows host, after each merge. That stays deliberate: no CI identity applies this root, and #30 adds a CI plan only. Today every apply means re-entering the same setup by hand: SSO login for the `admin-sso` profile, three variables with no default (`bootstrap_bucket_name`, `github_organization`, `bedrock_rag_source_bucket_name`), the two bounty-infra secrets as `TF_VAR_` values typed at a no-echo prompt (sent to AWS only when their `value_wo_version` changes), then `tofu -ch",
-      "source_created_at": "2026-12-02T02:11:03Z",
-      "opp_type": "bounty_codigo",
-      "score": 30,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/glunk-works/global-bootstrap/issues/89",
-      "first_seen_at": "2026-12-02T02:22:07.717Z",
-      "last_seen_at": "2026-12-02T02:22:07.717Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6735045568",
-      "title": "find_id index",
-      "url": "https://github.com/ecarlste/x4-modkit/issues/10",
-      "evidence": "## Question What does `find_id(id)` cover, and how is the index built? - Which kinds of id: macros, wares, factions, components, MD cues, scripts, text ids? - For each: which layer defines it, which layers reference it, and how references are found (bounty-hunter `ids.ts`, `macros.ts`, `references.ts`, headhunter `roster.mjs`). - Is it built eagerly over the whole stack, or lazily per query?",
-      "source_created_at": "2026-12-02T01:56:19Z",
-      "opp_type": "bounty_codigo",
-      "score": 30,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/ecarlste/x4-modkit/issues/10",
-      "first_seen_at": "2026-12-02T02:22:07.717Z",
-      "last_seen_at": "2026-12-02T02:22:07.717Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6735043457",
-      "title": "Config and path resolution",
-      "url": "https://github.com/ecarlste/x4-modkit/issues/7",
-      "evidence": "## Question What single config scheme replaces the four used today? - Today: headhunter env (`X4_XSD_PATH`, `SWI_PATH`), bounty-hunter `test.config` (`X4_PATH`, `X4_EXE`, `X4_PROFILE_ID`, `X4_UNPACKED`, `SWI_UNPACKED`), pirates `deploy.config` + env with worktree→main-checkout discovery, ship-builder `.env` `X4_INSTALL_DIR` / `--x4`. - Decide: config source(s) and precedence, variable names, how a mod repo declares its layer stack location, WSL↔Windows path translation (`fromWindows` copied in two repos), and finding the main checkout from a wo",
-      "source_created_at": "2026-12-02T01:56:11Z",
-      "opp_type": "bounty_codigo",
-      "score": 30,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/ecarlste/x4-modkit/issues/7",
-      "first_seen_at": "2026-12-02T02:22:07.717Z",
-      "last_seen_at": "2026-12-02T02:22:07.717Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6735039311",
-      "title": "Package shape, runtime and distribution",
-      "url": "https://github.com/ecarlste/x4-modkit/issues/2",
-      "evidence": "## Question What shape is the codebase, and how do the four mod repos use it? - One package, or a workspace with `x4-modkit` (core) and `x4-mod-mcp` as separate packages? - Runtime: Node 26 running `.ts` directly through native type stripping (what all four repos do today), or a build step? - Test runner: `node --test` (headhunter, bounty-hunter, pirates) or Vitest (ship-builder)? - Distribution to the four repos without publishing to npm: git dependency, `file:`/workspace link, a private registry, or something else?",
-      "source_created_at": "2026-12-02T01:55:54Z",
-      "opp_type": "bounty_codigo",
-      "score": 30,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/ecarlste/x4-modkit/issues/2",
-      "first_seen_at": "2026-12-02T02:22:07.717Z",
-      "last_seen_at": "2026-12-02T02:22:07.717Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6734964151",
-      "title": "rfc: Harness 组件职责归位与接口设计",
-      "url": "https://github.com/InferMatrixLab/InferRSI/issues/924",
-      "evidence": "**Current state:** proposed — #702 和 #766 已交付包结构及受管会话、Profile 留存与重放。下一步把散在 Manager、Evaluator 和接入层的职责归到实际组件，明确组件间的请求、回执及状态写入权。 **Decision needed:** 请 Harness 维护者确认组件边界、诊断与验收的交接方式，以及是否以 Indexer 等价迁移为第一片，并记录决策负责人。 **Next action:** 在本 Issue 确认设计与首片验收条件，再开独立的实现任务。 由 Codex 代表 Dong1017 整理。 当前受管检索与读取主要在 Manager。Analyzer 已有 Profile 重放入口，诊断入口读取并校验调用者提交的摘要。[受管 Find / Read](https://github.com/InferMatrixLab/InferRSI/blob/4b9e71119f76f29a810ae6d2df6ace65136437f4/src/inferrsi/harness/manager/_state.py#L499-L681) · [Analyzer 入口](https://github.com/InferMatrix",
-      "source_created_at": "2026-12-02T01:50:36Z",
-      "opp_type": "otro",
-      "score": 30,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/InferMatrixLab/InferRSI/issues/924",
-      "first_seen_at": "2026-12-02T02:22:07.717Z",
-      "last_seen_at": "2026-12-02T02:22:07.717Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6734819895",
-      "title": "Filter bounties by difficulty and status",
-      "url": "https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/issues/3701",
-      "evidence": "### ❄️ NSoC '26 Task **Domain:** Frontend (React 19 + TypeScript + Tailwind) **Difficulty:** LEVEL1 — Beginner (10 points) #### Task Description The Bounties page lists every bounty in a single flat grid, so learners cannot find work that matches their level or availability. Add difficulty and status filters, reflect them in the URL query string, and show a clear empty state when no bounty matches. #### Acceptance Criteria - [ ] Filters for difficulty and status combine correctly - [ ] Filter state is preserved in the URL and survives refresh -",
-      "source_created_at": "2026-12-02T01:39:36Z",
-      "opp_type": "bounty_codigo",
-      "score": 30,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/issues/3701",
-      "first_seen_at": "2026-12-02T02:22:07.717Z",
-      "last_seen_at": "2026-12-02T02:22:07.717Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6734618807",
-      "title": "docs/roadmap.md status table and next action are stale",
-      "url": "https://github.com/glunk-works/global-bootstrap/issues/82",
-      "evidence": "## What `docs/roadmap.md` (a 2026-10-02 draft) no longer matches the repo: - **Repo CI (`tofu fmt` / `validate`)** reads \"Not started — No `.github/workflows` yet\". #25 added `validate.yml`, and the architect-review gate and the devcontainer image workflow followed (#38, #77). - **Branch ruleset on `main`** reads \"Not started — Blocks `ruleset.*`\". The rulesets exist (`main-required-checks`, `protected-integration-branches`), and `.ai/project.yml` declares them. - **Over-broad `Resource = \"*\"` IAM grants** reads \"Open, #6\". #31 and #41 removed ",
-      "source_created_at": "2026-12-02T01:23:55Z",
-      "opp_type": "subvencion",
-      "score": 30,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/glunk-works/global-bootstrap/issues/82",
-      "first_seen_at": "2026-12-02T02:22:07.717Z",
-      "last_seen_at": "2026-12-02T02:22:07.717Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6735046902",
-      "title": "MCP surface",
-      "url": "https://github.com/ecarlste/x4-modkit/issues/12",
-      "evidence": "## Question What exactly does `x4-mod-mcp` expose, and how does it run? - Tool signatures and outputs for `get_merged_file`, `check_patches`, `find_id`, `schema`, `read_log`, plus any tools the earlier tickets found missing. - Transport (stdio?), where it runs (WSL with `/mnt` paths vs Windows), read-only guarantees, output size limits and paging for large merged files, and caching between calls.",
-      "source_created_at": "2026-12-02T01:56:26Z",
-      "opp_type": "otro",
-      "score": 28,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/ecarlste/x4-modkit/issues/12",
-      "first_seen_at": "2026-12-02T02:22:07.717Z",
-      "last_seen_at": "2026-12-02T02:22:07.717Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6735044871",
-      "title": "Allowlist model",
-      "url": "https://github.com/ecarlste/x4-modkit/issues/9",
-      "evidence": "## Question What one allowlist format covers both known-harmless log lines and KNOWN patch failures? - Today: headhunter `known-harmless.json` `{match, line, where, why}` and pirates `KNOWN` `{file, sel, issue}`, which fails once it's stale. ship-builder `config.ts` exceptions `{reason}`. - Decide: one shared format or two, where it lives in a mod repo, the required justification and issue link, the rule that a stale entry fails, and scoping to particular bases or layers.",
-      "source_created_at": "2026-12-02T01:56:16Z",
-      "opp_type": "otro",
-      "score": 28,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/ecarlste/x4-modkit/issues/9",
-      "first_seen_at": "2026-12-02T02:22:07.717Z",
-      "last_seen_at": "2026-12-02T02:22:07.717Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6733828017",
-      "title": "[wildcard] Shrink every REJECT to a minimal witness: make the corpus measure which guarantee each program actually discriminates",
-      "url": "https://github.com/limitlessprojects/Go-Hybrid/issues/4994",
-      "evidence": "### The idea, in a paragraph The corpus already states, for every REJECT program, **which rule** it violates. It does not state, for any of them, that the rule is **the only reason** the program is rejected. Those are different properties, and only the second one makes the corpus a measurement of the checker instead of a set of programs it happens to dislike. Proposal: give every REJECT program a second, pre-registered column — a **discriminating witness**: the smallest edit that replaces the blamed construct with its documented legal substitut",
-      "source_created_at": "2026-12-02T00:24:52Z",
-      "opp_type": "otro",
-      "score": 28,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/limitlessprojects/Go-Hybrid/issues/4994",
-      "first_seen_at": "2026-12-02T02:22:07.717Z",
-      "last_seen_at": "2026-12-02T02:22:07.717Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6735078921",
-      "title": "Exile AI: director hooks from the site ledger (ruins, tombs, battlefields, lairs)",
-      "url": "https://github.com/cybersicilian/exilecraft/issues/1680",
-      "evidence": "Follow-up from #1655 (the Exile AI director, `libs/exile-rules` `story`). Epic #1649, design `docs/exile-ai.md` § Built. **Why:** the director reads questline hooks from the realm history. Reeve houses die out fast (#1562), so by year 300 few wrongs join two living houses, and what outlives the houses is places and things. Today the director leans on heirlooms, towns in need and new lords. The site ledger (#1633) will hold the richest place facts: ruins of razed towns, tombs of fallen figures, battlefields with their cairns, beast lairs. None a",
-      "source_created_at": "2026-12-02T01:58:46Z",
-      "opp_type": "otro",
-      "score": 27,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/cybersicilian/exilecraft/issues/1680",
-      "first_seen_at": "2026-12-02T02:22:07.717Z",
-      "last_seen_at": "2026-12-02T02:22:07.717Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6735319231",
-      "title": "Ecosystem Digest — 2026-12-02",
-      "url": "https://github.com/Haderach-Ram/openclaw-radar/issues/220",
-      "evidence": "# 🦞 OpenClaw Ecosystem Digest — 2026-12-02 *Generated 07:46 IST by [Haderach-Ram/openclaw-radar](https://github.com/Haderach-Ram/openclaw-radar)* ## 📊 24h Snapshot | Framework | ⭐ Stars | New Issues | Closed | Merged PRs | New Releases | |-----------|---------|-----------|--------|-----------|-------------| | **OpenClaw** | 395,529 | 7 | 1 | 10 | 1 | | **hermesagent** | 267,541 | 4 | 7 | 8 | 2 | | **ZeroClaw** | 33,664 | 4 | 4 | 10 | 0 | | **IronClaw** | 12,717 | 0 | 0 | 0 | 0 | | **Moltis** | 2,992 | 0 | 0 | 0 | 0 | --- ## OpenClaw (`opencla",
-      "source_created_at": "2026-12-02T02:16:20Z",
-      "opp_type": "otro",
-      "score": 25,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/Haderach-Ram/openclaw-radar/issues/220",
-      "first_seen_at": "2026-12-02T02:22:07.717Z",
-      "last_seen_at": "2026-12-02T02:22:07.717Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6735263888",
-      "title": "triage findings from #87: Run tofu test for infra/tests in the val... +1",
-      "url": "https://github.com/glunk-works/global-bootstrap/issues/91",
-      "evidence": "Non-blocking findings from the automated architect review of glunk-works/global-bootstrap#87 at d9cf97e380ddab3d479e8e4685953269cb429b4d: https://github.com/glunk-works/global-bootstrap/pull/87#pullrequestreview-6143655114. Written by the review session; not yet read by a human. - [ ] Finding 1 Paths: `.github/workflows/validate.yml`, `infra/tests/oidc_subjects.tftest.hcl` ``` Run tofu test for infra/tests in the validate workflow Raised by the architect review of PR #87 (#74). The new offline regression test infra/tests/oidc_subjects.tftest.hc",
-      "source_created_at": "2026-12-02T02:11:59Z",
-      "opp_type": "otro",
-      "score": 25,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/glunk-works/global-bootstrap/issues/91",
-      "first_seen_at": "2026-12-02T02:22:07.717Z",
-      "last_seen_at": "2026-12-02T02:22:07.717Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6735033052",
-      "title": "Map: x4-modkit core + MCP spec",
-      "url": "https://github.com/ecarlste/x4-modkit/issues/1",
-      "evidence": "## Destination A reviewed markdown spec in this repo (under `docs/spec/`) for the `x4-modkit` core package and the `x4-mod-mcp` server, plus a GitHub issue that links to it and parents the implementation tickets. Core reads the install directly through its catalogs, with unpacked folders as an optional shortcut. It handles any layer stack and is tested against X4 8.00 + DLC + SWI. The spec includes a mapping table from each repo's tools to core functions, plus sections on test strategy and config. ## Notes - **Domain:** X4: Foundations modding ",
-      "source_created_at": "2026-12-02T01:55:28Z",
-      "opp_type": "otro",
-      "score": 25,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/ecarlste/x4-modkit/issues/1",
-      "first_seen_at": "2026-12-02T02:22:07.717Z",
-      "last_seen_at": "2026-12-02T02:22:07.717Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6734985074",
-      "title": "Latest bounties skips problem bounties after the first page",
-      "url": "https://github.com/jeanmoder/openproblems/issues/12",
-      "evidence": "I reproduced this on `a9281c0` by loading `latestPage('bounties')` with stubbed API replies. The live endpoints were empty when I checked. 1. Return 60 problem bounties ordered newest first from `/api/bounties`, 50 per request. Return five verification bounties from `/api/verify-bounties`, including one older than all 60 problem bounties. 2. Open `/latest/bounties` and click **more**. The first call is `/api/bounties?offset=0`, and the click sends `offset=55`. 3. The page shows 60 of 65 bounties. Problem bounties 51–55 are missing, and the olde",
-      "source_created_at": "2026-12-02T01:52:04Z",
-      "opp_type": "otro",
-      "score": 25,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/jeanmoder/openproblems/issues/12",
-      "first_seen_at": "2026-12-02T02:22:07.717Z",
-      "last_seen_at": "2026-12-02T02:22:07.717Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6734358402",
-      "title": "🏆 Hall of Fame — December 2026",
-      "url": "https://github.com/zhangjiayang6835-cyber/ai-research/issues/1562",
-      "evidence": "# 🏆 Hall of Fame — December 2026 ## 🥇 Top Contributors | 排名 | 参与者 | 总收入 | |:---:|:------:|:-----:| | 🥇 | @Rachaelisa | **$1410** (0 tasks) | | 🥈 | @zydd123 | **$675** (9 tasks) | | 🥉 | @yk578 | **$575** (0 tasks) | | #4 | @hero-infosec | **$525** (0 tasks) | | #5 | @danielalanbates | **$515** (5 tasks) | | #6 | @namdamdoi68-oss | **$300** (4 tasks) | | #7 | @voladoradepapantla-netizen | **$225** (3 tasks) | | #8 | @foxyManTou | **$220** (0 tasks) | | #9 | @JHON12091986 | **$150** (2 tasks) | | #10 | @ZachDreamZ | **$150** (2 tasks) | ## ⚡ ",
-      "source_created_at": "2026-12-02T01:04:48Z",
-      "opp_type": "otro",
-      "score": 25,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/zhangjiayang6835-cyber/ai-research/issues/1562",
-      "first_seen_at": "2026-12-02T02:22:07.717Z",
-      "last_seen_at": "2026-12-02T02:22:07.717Z"
-    },
-    {
-      "source": "github",
-      "external_id": "6734155507",
-      "title": "Balance surveying, rescues, markets, and automated trade",
-      "url": "https://github.com/FelgasGT/FRONTIER/issues/10",
-      "evidence": "## Priority After initial ship and faction tuning. ## Acceptance criteria - [ ] Document the expected payout and time for an early survey trip, a rescue diversion, and a basic automated route. - [ ] Reserve passenger capacity correctly and keep full rescue bounties tied to a longer trip than quick drop-offs when both are offered. - [ ] Revalidate route payouts against the assigned ship's actual fit and cap catch-up from long offline periods according to the agreed balance. - [ ] Show income, costs, travel time, and interruptions in the route in",
-      "source_created_at": "2026-12-02T00:49:48Z",
-      "opp_type": "otro",
-      "score": 25,
-      "link_check": "issue_abierto_segun_api",
-      "legitimacy": "señal_no_verificada",
-      "dedupe_key": "github.com/FelgasGT/FRONTIER/issues/10",
-      "first_seen_at": "2026-12-02T02:22:07.717Z",
-      "last_seen_at": "2026-12-02T02:22:07.717Z"
     }
   ],
   "runs": [
+    {
+      "id": "2026-12-24T22:51:20.797Z",
+      "generated_at": "2026-12-24T22:51:20.797Z",
+      "status": "ok",
+      "sources": [
+        {
+          "source": "hackernews",
+          "ok": true,
+          "count": 25,
+          "ms": 442
+        },
+        {
+          "source": "github",
+          "ok": true,
+          "count": 25,
+          "ms": 496
+        }
+      ],
+      "processed": 50,
+      "unique_in_cycle": 49,
+      "new_items": 25,
+      "seen_again": 24,
+      "archive_total": 1200,
+      "steps": [
+        {
+          "agent": "Recolector",
+          "status": "completado",
+          "detail": "hackernews: 25 documentos; github: 25 documentos"
+        },
+        {
+          "agent": "Normalizador",
+          "status": "completado",
+          "detail": "50 documentos de fuentes públicas normalizados"
+        },
+        {
+          "agent": "Deduplicador",
+          "status": "completado",
+          "detail": "1 duplicados en el lote actual"
+        },
+        {
+          "agent": "Clasificador",
+          "status": "completado",
+          "detail": "49 señales clasificadas por reglas heurísticas"
+        },
+        {
+          "agent": "Verificador",
+          "status": "limitado",
+          "detail": "25 issues abiertos según API; no se comprobó elegibilidad ni pago"
+        },
+        {
+          "agent": "Evaluador económico",
+          "status": "pendiente",
+          "detail": "Sin estimaciones fiables de valor ni rentabilidad; revisión humana necesaria"
+        },
+        {
+          "agent": "Auditor",
+          "status": "completado",
+          "detail": "Consulta fechada con fuentes, errores y trazabilidad públicos"
+        }
+      ]
+    },
     {
       "id": "2026-12-24T13:49:34.642Z",
       "generated_at": "2026-12-24T13:49:34.642Z",
@@ -21325,67 +21386,6 @@
       "unique_in_cycle": 47,
       "new_items": 26,
       "seen_again": 21,
-      "archive_total": 1200,
-      "steps": [
-        {
-          "agent": "Recolector",
-          "status": "completado",
-          "detail": "hackernews: 25 documentos; github: 25 documentos"
-        },
-        {
-          "agent": "Normalizador",
-          "status": "completado",
-          "detail": "50 documentos de fuentes públicas normalizados"
-        },
-        {
-          "agent": "Deduplicador",
-          "status": "completado",
-          "detail": "3 duplicados en el lote actual"
-        },
-        {
-          "agent": "Clasificador",
-          "status": "completado",
-          "detail": "47 señales clasificadas por reglas heurísticas"
-        },
-        {
-          "agent": "Verificador",
-          "status": "limitado",
-          "detail": "25 issues abiertos según API; no se comprobó elegibilidad ni pago"
-        },
-        {
-          "agent": "Evaluador económico",
-          "status": "pendiente",
-          "detail": "Sin estimaciones fiables de valor ni rentabilidad; revisión humana necesaria"
-        },
-        {
-          "agent": "Auditor",
-          "status": "completado",
-          "detail": "Consulta fechada con fuentes, errores y trazabilidad públicos"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-26T08:14:19.039Z",
-      "generated_at": "2026-11-26T08:14:19.039Z",
-      "status": "ok",
-      "sources": [
-        {
-          "source": "hackernews",
-          "ok": true,
-          "count": 25,
-          "ms": 987
-        },
-        {
-          "source": "github",
-          "ok": true,
-          "count": 25,
-          "ms": 616
-        }
-      ],
-      "processed": 50,
-      "unique_in_cycle": 47,
-      "new_items": 25,
-      "seen_again": 22,
       "archive_total": 1200,
       "steps": [
         {

@@ -1,6 +1,6 @@
 {
   "schema": "apex-prioritized-v1",
-  "generated_at": "2026-12-24T13:49:36.845Z",
+  "generated_at": "2026-12-24T22:51:21.450Z",
   "declaration": "Investigación pública no vinculante. Un issue abierto o una recompensa anunciada NO garantizan elegibilidad, titularidad, pago ni disponibilidad presupuestal. Sin cobros ni transferencias.",
   "methodology": {
     "version": 1,
@@ -1159,6 +1159,127 @@
         "payment": false
       },
       "published_amount_usd": 15,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[Bounty] Crust-C CC-03: widen the backend differential to the full corner lattice (0.25 SOL)",
+      "url": "https://github.com/Solizardking/Crust/issues/406",
+      "source_created_at": "2026-12-24T22:24:33Z",
+      "first_seen_at": "2026-12-24T22:51:20.797Z",
+      "last_seen_at": "2026-12-24T22:51:20.797Z",
+      "status": "informativa",
+      "priority": 85,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "🎯 Bounty Alert: 9 New Opportunityies found",
+      "url": "https://github.com/freedom-winds/BountyScout/issues/1534",
+      "source_created_at": "2026-12-24T22:29:35Z",
+      "first_seen_at": "2026-12-24T22:51:20.797Z",
+      "last_seen_at": "2026-12-24T22:51:20.797Z",
+      "status": "informativa",
+      "priority": 85,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "Noticia o recopilación, no una oferta directa",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[bug bounty] json_find(): match_str() never matches member names containing valid JSON \\uXXXX escapes",
+      "url": "https://github.com/Tarsnap/libcperciva/issues/591",
+      "source_created_at": "2026-12-24T22:41:09Z",
+      "first_seen_at": "2026-12-24T22:51:20.797Z",
+      "last_seen_at": "2026-12-24T22:51:20.797Z",
+      "status": "informativa",
+      "priority": 85,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[bug bounty] tarsnap -c @archive stores files over 8 GiB as empty when the size is only in a pax record, exit 0",
+      "url": "https://github.com/Tarsnap/tarsnap/issues/1092",
+      "source_created_at": "2026-12-24T21:31:19Z",
+      "first_seen_at": "2026-12-24T22:51:20.797Z",
+      "last_seen_at": "2026-12-24T22:51:20.797Z",
+      "status": "informativa",
+      "priority": 85,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "Do i submit security issues here or at meta bug bounty platform?",
+      "url": "https://github.com/react/react/issues/38930",
+      "source_created_at": "2026-12-24T21:12:54Z",
+      "first_seen_at": "2026-12-24T22:51:20.797Z",
+      "last_seen_at": "2026-12-24T22:51:20.797Z",
+      "status": "informativa",
+      "priority": 85,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
       "monetary_value_received": 0,
       "verified_payment": false
     },
@@ -2966,54 +3087,6 @@
     },
     {
       "source": "github",
-      "title": "[Bug bounty] `transfer()` throws a raw TypeError instead of `InvalidCurrencyError` when `currency` is `null`, `undefined`, or a string",
-      "url": "https://github.com/paraspell/xcm-tools/issues/2746",
-      "source_created_at": "2026-12-02T02:16:23Z",
-      "first_seen_at": "2026-12-02T02:22:07.717Z",
-      "last_seen_at": "2026-12-02T02:22:07.717Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[bounty] Package manifest parser splits TOML values at commas after escaped quotes",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/1447",
-      "source_created_at": "2026-12-02T01:08:29Z",
-      "first_seen_at": "2026-12-02T02:22:07.717Z",
-      "last_seen_at": "2026-12-02T02:22:07.717Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
       "title": "Question: payout method (Indonesia) and AI-assisted report eligibility for the soundness bounty",
       "url": "https://github.com/vjeux/slean/issues/12",
       "source_created_at": "2026-12-21T05:13:27Z",
@@ -3032,6 +3105,29 @@
         "issue_open_now": false
       },
       "published_amount_usd": 1000,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "Grant Application - sealForge: private sealed-bid sales on Zcash for crypto-native sales and the art market, launched with genesisForge",
+      "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/695",
+      "source_created_at": "2026-12-24T22:14:26Z",
+      "first_seen_at": "2026-12-24T22:51:20.797Z",
+      "last_seen_at": "2026-12-24T22:51:20.797Z",
+      "status": "informativa",
+      "priority": 82,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 50000,
       "monetary_value_received": 0,
       "verified_payment": false
     },
@@ -3664,95 +3760,6 @@
         "payment": false
       },
       "published_amount_usd": 25,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "Align bug bounty scope and amounts with the current pre-mainnet status",
-      "url": "https://github.com/suplex-deal/Trustchain-contracts/issues/329",
-      "source_created_at": "2026-12-10T18:24:37Z",
-      "first_seen_at": "2026-12-10T22:37:41.211Z",
-      "last_seen_at": "2026-12-10T22:37:41.211Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 50000,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[Bounty] 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4428",
-      "source_created_at": "2026-12-10T21:14:25Z",
-      "first_seen_at": "2026-12-10T22:37:41.211Z",
-      "last_seen_at": "2026-12-10T22:37:41.211Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 3000,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[bounty] HashMap inventory tracker tutorial",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/1762",
-      "source_created_at": "2026-12-08T17:21:17Z",
-      "first_seen_at": "2026-12-08T18:20:16.649Z",
-      "last_seen_at": "2026-12-08T18:20:16.649Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 25,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "Grant Application - Zcash Brazil 2027",
-      "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/630",
-      "source_created_at": "2026-12-08T00:58:09Z",
-      "first_seen_at": "2026-12-08T01:57:52.594Z",
-      "last_seen_at": "2026-12-08T01:57:52.594Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 50000,
       "monetary_value_received": 0,
       "verified_payment": false
     }
