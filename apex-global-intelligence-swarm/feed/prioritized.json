@@ -1,6 +1,6 @@
 {
   "schema": "apex-prioritized-v1",
-  "generated_at": "2026-12-25T05:57:08.032Z",
+  "generated_at": "2026-12-25T13:42:46.775Z",
   "declaration": "Investigación pública no vinculante. Un issue abierto o una recompensa anunciada NO garantizan elegibilidad, titularidad, pago ni disponibilidad presupuestal. Sin cobros ni transferencias.",
   "methodology": {
     "version": 1,
@@ -18,6 +18,51 @@
     "verified_income_usd": 0
   },
   "items": [
+    {
+      "source": "github",
+      "title": "[BOUNTY][Docs] Hindi (hi) README (README.hi.md) — US$100 proposal",
+      "url": "https://github.com/firecrawl/firecrawl/issues/6659",
+      "source_created_at": "2026-12-25T12:56:06Z",
+      "first_seen_at": "2026-12-25T13:42:45.914Z",
+      "last_seen_at": "2026-12-25T13:42:45.914Z",
+      "status": "informativa",
+      "priority": 90,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 100,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[Bounty proposal] Translate docs/prompt-guide.md to Bahasa Indonesia (docs/prompt-guide.id.md)",
+      "url": "https://github.com/NoFxAiOS/nofx/issues/1792",
+      "source_created_at": "2026-12-25T12:51:17Z",
+      "first_seen_at": "2026-12-25T13:42:45.914Z",
+      "last_seen_at": "2026-12-25T13:42:45.914Z",
+      "status": "informativa",
+      "priority": 90,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 50,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
     {
       "source": "github",
       "title": "Bounty proposal: Korean (ko-KR) localization dictionary for storefront & cart plugins ($50 USDC)",
@@ -1050,14 +1095,15 @@
     },
     {
       "source": "github",
-      "title": "[Maths Bounty] Classic custom sector shock reports a $500 gain for a $500 modeled loss",
-      "url": "https://github.com/Ayush441-python/AUREN/issues/591",
-      "source_created_at": "2026-12-04T06:10:56Z",
-      "first_seen_at": "2026-12-04T07:54:36.115Z",
-      "last_seen_at": "2026-12-04T07:54:36.115Z",
+      "title": "[Bounty Proposal][Content] Indonesian (id) Overview docs: 5 pages — 50 USDC",
+      "url": "https://github.com/Arrow-air/website/issues/288",
+      "source_created_at": "2026-12-25T13:41:07Z",
+      "first_seen_at": "2026-12-25T13:42:45.914Z",
+      "last_seen_at": "2026-12-25T13:42:45.914Z",
       "status": "informativa",
-      "priority": 90,
+      "priority": 85,
       "reasons": [
+        "No aparece un importe publicado en el anuncio",
         "Sin enlace a bases de recompensa en el registro",
         "Sin descripción explícita de condiciones de pago",
         "No cumple los criterios mínimos para priorización"
@@ -1067,7 +1113,55 @@
         "ownership": false,
         "payment": false
       },
-      "published_amount_usd": 10000,
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[Bounty proposal] Persian (fa) translation",
+      "url": "https://github.com/zitadel/zitadel/issues/13343",
+      "source_created_at": "2026-12-25T13:00:54Z",
+      "first_seen_at": "2026-12-25T13:42:45.914Z",
+      "last_seen_at": "2026-12-25T13:42:45.914Z",
+      "status": "informativa",
+      "priority": 85,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[Bounty proposal] Persian (fa) translation + RTL check",
+      "url": "https://github.com/langflow-ai/langflow/issues/17308",
+      "source_created_at": "2026-12-25T12:59:16Z",
+      "first_seen_at": "2026-12-25T13:42:45.914Z",
+      "last_seen_at": "2026-12-25T13:42:45.914Z",
+      "status": "informativa",
+      "priority": 85,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
       "monetary_value_received": 0,
       "verified_payment": false
     },
@@ -2925,6 +3019,52 @@
     },
     {
       "source": "github",
+      "title": "Bounty proposal: preview Shopify and WooCommerce CSV imports without writing JSON",
+      "url": "https://github.com/vivirony955/ShopVerse/issues/55",
+      "source_created_at": "2026-12-25T13:24:21Z",
+      "first_seen_at": "2026-12-25T13:42:45.914Z",
+      "last_seen_at": "2026-12-25T13:42:45.914Z",
+      "status": "informativa",
+      "priority": 82,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 25,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[BOUNTY][Docs] Indonesian (id) getting-started guide for Bankr Skills — US$50 proposal",
+      "url": "https://github.com/BankrBot/skills/issues/956",
+      "source_created_at": "2026-12-25T12:44:50Z",
+      "first_seen_at": "2026-12-25T13:42:45.914Z",
+      "last_seen_at": "2026-12-25T13:42:45.914Z",
+      "status": "informativa",
+      "priority": 82,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 50,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
       "title": "[Bounty Proposal][Docs] Simplified Chinese (zh-CN) README — $25",
       "url": "https://github.com/liana-banyan/librarian-mcp/issues/71",
       "source_created_at": "2026-12-25T05:21:24Z",
@@ -3620,141 +3760,6 @@
         "payment": false
       },
       "published_amount_usd": 50,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "Corpus bounty proposal: grading numeric claims when units or qualifiers change",
-      "url": "https://github.com/liana-banyan/librarian-mcp/issues/54",
-      "source_created_at": "2026-12-17T03:23:32Z",
-      "first_seen_at": "2026-12-17T05:49:36.888Z",
-      "last_seen_at": "2026-12-17T05:49:36.888Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 25,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[bounty] stdlib.channel tutorial: buffered channels, select, and pipelines",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/2011",
-      "source_created_at": "2026-12-15T13:47:43Z",
-      "first_seen_at": "2026-12-15T13:54:25.175Z",
-      "last_seen_at": "2026-12-15T13:54:25.175Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 25,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "🛡️ [BOUNTY PATROL]: Vercel (1 HIGH/CRIT candidates | $10,000)",
-      "url": "https://github.com/turfin-logic/bounty-finder-bot/issues/4",
-      "source_created_at": "2026-12-14T13:22:56Z",
-      "first_seen_at": "2026-12-14T13:59:46.642Z",
-      "last_seen_at": "2026-12-14T13:59:46.642Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 10000,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[bounty] stdlib.scim tutorial: paging a small group directory offline",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/1946",
-      "source_created_at": "2026-12-13T19:53:06Z",
-      "first_seen_at": "2026-12-13T21:29:56.051Z",
-      "last_seen_at": "2026-12-13T21:29:56.051Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 25,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "Align bug bounty scope and amounts with the current pre-mainnet status",
-      "url": "https://github.com/suplex-deal/Trustchain-contracts/issues/329",
-      "source_created_at": "2026-12-10T18:24:37Z",
-      "first_seen_at": "2026-12-10T22:37:41.211Z",
-      "last_seen_at": "2026-12-10T22:37:41.211Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 50000,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[Bounty] 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4428",
-      "source_created_at": "2026-12-10T21:14:25Z",
-      "first_seen_at": "2026-12-10T22:37:41.211Z",
-      "last_seen_at": "2026-12-10T22:37:41.211Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 3000,
       "monetary_value_received": 0,
       "verified_payment": false
     }
