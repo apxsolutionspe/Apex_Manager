@@ -1,6 +1,6 @@
 {
   "schema": "apex-prioritized-v1",
-  "generated_at": "2026-12-26T21:47:23.160Z",
+  "generated_at": "2026-12-27T05:41:33.005Z",
   "declaration": "Investigación pública no vinculante. Un issue abierto o una recompensa anunciada NO garantizan elegibilidad, titularidad, pago ni disponibilidad presupuestal. Sin cobros ni transferencias.",
   "methodology": {
     "version": 1,
@@ -12,12 +12,173 @@
   "summary": {
     "total_evaluated": 1200,
     "investigar": 0,
-    "informativa": 1155,
-    "descartar": 45,
+    "informativa": 1156,
+    "descartar": 44,
     "verified_payouts": 0,
     "verified_income_usd": 0
   },
   "items": [
+    {
+      "source": "github",
+      "title": "[BOUNTY $250] laymanzzh/bounty-scout#1 — Bounty Scout 简报 2026-12-27",
+      "url": "https://github.com/Bx1-dev/bounty-board/issues/159",
+      "source_created_at": "2026-12-27T05:30:24Z",
+      "first_seen_at": "2026-12-27T05:41:32.305Z",
+      "last_seen_at": "2026-12-27T05:41:32.305Z",
+      "status": "informativa",
+      "priority": 90,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 250,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[BOUNTY $250] laymanzzh/bounty-scout#2 — Bounty Scout 简报 2026-12-27",
+      "url": "https://github.com/Bx1-dev/bounty-board/issues/158",
+      "source_created_at": "2026-12-27T05:30:22Z",
+      "first_seen_at": "2026-12-27T05:41:32.305Z",
+      "last_seen_at": "2026-12-27T05:41:32.305Z",
+      "status": "informativa",
+      "priority": 90,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 250,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "Bounty Scout 简报 2026-12-27",
+      "url": "https://github.com/laymanzzh/bounty-scout/issues/2",
+      "source_created_at": "2026-12-27T05:27:37Z",
+      "first_seen_at": "2026-12-27T05:41:32.305Z",
+      "last_seen_at": "2026-12-27T05:41:32.305Z",
+      "status": "informativa",
+      "priority": 90,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 250,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "Bounty Scout 简报 2026-12-27",
+      "url": "https://github.com/laymanzzh/bounty-scout/issues/1",
+      "source_created_at": "2026-12-27T05:27:18Z",
+      "first_seen_at": "2026-12-27T05:41:32.305Z",
+      "last_seen_at": "2026-12-27T05:41:32.305Z",
+      "status": "informativa",
+      "priority": 90,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 250,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[BOUNTY $250] bad-antics/lateralus-lang#3050 — [bounty] benchmark-ingest",
+      "url": "https://github.com/Bx1-dev/bounty-board/issues/157",
+      "source_created_at": "2026-12-27T05:24:49Z",
+      "first_seen_at": "2026-12-27T05:41:32.305Z",
+      "last_seen_at": "2026-12-27T05:41:32.305Z",
+      "status": "informativa",
+      "priority": 90,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 250,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[BOUNTY $150] bad-antics/lateralus-lang#3051 — [bounty] rosetta-20",
+      "url": "https://github.com/Bx1-dev/bounty-board/issues/156",
+      "source_created_at": "2026-12-27T05:24:47Z",
+      "first_seen_at": "2026-12-27T05:41:32.305Z",
+      "last_seen_at": "2026-12-27T05:41:32.305Z",
+      "status": "informativa",
+      "priority": 90,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 150,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[bounty] benchmark-ingest",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/3050",
+      "source_created_at": "2026-12-27T05:22:32Z",
+      "first_seen_at": "2026-12-27T05:41:32.305Z",
+      "last_seen_at": "2026-12-27T05:41:32.305Z",
+      "status": "informativa",
+      "priority": 90,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 250,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
     {
       "source": "github",
       "title": "[BOUNTY $20000] alfrexo95/bounty-bot#146 — 🪙 [Web3] [BOUNTY $20000] Solizardking/Crust#766 — [Imperial",
@@ -1369,14 +1530,15 @@
     },
     {
       "source": "github",
-      "title": "[bounty] benchmark-ingest",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/1717",
-      "source_created_at": "2026-12-06T19:04:48Z",
-      "first_seen_at": "2026-12-06T20:28:53.833Z",
-      "last_seen_at": "2026-12-06T20:28:53.833Z",
+      "title": "API outage: a !gc line and a bounty kill fail without a word",
+      "url": "https://github.com/titantf/titan/issues/3022",
+      "source_created_at": "2026-12-27T04:32:54Z",
+      "first_seen_at": "2026-12-27T05:41:32.305Z",
+      "last_seen_at": "2026-12-27T05:41:32.305Z",
       "status": "informativa",
-      "priority": 90,
+      "priority": 85,
       "reasons": [
+        "No aparece un importe publicado en el anuncio",
         "Sin enlace a bases de recompensa en el registro",
         "Sin descripción explícita de condiciones de pago",
         "No cumple los criterios mínimos para priorización"
@@ -1386,7 +1548,7 @@
         "ownership": false,
         "payment": false
       },
-      "published_amount_usd": 250,
+      "published_amount_usd": null,
       "monetary_value_received": 0,
       "verified_payment": false
     },
@@ -3388,6 +3550,29 @@
     },
     {
       "source": "github",
+      "title": "[bounty] rosetta-20",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/3051",
+      "source_created_at": "2026-12-27T05:22:42Z",
+      "first_seen_at": "2026-12-27T05:41:32.305Z",
+      "last_seen_at": "2026-12-27T05:41:32.305Z",
+      "status": "informativa",
+      "priority": 82,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 150,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
       "title": "🪙 [Web3] [BOUNTY $20000] Solizardking/Crust#766 — [Imperial",
       "url": "https://github.com/alfrexo95/bounty-bot/issues/146",
       "source_created_at": "2026-12-26T21:13:59Z",
@@ -3588,186 +3773,6 @@
         "payment": false
       },
       "published_amount_usd": 75,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[BOUNTY CLAIM] Proposal: Traditional Chinese FAQ (zh-TW) — US$50",
-      "url": "https://github.com/NoFxAiOS/nofx/issues/1803",
-      "source_created_at": "2026-12-25T22:21:50Z",
-      "first_seen_at": "2026-12-25T22:52:06.356Z",
-      "last_seen_at": "2026-12-25T22:52:06.356Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 50,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[Docs + bounty request] Getting-Started: document pnpm/bun install alongside npm/yarn — $100",
-      "url": "https://github.com/fastify/fastify/issues/7475",
-      "source_created_at": "2026-12-25T21:16:04Z",
-      "first_seen_at": "2026-12-25T22:52:06.356Z",
-      "last_seen_at": "2026-12-25T22:52:06.356Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 100,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[Bounty Proposal][UGC/Video] Beginner walkthrough: record, edit & share your first Cap video + written guide — $100",
-      "url": "https://github.com/CapSoftware/Cap/issues/6423",
-      "source_created_at": "2026-12-25T21:16:27Z",
-      "first_seen_at": "2026-12-25T22:52:06.356Z",
-      "last_seen_at": "2026-12-25T22:52:06.356Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 100,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "Bounty proposal: preview Shopify and WooCommerce CSV imports without writing JSON",
-      "url": "https://github.com/vivirony955/ShopVerse/issues/55",
-      "source_created_at": "2026-12-25T13:24:21Z",
-      "first_seen_at": "2026-12-25T13:42:45.914Z",
-      "last_seen_at": "2026-12-25T13:42:45.914Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 25,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[BOUNTY][Docs] Indonesian (id) getting-started guide for Bankr Skills — US$50 proposal",
-      "url": "https://github.com/BankrBot/skills/issues/956",
-      "source_created_at": "2026-12-25T12:44:50Z",
-      "first_seen_at": "2026-12-25T13:42:45.914Z",
-      "last_seen_at": "2026-12-25T13:42:45.914Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 50,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[Bounty Proposal][Docs] Simplified Chinese (zh-CN) README — $25",
-      "url": "https://github.com/liana-banyan/librarian-mcp/issues/71",
-      "source_created_at": "2026-12-25T05:21:24Z",
-      "first_seen_at": "2026-12-25T05:57:07.092Z",
-      "last_seen_at": "2026-12-25T05:57:07.092Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 75,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[BOUNTY][Docs] Simplified Chinese README + contributing guide — $50 proposal",
-      "url": "https://github.com/gbdev/pandocs/issues/729",
-      "source_created_at": "2026-12-25T05:20:22Z",
-      "first_seen_at": "2026-12-25T05:57:07.092Z",
-      "last_seen_at": "2026-12-25T05:57:07.092Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 50,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[Bounty Proposal][Docs] Simplified Chinese (zh-CN) BOUNTIES guide — $50",
-      "url": "https://github.com/nick-transition/fitapp/issues/289",
-      "source_created_at": "2026-12-25T05:18:20Z",
-      "first_seen_at": "2026-12-25T05:57:07.092Z",
-      "last_seen_at": "2026-12-25T05:57:07.092Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 50,
       "monetary_value_received": 0,
       "verified_payment": false
     }
