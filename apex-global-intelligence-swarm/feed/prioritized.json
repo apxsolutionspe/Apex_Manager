@@ -1,6 +1,6 @@
 {
   "schema": "apex-prioritized-v1",
-  "generated_at": "2026-12-27T13:12:41.934Z",
+  "generated_at": "2026-12-27T22:14:50.138Z",
   "declaration": "Investigación pública no vinculante. Un issue abierto o una recompensa anunciada NO garantizan elegibilidad, titularidad, pago ni disponibilidad presupuestal. Sin cobros ni transferencias.",
   "methodology": {
     "version": 1,
@@ -1663,6 +1663,30 @@
         "payment": false
       },
       "published_amount_usd": 25,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[Bug bounty] SDK (PAPI, Dedot): GlobalConsensus codec-object variants other than polkadot and kusama fail SCALE encoding and runtime API validation",
+      "url": "https://github.com/paraspell/xcm-tools/issues/2934",
+      "source_created_at": "2026-12-27T21:26:53Z",
+      "first_seen_at": "2026-12-27T22:14:48.902Z",
+      "last_seen_at": "2026-12-27T22:14:48.902Z",
+      "status": "informativa",
+      "priority": 85,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
       "monetary_value_received": 0,
       "verified_payment": false
     },
@@ -3521,78 +3545,6 @@
     },
     {
       "source": "github",
-      "title": "Submit MCP Server: bounty-submitgate",
-      "url": "https://github.com/chatmcp/mcpso/issues/9161",
-      "source_created_at": "2026-12-08T01:01:02Z",
-      "first_seen_at": "2026-12-08T01:57:52.594Z",
-      "last_seen_at": "2026-12-08T01:57:52.594Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[Bug bounty] SDK Core / XCM API: Custom chains crash Relay-to-Para transfers with uncaught TypeError (HTTP 500) in validateDestination() and fail hop/reserve resolution in traverseXcmHops() and getAssetReserveChain()",
-      "url": "https://github.com/paraspell/xcm-tools/issues/2777",
-      "source_created_at": "2026-12-08T01:29:18Z",
-      "first_seen_at": "2026-12-08T01:57:52.594Z",
-      "last_seen_at": "2026-12-08T01:57:52.594Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[Bug bounty] XCM API / Assets: LocationSchema BigInt coercion crashes compareLocations() and throwDuplicateAssetError() with TypeError (HTTP 500) on valid JSON customAssets",
-      "url": "https://github.com/paraspell/xcm-tools/issues/2776",
-      "source_created_at": "2026-12-08T01:26:03Z",
-      "first_seen_at": "2026-12-08T01:57:52.594Z",
-      "last_seen_at": "2026-12-08T01:57:52.594Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
       "title": "Question: payout method (Indonesia) and AI-assisted report eligibility for the soundness bounty",
       "url": "https://github.com/vjeux/slean/issues/12",
       "source_created_at": "2026-12-21T05:13:27Z",
@@ -3770,6 +3722,52 @@
         "payment": false
       },
       "published_amount_usd": 75,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[Bounty Proposal][Docs] Thai (th) README + getting-started guide — $50 proposal",
+      "url": "https://github.com/liana-banyan/librarian-mcp/issues/78",
+      "source_created_at": "2026-12-26T12:16:41Z",
+      "first_seen_at": "2026-12-26T12:58:35.092Z",
+      "last_seen_at": "2026-12-26T12:58:35.092Z",
+      "status": "informativa",
+      "priority": 82,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 75,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[BOUNTY][Docs] Turkish (tr) README + FAQ translation — US$100 proposal",
+      "url": "https://github.com/NoFxAiOS/nofx/issues/1814",
+      "source_created_at": "2026-12-26T12:11:19Z",
+      "first_seen_at": "2026-12-26T12:58:35.092Z",
+      "last_seen_at": "2026-12-26T12:58:35.092Z",
+      "status": "informativa",
+      "priority": 82,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 100,
       "monetary_value_received": 0,
       "verified_payment": false
     }
