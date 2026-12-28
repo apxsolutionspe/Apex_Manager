@@ -1,6 +1,6 @@
 {
   "schema": "apex-prioritized-v1",
-  "generated_at": "2026-12-27T22:14:50.138Z",
+  "generated_at": "2026-12-28T06:24:08.940Z",
   "declaration": "Investigación pública no vinculante. Un issue abierto o una recompensa anunciada NO garantizan elegibilidad, titularidad, pago ni disponibilidad presupuestal. Sin cobros ni transferencias.",
   "methodology": {
     "version": 1,
@@ -1645,14 +1645,15 @@
     },
     {
       "source": "github",
-      "title": "[bounty] port-nqueens-bitmask: Python to native Lateralus ($25)",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/1758",
-      "source_created_at": "2026-12-08T15:53:46Z",
-      "first_seen_at": "2026-12-08T18:20:16.649Z",
-      "last_seen_at": "2026-12-08T18:20:16.649Z",
+      "title": "[bounty] LQL IN drops matching rows when the field is nested",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/3240",
+      "source_created_at": "2026-12-28T06:13:48Z",
+      "first_seen_at": "2026-12-28T06:24:08.026Z",
+      "last_seen_at": "2026-12-28T06:24:08.026Z",
       "status": "informativa",
-      "priority": 90,
+      "priority": 85,
       "reasons": [
+        "No aparece un importe publicado en el anuncio",
         "Sin enlace a bases de recompensa en el registro",
         "Sin descripción explícita de condiciones de pago",
         "No cumple los criterios mínimos para priorización"
@@ -1662,7 +1663,55 @@
         "ownership": false,
         "payment": false
       },
-      "published_amount_usd": 25,
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[Bug bounty] SDK Core: compareAddresses() is case-sensitive on hex addresses, causing validateTransact() to falsely reject valid uppercase hex public keys",
+      "url": "https://github.com/paraspell/xcm-tools/issues/2935",
+      "source_created_at": "2026-12-28T05:51:22Z",
+      "first_seen_at": "2026-12-28T06:24:08.026Z",
+      "last_seen_at": "2026-12-28T06:24:08.026Z",
+      "status": "informativa",
+      "priority": 85,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[bounty] RK4 loses a unit integral when finite endpoint slopes cancel",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/3236",
+      "source_created_at": "2026-12-28T05:13:39Z",
+      "first_seen_at": "2026-12-28T06:24:08.026Z",
+      "last_seen_at": "2026-12-28T06:24:08.026Z",
+      "status": "informativa",
+      "priority": 85,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
       "monetary_value_received": 0,
       "verified_payment": false
     },
@@ -3568,6 +3617,100 @@
     },
     {
       "source": "github",
+      "title": "[Bounty Proposal][Docs] Simplified Chinese (zh-CN) CHANGELOG (CHANGELOG.zh-CN.md) — $25 proposal",
+      "url": "https://github.com/liana-banyan/librarian-mcp/issues/85",
+      "source_created_at": "2026-12-28T06:22:02Z",
+      "first_seen_at": "2026-12-28T06:24:08.026Z",
+      "last_seen_at": "2026-12-28T06:24:08.026Z",
+      "status": "informativa",
+      "priority": 82,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 75,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[BOUNTY CLAIM][Docs] Simplified Chinese (zh-CN) GitHub Actions workflows guide (.github/workflows/README.zh-CN.md) — US$50 proposal",
+      "url": "https://github.com/NoFxAiOS/nofx/issues/1837",
+      "source_created_at": "2026-12-28T06:21:08Z",
+      "first_seen_at": "2026-12-28T06:24:08.026Z",
+      "last_seen_at": "2026-12-28T06:24:08.026Z",
+      "status": "informativa",
+      "priority": 82,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 50,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "🎯 Bounty Alert: 13 New Opportunityies found",
+      "url": "https://github.com/Rohank143/BountyScout/issues/241",
+      "source_created_at": "2026-12-28T05:32:26Z",
+      "first_seen_at": "2026-12-28T06:24:08.026Z",
+      "last_seen_at": "2026-12-28T06:24:08.026Z",
+      "status": "informativa",
+      "priority": 82,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "Noticia o recopilación, no una oferta directa",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 20,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "🎯 Bounty Alert: 13 New Opportunityies found",
+      "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1900",
+      "source_created_at": "2026-12-28T05:22:23Z",
+      "first_seen_at": "2026-12-28T06:24:08.026Z",
+      "last_seen_at": "2026-12-28T06:24:08.026Z",
+      "status": "informativa",
+      "priority": 82,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "Noticia o recopilación, no una oferta directa",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 0.01,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
       "title": "[Bounty Proposal][Docs] Simplified Chinese (zh-CN) CONTRIBUTING guide — US$75",
       "url": "https://github.com/CapSoftware/Cap/issues/6504",
       "source_created_at": "2026-12-27T13:02:04Z",
@@ -3632,142 +3775,6 @@
         "payment": false
       },
       "published_amount_usd": 75,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[bounty] rosetta-20",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/3051",
-      "source_created_at": "2026-12-27T05:22:42Z",
-      "first_seen_at": "2026-12-27T05:41:32.305Z",
-      "last_seen_at": "2026-12-27T05:41:32.305Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 150,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "🪙 [Web3] [BOUNTY $20000] Solizardking/Crust#766 — [Imperial",
-      "url": "https://github.com/alfrexo95/bounty-bot/issues/146",
-      "source_created_at": "2026-12-26T21:13:59Z",
-      "first_seen_at": "2026-12-26T21:47:22.260Z",
-      "last_seen_at": "2026-12-26T21:47:22.260Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 20000,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[bounty] stdlib/math.ltl tutorial — converting a 4–20 mA signal to a bounded tank gauge",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/2932",
-      "source_created_at": "2026-12-26T12:32:08Z",
-      "first_seen_at": "2026-12-26T12:58:35.092Z",
-      "last_seen_at": "2026-12-26T12:58:35.092Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 25,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[Bounty Proposal][Docs] Malayalam (ml) README + getting-started guide — $50 proposal",
-      "url": "https://github.com/liana-banyan/librarian-mcp/issues/77",
-      "source_created_at": "2026-12-26T12:11:13Z",
-      "first_seen_at": "2026-12-26T12:58:35.092Z",
-      "last_seen_at": "2026-12-26T12:58:35.092Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 75,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[Bounty Proposal][Docs] Thai (th) README + getting-started guide — $50 proposal",
-      "url": "https://github.com/liana-banyan/librarian-mcp/issues/78",
-      "source_created_at": "2026-12-26T12:16:41Z",
-      "first_seen_at": "2026-12-26T12:58:35.092Z",
-      "last_seen_at": "2026-12-26T12:58:35.092Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 75,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[BOUNTY][Docs] Turkish (tr) README + FAQ translation — US$100 proposal",
-      "url": "https://github.com/NoFxAiOS/nofx/issues/1814",
-      "source_created_at": "2026-12-26T12:11:19Z",
-      "first_seen_at": "2026-12-26T12:58:35.092Z",
-      "last_seen_at": "2026-12-26T12:58:35.092Z",
-      "status": "informativa",
-      "priority": 82,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 100,
       "monetary_value_received": 0,
       "verified_payment": false
     }
