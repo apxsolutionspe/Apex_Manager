@@ -1,6 +1,6 @@
 {
   "schema": "apex-prioritized-v1",
-  "generated_at": "2026-12-29T07:02:28.713Z",
+  "generated_at": "2026-12-29T19:56:04.669Z",
   "declaration": "Investigación pública no vinculante. Un issue abierto o una recompensa anunciada NO garantizan elegibilidad, titularidad, pago ni disponibilidad presupuestal. Sin cobros ni transferencias.",
   "methodology": {
     "version": 1,
@@ -12,12 +12,127 @@
   "summary": {
     "total_evaluated": 1200,
     "investigar": 0,
-    "informativa": 1161,
-    "descartar": 39,
+    "informativa": 1160,
+    "descartar": 40,
     "verified_payouts": 0,
     "verified_income_usd": 0
   },
   "items": [
+    {
+      "source": "github",
+      "title": "[bounty] Python port — find safe takeoff windows in a fixed-tick platformer",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/3364",
+      "source_created_at": "2026-12-29T19:50:37Z",
+      "first_seen_at": "2026-12-29T19:56:03.699Z",
+      "last_seen_at": "2026-12-29T19:56:03.699Z",
+      "status": "informativa",
+      "priority": 90,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 25,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[Bounty Proposal $200] Cookbook: mTLS client-certificate requests with a private CA, tested against a local TLS server",
+      "url": "https://github.com/urllib3/urllib3/issues/5537",
+      "source_created_at": "2026-12-29T19:46:41Z",
+      "first_seen_at": "2026-12-29T19:56:03.699Z",
+      "last_seen_at": "2026-12-29T19:56:03.699Z",
+      "status": "informativa",
+      "priority": 90,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 200,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[Bounty Proposal $100] Python example: crawl-to-RAG pipeline with chunking, SQLite FTS5 retrieval, and cited answers",
+      "url": "https://github.com/firecrawl/firecrawl/issues/6800",
+      "source_created_at": "2026-12-29T19:46:40Z",
+      "first_seen_at": "2026-12-29T19:56:03.699Z",
+      "last_seen_at": "2026-12-29T19:56:03.699Z",
+      "status": "informativa",
+      "priority": 90,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 100,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[Bounty Proposal][Docs] Japanese (ja) README (README.ja.md) — $30 USDC fixed",
+      "url": "https://github.com/vercel/ai/issues/26921",
+      "source_created_at": "2026-12-29T19:42:04Z",
+      "first_seen_at": "2026-12-29T19:56:03.699Z",
+      "last_seen_at": "2026-12-29T19:56:03.699Z",
+      "status": "informativa",
+      "priority": 90,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 30,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[Bounty Proposal][Docs] Japanese (ja) README (README.ja.md) — $25 USDC fixed",
+      "url": "https://github.com/openai/openai-agents-python/issues/7099",
+      "source_created_at": "2026-12-29T19:42:06Z",
+      "first_seen_at": "2026-12-29T19:56:03.699Z",
+      "last_seen_at": "2026-12-29T19:56:03.699Z",
+      "status": "informativa",
+      "priority": 90,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 25,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
     {
       "source": "github",
       "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3259 — [bounty] Python port — find the sh",
@@ -3612,126 +3727,6 @@
       "source_created_at": "2026-12-13T04:03:34Z",
       "first_seen_at": "2026-12-13T04:22:53.278Z",
       "last_seen_at": "2026-12-13T04:22:53.278Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[Bounty Proposal] Distinguish unavailable exercise counts from empty sessions",
-      "url": "https://github.com/nick-transition/fitapp/issues/130",
-      "source_created_at": "2026-12-13T02:45:29Z",
-      "first_seen_at": "2026-12-13T04:22:53.278Z",
-      "last_seen_at": "2026-12-13T04:22:53.278Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[bounty] Binary64 conversion makes an invertible integer matrix singular",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/1842",
-      "source_created_at": "2026-12-12T08:01:45Z",
-      "first_seen_at": "2026-12-12T09:31:09.742Z",
-      "last_seen_at": "2026-12-12T09:31:09.742Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "Plan: Dentro for Seeker (native Android) for the Solana Mobile × CoinGecko bounty",
-      "url": "https://github.com/Vacas-Coded/dentro-seeker/issues/1",
-      "source_created_at": "2026-12-11T13:05:05Z",
-      "first_seen_at": "2026-12-11T15:01:42.298Z",
-      "last_seen_at": "2026-12-11T15:01:42.298Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[bounty] ODE solvers return a stalled time grid at large start times",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/1811",
-      "source_created_at": "2026-12-11T14:32:38Z",
-      "first_seen_at": "2026-12-11T15:01:42.298Z",
-      "last_seen_at": "2026-12-11T15:01:42.298Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[Feature bounty] Unified inbox: read, reply and relay across messaging apps",
-      "url": "https://github.com/Taku-OS/taku-os/issues/228",
-      "source_created_at": "2026-12-11T13:55:20Z",
-      "first_seen_at": "2026-12-11T15:01:42.298Z",
-      "last_seen_at": "2026-12-11T15:01:42.298Z",
       "status": "informativa",
       "priority": 85,
       "reasons": [
