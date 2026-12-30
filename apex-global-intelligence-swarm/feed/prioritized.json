@@ -1,6 +1,6 @@
 {
   "schema": "apex-prioritized-v1",
-  "generated_at": "2026-12-29T19:56:04.669Z",
+  "generated_at": "2026-12-30T06:19:55.172Z",
   "declaration": "Investigación pública no vinculante. Un issue abierto o una recompensa anunciada NO garantizan elegibilidad, titularidad, pago ni disponibilidad presupuestal. Sin cobros ni transferencias.",
   "methodology": {
     "version": 1,
@@ -12,12 +12,35 @@
   "summary": {
     "total_evaluated": 1200,
     "investigar": 0,
-    "informativa": 1160,
-    "descartar": 40,
+    "informativa": 1162,
+    "descartar": 38,
     "verified_payouts": 0,
     "verified_income_usd": 0
   },
   "items": [
+    {
+      "source": "github",
+      "title": "[bounty] Python port proposal — compare measured airflow with design targets",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/3408",
+      "source_created_at": "2026-12-30T06:15:05Z",
+      "first_seen_at": "2026-12-30T06:19:54.336Z",
+      "last_seen_at": "2026-12-30T06:19:54.336Z",
+      "status": "informativa",
+      "priority": 90,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 25,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
     {
       "source": "github",
       "title": "[bounty] Python port — find safe takeoff windows in a fixed-tick platformer",
@@ -3703,30 +3726,6 @@
       "source_created_at": "2026-12-13T19:54:44Z",
       "first_seen_at": "2026-12-13T21:29:56.051Z",
       "last_seen_at": "2026-12-13T21:29:56.051Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[bounty] Playground: an earlier Run can overwrite a newer result",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/1897",
-      "source_created_at": "2026-12-13T04:03:34Z",
-      "first_seen_at": "2026-12-13T04:22:53.278Z",
-      "last_seen_at": "2026-12-13T04:22:53.278Z",
       "status": "informativa",
       "priority": 85,
       "reasons": [
