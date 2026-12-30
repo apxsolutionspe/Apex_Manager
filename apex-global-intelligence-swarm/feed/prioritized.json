@@ -1,6 +1,6 @@
 {
   "schema": "apex-prioritized-v1",
-  "generated_at": "2026-12-30T06:19:55.172Z",
+  "generated_at": "2026-12-30T19:29:14.779Z",
   "declaration": "Investigación pública no vinculante. Un issue abierto o una recompensa anunciada NO garantizan elegibilidad, titularidad, pago ni disponibilidad presupuestal. Sin cobros ni transferencias.",
   "methodology": {
     "version": 1,
@@ -12,12 +12,103 @@
   "summary": {
     "total_evaluated": 1200,
     "investigar": 0,
-    "informativa": 1162,
-    "descartar": 38,
+    "informativa": 1165,
+    "descartar": 35,
     "verified_payouts": 0,
     "verified_income_usd": 0
   },
   "items": [
+    {
+      "source": "github",
+      "title": "[Bounty Proposal] Chinese troubleshooting guide — $50",
+      "url": "https://github.com/NoFxAiOS/nofx/issues/1886",
+      "source_created_at": "2026-12-30T18:40:48Z",
+      "first_seen_at": "2026-12-30T19:29:13.795Z",
+      "last_seen_at": "2026-12-30T19:29:13.795Z",
+      "status": "informativa",
+      "priority": 90,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 50,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[Bounty Proposal] Chinese quickstart guide (docs/zh) — $75",
+      "url": "https://github.com/firecrawl/firecrawl/issues/6833",
+      "source_created_at": "2026-12-30T18:39:33Z",
+      "first_seen_at": "2026-12-30T19:29:13.795Z",
+      "last_seen_at": "2026-12-30T19:29:13.795Z",
+      "status": "informativa",
+      "priority": 90,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 75,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[BOUNTY][Docs] Simplified Chinese zh-CN Aster+Lighter API guides $50 proposal",
+      "url": "https://github.com/NoFxAiOS/nofx/issues/1885",
+      "source_created_at": "2026-12-30T18:12:55Z",
+      "first_seen_at": "2026-12-30T19:29:13.795Z",
+      "last_seen_at": "2026-12-30T19:29:13.795Z",
+      "status": "informativa",
+      "priority": 90,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 50,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "Bounty proposal: Simplified Chinese (zh-CN) storefront localization dictionary ($50 USDC)",
+      "url": "https://github.com/vivirony955/ShopVerse/issues/94",
+      "source_created_at": "2026-12-30T18:46:09Z",
+      "first_seen_at": "2026-12-30T19:29:13.795Z",
+      "last_seen_at": "2026-12-30T19:29:13.795Z",
+      "status": "informativa",
+      "priority": 90,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 50,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
     {
       "source": "github",
       "title": "[bounty] Python port proposal — compare measured airflow with design targets",
@@ -1990,16 +2081,18 @@
     },
     {
       "source": "github",
-      "title": "[bounty] port-offline-range-sums: US$25 conditional proposal",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/1846",
-      "source_created_at": "2026-12-12T08:11:48Z",
-      "first_seen_at": "2026-12-12T09:31:09.742Z",
-      "last_seen_at": "2026-12-12T09:31:09.742Z",
+      "title": "🎯 Bounty Alert: 12 New Opportunityies found",
+      "url": "https://github.com/gundarev/BountyScout/issues/42",
+      "source_created_at": "2026-12-30T19:06:06Z",
+      "first_seen_at": "2026-12-30T19:29:13.795Z",
+      "last_seen_at": "2026-12-30T19:29:13.795Z",
       "status": "informativa",
-      "priority": 90,
+      "priority": 85,
       "reasons": [
+        "No aparece un importe publicado en el anuncio",
         "Sin enlace a bases de recompensa en el registro",
         "Sin descripción explícita de condiciones de pago",
+        "Noticia o recopilación, no una oferta directa",
         "No cumple los criterios mínimos para priorización"
       ],
       "checks": {
@@ -2007,30 +2100,7 @@
         "ownership": false,
         "payment": false
       },
-      "published_amount_usd": 25,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[bounty] benchmark-ingest",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/1843",
-      "source_created_at": "2026-12-12T08:04:51Z",
-      "first_seen_at": "2026-12-12T09:31:09.742Z",
-      "last_seen_at": "2026-12-12T09:31:09.742Z",
-      "status": "informativa",
-      "priority": 90,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 250,
+      "published_amount_usd": null,
       "monetary_value_received": 0,
       "verified_payment": false
     },
@@ -3654,78 +3724,6 @@
       "source_created_at": "2026-12-14T13:58:10Z",
       "first_seen_at": "2026-12-14T13:59:46.642Z",
       "last_seen_at": "2026-12-14T13:59:46.642Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "Security finding: Alternator authorization and credential handling (3 reports submitted through the bug bounty form)",
-      "url": "https://github.com/scylladb/scylladb/issues/34124",
-      "source_created_at": "2026-12-13T21:29:06Z",
-      "first_seen_at": "2026-12-13T21:29:56.051Z",
-      "last_seen_at": "2026-12-13T21:29:56.051Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[bounty] lagrange_interpolate returns NaN at a sample point when inputs are reordered",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/1948",
-      "source_created_at": "2026-12-13T20:04:11Z",
-      "first_seen_at": "2026-12-13T21:29:56.051Z",
-      "last_seen_at": "2026-12-13T21:29:56.051Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[bounty] LTLNumber negative integer powers underflow or raise for equivalent exact reciprocals",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/1947",
-      "source_created_at": "2026-12-13T19:54:44Z",
-      "first_seen_at": "2026-12-13T21:29:56.051Z",
-      "last_seen_at": "2026-12-13T21:29:56.051Z",
       "status": "informativa",
       "priority": 85,
       "reasons": [
