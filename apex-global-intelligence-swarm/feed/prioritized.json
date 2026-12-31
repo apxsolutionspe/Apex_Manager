@@ -1,6 +1,6 @@
 {
   "schema": "apex-prioritized-v1",
-  "generated_at": "2026-12-31T14:38:12.630Z",
+  "generated_at": "2026-12-31T23:34:26.389Z",
   "declaration": "Investigación pública no vinculante. Un issue abierto o una recompensa anunciada NO garantizan elegibilidad, titularidad, pago ni disponibilidad presupuestal. Sin cobros ni transferencias.",
   "methodology": {
     "version": 1,
@@ -12,12 +12,81 @@
   "summary": {
     "total_evaluated": 1200,
     "investigar": 0,
-    "informativa": 1164,
-    "descartar": 36,
+    "informativa": 1165,
+    "descartar": 35,
     "verified_payouts": 0,
     "verified_income_usd": 0
   },
   "items": [
+    {
+      "source": "github",
+      "title": "[bounty] Python port - backup retention planner",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/3569",
+      "source_created_at": "2026-12-31T22:49:06Z",
+      "first_seen_at": "2026-12-31T23:34:25.604Z",
+      "last_seen_at": "2026-12-31T23:34:25.604Z",
+      "status": "informativa",
+      "priority": 90,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 25,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[bounty] Python port - detect service outages",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/3568",
+      "source_created_at": "2026-12-31T22:40:10Z",
+      "first_seen_at": "2026-12-31T23:34:25.604Z",
+      "last_seen_at": "2026-12-31T23:34:25.604Z",
+      "status": "informativa",
+      "priority": 90,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 25,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[bounty] Python port — RK4 Lorenz checksum",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/3562",
+      "source_created_at": "2026-12-31T20:42:31Z",
+      "first_seen_at": "2026-12-31T23:34:25.604Z",
+      "last_seen_at": "2026-12-31T23:34:25.604Z",
+      "status": "informativa",
+      "priority": 90,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 25,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
     {
       "source": "github",
       "title": "[Bounty Proposal $100] Python example: price-list row-level diff — scrape a pricing page, diff rows vs snapshot, emit only changed rows as CSV + report",
@@ -3645,78 +3714,6 @@
       "source_created_at": "2026-12-18T12:20:34Z",
       "first_seen_at": "2026-12-18T12:41:20.922Z",
       "last_seen_at": "2026-12-18T12:41:20.922Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[bounty] ltlfmt silently ignores --max-line in both formatting and --check",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/2311",
-      "source_created_at": "2026-12-18T05:16:04Z",
-      "first_seen_at": "2026-12-18T05:18:30.815Z",
-      "last_seen_at": "2026-12-18T05:18:30.815Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[bounty] parallel_reduce adds the initial value once per chunk, changing sums with worker count",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/2237",
-      "source_created_at": "2026-12-17T12:19:34Z",
-      "first_seen_at": "2026-12-17T12:59:07.655Z",
-      "last_seen_at": "2026-12-17T12:59:07.655Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[bounty] Query.aggregate counts None with a callable selector and raises for sum and avg",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/2233",
-      "source_created_at": "2026-12-17T11:54:34Z",
-      "first_seen_at": "2026-12-17T12:59:07.655Z",
-      "last_seen_at": "2026-12-17T12:59:07.655Z",
       "status": "informativa",
       "priority": 85,
       "reasons": [
