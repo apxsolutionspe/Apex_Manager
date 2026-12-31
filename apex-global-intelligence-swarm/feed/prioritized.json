@@ -1,6 +1,6 @@
 {
   "schema": "apex-prioritized-v1",
-  "generated_at": "2026-12-30T19:29:14.779Z",
+  "generated_at": "2026-12-31T06:16:20.901Z",
   "declaration": "Investigación pública no vinculante. Un issue abierto o una recompensa anunciada NO garantizan elegibilidad, titularidad, pago ni disponibilidad presupuestal. Sin cobros ni transferencias.",
   "methodology": {
     "version": 1,
@@ -12,12 +12,103 @@
   "summary": {
     "total_evaluated": 1200,
     "investigar": 0,
-    "informativa": 1165,
-    "descartar": 35,
+    "informativa": 1164,
+    "descartar": 36,
     "verified_payouts": 0,
     "verified_income_usd": 0
   },
   "items": [
+    {
+      "source": "github",
+      "title": "[bounty] Python port proposal — order-book microprice in integer ticks",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/3485",
+      "source_created_at": "2026-12-31T05:28:28Z",
+      "first_seen_at": "2026-12-31T06:16:19.937Z",
+      "last_seen_at": "2026-12-31T06:16:19.937Z",
+      "status": "informativa",
+      "priority": 90,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 25,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[Bounty Proposal $100] Kotlin / Android (Jetpack Compose) example: URL-to-Markdown reader & structured extractor",
+      "url": "https://github.com/firecrawl/firecrawl/issues/6847",
+      "source_created_at": "2026-12-31T05:38:58Z",
+      "first_seen_at": "2026-12-31T06:16:19.937Z",
+      "last_seen_at": "2026-12-31T06:16:19.937Z",
+      "status": "informativa",
+      "priority": 90,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 100,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[bounty] Python port inquiry — remap subtitle cues after silence cuts",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/3483",
+      "source_created_at": "2026-12-31T05:12:14Z",
+      "first_seen_at": "2026-12-31T06:16:19.937Z",
+      "last_seen_at": "2026-12-31T06:16:19.937Z",
+      "status": "informativa",
+      "priority": 90,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 25,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[Bounty Proposal][Docs] Simplified Chinese (zh-CN) terminology glossary — $100",
+      "url": "https://github.com/nick-transition/fitapp/issues/364",
+      "source_created_at": "2026-12-31T04:05:50Z",
+      "first_seen_at": "2026-12-31T06:16:19.937Z",
+      "last_seen_at": "2026-12-31T06:16:19.937Z",
+      "status": "informativa",
+      "priority": 90,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 100,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
     {
       "source": "github",
       "title": "[Bounty Proposal] Chinese troubleshooting guide — $50",
@@ -2081,6 +2172,29 @@
     },
     {
       "source": "github",
+      "title": "[Bounty] CV-LEAN-01: Lean 4.36.0 model of the CV-17 vote and stake inventory decoders, with refusal and strictness proofs (0.25 SOL)",
+      "url": "https://github.com/Solizardking/Crust/issues/1357",
+      "source_created_at": "2026-12-31T06:06:07Z",
+      "first_seen_at": "2026-12-31T06:16:19.937Z",
+      "last_seen_at": "2026-12-31T06:16:19.937Z",
+      "status": "informativa",
+      "priority": 85,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
       "title": "🎯 Bounty Alert: 12 New Opportunityies found",
       "url": "https://github.com/gundarev/BountyScout/issues/42",
       "source_created_at": "2026-12-30T19:06:06Z",
@@ -3604,126 +3718,6 @@
       "source_created_at": "2026-12-16T20:02:58Z",
       "first_seen_at": "2026-12-16T21:01:45.747Z",
       "last_seen_at": "2026-12-16T21:01:45.747Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[bounty] LQL drops the WHERE filter and corrupts column names when a condition wraps onto a second line",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/2064",
-      "source_created_at": "2026-12-16T18:51:21Z",
-      "first_seen_at": "2026-12-16T21:01:45.747Z",
-      "last_seen_at": "2026-12-16T21:01:45.747Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[bounty] ltlfmt --diff produces a corrupt patch when the input lacks a final newline",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/2007",
-      "source_created_at": "2026-12-15T11:08:46Z",
-      "first_seen_at": "2026-12-15T13:54:25.175Z",
-      "last_seen_at": "2026-12-15T13:54:25.175Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[bounty] Python backend: linspace can replace finite endpoints with NaN, infinity or zero",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/2005",
-      "source_created_at": "2026-12-15T09:50:02Z",
-      "first_seen_at": "2026-12-15T13:54:25.175Z",
-      "last_seen_at": "2026-12-15T13:54:25.175Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "Report bounty vouchers and combat bonds that are not redeemed",
-      "url": "https://github.com/rye/edda/issues/320",
-      "source_created_at": "2026-12-14T12:56:40Z",
-      "first_seen_at": "2026-12-14T13:59:46.642Z",
-      "last_seen_at": "2026-12-14T13:59:46.642Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[Bug bounty] XCM API / XCM SDK: Empty apiOverrides array [] passes DTO validation and triggers uncaught DOMException in ws-provider, crashing the Node.js process",
-      "url": "https://github.com/paraspell/xcm-tools/issues/2812",
-      "source_created_at": "2026-12-14T13:58:10Z",
-      "first_seen_at": "2026-12-14T13:59:46.642Z",
-      "last_seen_at": "2026-12-14T13:59:46.642Z",
       "status": "informativa",
       "priority": 85,
       "reasons": [
