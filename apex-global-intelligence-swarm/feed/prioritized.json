@@ -1,6 +1,6 @@
 {
   "schema": "apex-prioritized-v1",
-  "generated_at": "2026-12-31T23:34:26.389Z",
+  "generated_at": "2027-01-01T06:50:11.188Z",
   "declaration": "Investigación pública no vinculante. Un issue abierto o una recompensa anunciada NO garantizan elegibilidad, titularidad, pago ni disponibilidad presupuestal. Sin cobros ni transferencias.",
   "methodology": {
     "version": 1,
@@ -12,12 +12,80 @@
   "summary": {
     "total_evaluated": 1200,
     "investigar": 0,
-    "informativa": 1165,
-    "descartar": 35,
+    "informativa": 1163,
+    "descartar": 37,
     "verified_payouts": 0,
     "verified_income_usd": 0
   },
   "items": [
+    {
+      "source": "github",
+      "title": "[bounty] Playground Format adds a false indent after a comment ending in a delimiter",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/3585",
+      "source_created_at": "2027-01-01T04:42:23Z",
+      "first_seen_at": "2027-01-01T06:50:10.529Z",
+      "last_seen_at": "2027-01-01T06:50:10.529Z",
+      "status": "informativa",
+      "priority": 90,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 10,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[bounty] Python port inquiry: tile removal with gravity and column compaction",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/3582",
+      "source_created_at": "2027-01-01T03:46:29Z",
+      "first_seen_at": "2027-01-01T06:50:10.529Z",
+      "last_seen_at": "2027-01-01T06:50:10.529Z",
+      "status": "informativa",
+      "priority": 90,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 25,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[Bounty Proposal] ntfy integration - $90",
+      "url": "https://github.com/superplanehq/superplane/issues/10522",
+      "source_created_at": "2027-01-01T06:07:18Z",
+      "first_seen_at": "2027-01-01T06:50:10.529Z",
+      "last_seen_at": "2027-01-01T06:50:10.529Z",
+      "status": "informativa",
+      "priority": 90,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 90,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
     {
       "source": "github",
       "title": "[bounty] Python port - backup retention planner",
@@ -2288,6 +2356,30 @@
     },
     {
       "source": "github",
+      "title": "[bounty] LSP document symbols select the declaration prefix instead of the identifier",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/3584",
+      "source_created_at": "2027-01-01T04:34:13Z",
+      "first_seen_at": "2027-01-01T06:50:10.529Z",
+      "last_seen_at": "2027-01-01T06:50:10.529Z",
+      "status": "informativa",
+      "priority": 85,
+      "reasons": [
+        "No aparece un importe publicado en el anuncio",
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": null,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
       "title": "[bounty] stdlib.signals.correlate ignores trailing samples of a longer second input",
       "url": "https://github.com/bad-antics/lateralus-lang/issues/3528",
       "source_created_at": "2026-12-31T14:17:02Z",
@@ -3617,103 +3709,6 @@
       "source_created_at": "2026-12-19T11:50:08Z",
       "first_seen_at": "2026-12-19T12:00:32.900Z",
       "last_seen_at": "2026-12-19T12:00:32.900Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[bounty] bisection silently returns the first midpoint when endpoints are reversed",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/2414",
-      "source_created_at": "2026-12-19T04:31:13Z",
-      "first_seen_at": "2026-12-19T05:07:43.225Z",
-      "last_seen_at": "2026-12-19T05:07:43.225Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "🎯 Bounty Alert: 16 New Opportunityies found",
-      "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1858",
-      "source_created_at": "2026-12-18T10:58:50Z",
-      "first_seen_at": "2026-12-18T12:41:20.922Z",
-      "last_seen_at": "2026-12-18T12:41:20.922Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "Noticia o recopilación, no una oferta directa",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[bounty] Matrix.inverse() accepts a singular 2x2 matrix with identical rows",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/2335",
-      "source_created_at": "2026-12-18T09:57:40Z",
-      "first_seen_at": "2026-12-18T12:41:20.922Z",
-      "last_seen_at": "2026-12-18T12:41:20.922Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[bounty] simpson_integrate returns zero for three quadratic panels with integral 4/3",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/2344",
-      "source_created_at": "2026-12-18T12:20:34Z",
-      "first_seen_at": "2026-12-18T12:41:20.922Z",
-      "last_seen_at": "2026-12-18T12:41:20.922Z",
       "status": "informativa",
       "priority": 85,
       "reasons": [
