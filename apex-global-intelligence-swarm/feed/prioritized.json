@@ -1,6 +1,6 @@
 {
   "schema": "apex-prioritized-v1",
-  "generated_at": "2027-01-01T06:50:11.188Z",
+  "generated_at": "2027-01-01T19:49:53.698Z",
   "declaration": "Investigación pública no vinculante. Un issue abierto o una recompensa anunciada NO garantizan elegibilidad, titularidad, pago ni disponibilidad presupuestal. Sin cobros ni transferencias.",
   "methodology": {
     "version": 1,
@@ -18,6 +18,52 @@
     "verified_income_usd": 0
   },
   "items": [
+    {
+      "source": "github",
+      "title": "[bounty] recurring-port-factorions",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/3626",
+      "source_created_at": "2027-01-01T19:38:34Z",
+      "first_seen_at": "2027-01-01T19:49:52.764Z",
+      "last_seen_at": "2027-01-01T19:49:52.764Z",
+      "status": "informativa",
+      "priority": 90,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 25,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[bounty] Notebook Markdown export silently omits failed cell tracebacks",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/3618",
+      "source_created_at": "2027-01-01T18:31:13Z",
+      "first_seen_at": "2027-01-01T19:49:52.764Z",
+      "last_seen_at": "2027-01-01T19:49:52.764Z",
+      "status": "informativa",
+      "priority": 90,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 10,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
     {
       "source": "github",
       "title": "[bounty] Playground Format adds a false indent after a comment ending in a delimiter",
@@ -2310,14 +2356,15 @@
     },
     {
       "source": "github",
-      "title": "[bounty] Python port — bus bunching and passenger wait times",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/2043",
-      "source_created_at": "2026-12-16T07:25:05Z",
-      "first_seen_at": "2026-12-16T08:31:17.243Z",
-      "last_seen_at": "2026-12-16T08:31:17.243Z",
+      "title": "[bounty] Notebook HTML and Markdown exports ignore add_math(display=False)",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/3621",
+      "source_created_at": "2027-01-01T18:55:37Z",
+      "first_seen_at": "2027-01-01T19:49:52.764Z",
+      "last_seen_at": "2027-01-01T19:49:52.764Z",
       "status": "informativa",
-      "priority": 90,
+      "priority": 85,
       "reasons": [
+        "No aparece un importe publicado en el anuncio",
         "Sin enlace a bases de recompensa en el registro",
         "Sin descripción explícita de condiciones de pago",
         "No cumple los criterios mínimos para priorización"
@@ -2327,30 +2374,7 @@
         "ownership": false,
         "payment": false
       },
-      "published_amount_usd": 25,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[bounty] std_dev raises OverflowError for finite symmetric inputs with a representable result",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/2042",
-      "source_created_at": "2026-12-16T07:23:33Z",
-      "first_seen_at": "2026-12-16T08:31:17.243Z",
-      "last_seen_at": "2026-12-16T08:31:17.243Z",
-      "status": "informativa",
-      "priority": 90,
-      "reasons": [
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": 10,
+      "published_amount_usd": null,
       "monetary_value_received": 0,
       "verified_payment": false
     },
@@ -3685,30 +3709,6 @@
       "source_created_at": "2026-12-19T15:52:27Z",
       "first_seen_at": "2026-12-19T17:01:27.495Z",
       "last_seen_at": "2026-12-19T17:01:27.495Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "fix(header): desktop nav has ~8 px slack at 1440 px; scheduled CI flips mega-menu and bug-bounty e2e",
-      "url": "https://github.com/algomanlife/openfund/issues/516",
-      "source_created_at": "2026-12-19T11:50:08Z",
-      "first_seen_at": "2026-12-19T12:00:32.900Z",
-      "last_seen_at": "2026-12-19T12:00:32.900Z",
       "status": "informativa",
       "priority": 85,
       "reasons": [
