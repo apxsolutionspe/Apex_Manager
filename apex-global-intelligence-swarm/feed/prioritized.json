@@ -1,6 +1,6 @@
 {
   "schema": "apex-prioritized-v1",
-  "generated_at": "2027-01-01T19:49:53.698Z",
+  "generated_at": "2027-01-02T06:06:25.065Z",
   "declaration": "Investigación pública no vinculante. Un issue abierto o una recompensa anunciada NO garantizan elegibilidad, titularidad, pago ni disponibilidad presupuestal. Sin cobros ni transferencias.",
   "methodology": {
     "version": 1,
@@ -18,6 +18,185 @@
     "verified_income_usd": 0
   },
   "items": [
+    {
+      "source": "github",
+      "title": "[Bounty Proposal $75] Native Urdu README translation",
+      "url": "https://github.com/CapSoftware/Cap/issues/6789",
+      "source_created_at": "2027-01-02T05:33:27Z",
+      "first_seen_at": "2027-01-02T06:06:24.272Z",
+      "last_seen_at": "2027-01-02T06:06:24.272Z",
+      "status": "informativa",
+      "priority": 90,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 75,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[Bounty Proposal $75] Firecrawl piece: scrape/crawl actions for Activepieces",
+      "url": "https://github.com/activepieces/activepieces/issues/18764",
+      "source_created_at": "2027-01-02T05:32:32Z",
+      "first_seen_at": "2027-01-02T06:06:24.272Z",
+      "last_seen_at": "2027-01-02T06:06:24.272Z",
+      "status": "informativa",
+      "priority": 90,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 75,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[Bounty Proposal $100] Native Urdu README translation",
+      "url": "https://github.com/fastify/fastify/issues/7562",
+      "source_created_at": "2027-01-02T05:43:56Z",
+      "first_seen_at": "2027-01-02T06:06:24.272Z",
+      "last_seen_at": "2027-01-02T06:06:24.272Z",
+      "status": "informativa",
+      "priority": 90,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 100,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[Bounty Proposal $100] Java/Spring Boot example: transactional email with Resend",
+      "url": "https://github.com/resend/resend-examples/issues/334",
+      "source_created_at": "2027-01-02T05:43:28Z",
+      "first_seen_at": "2027-01-02T06:06:24.272Z",
+      "last_seen_at": "2027-01-02T06:06:24.272Z",
+      "status": "informativa",
+      "priority": 90,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 100,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[Bounty Proposal $75] Additional LLM provider integration with tests",
+      "url": "https://github.com/archestra-ai/archestra/issues/13252",
+      "source_created_at": "2027-01-02T05:32:58Z",
+      "first_seen_at": "2027-01-02T06:06:24.272Z",
+      "last_seen_at": "2027-01-02T06:06:24.272Z",
+      "status": "informativa",
+      "priority": 90,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 75,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[Bounty Proposal $50] Native Urdu README (README.ur.md) with language links",
+      "url": "https://github.com/BasedHardware/omi/issues/31939",
+      "source_created_at": "2027-01-02T05:31:21Z",
+      "first_seen_at": "2027-01-02T06:06:24.272Z",
+      "last_seen_at": "2027-01-02T06:06:24.272Z",
+      "status": "informativa",
+      "priority": 90,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 50,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "[Bounty Proposal $100] Java/Spring Boot example: crawl a docs site with Firecrawl into a pgvector RAG knowledge base with cited answers",
+      "url": "https://github.com/firecrawl/firecrawl/issues/6936",
+      "source_created_at": "2027-01-02T05:20:19Z",
+      "first_seen_at": "2027-01-02T06:06:24.272Z",
+      "last_seen_at": "2027-01-02T06:06:24.272Z",
+      "status": "informativa",
+      "priority": 90,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 100,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
+    {
+      "source": "github",
+      "title": "🎯 Bounty Alert: 7 New Opportunityies found",
+      "url": "https://github.com/gundarev/BountyScout/issues/101",
+      "source_created_at": "2027-01-02T05:06:27Z",
+      "first_seen_at": "2027-01-02T06:06:24.272Z",
+      "last_seen_at": "2027-01-02T06:06:24.272Z",
+      "status": "informativa",
+      "priority": 90,
+      "reasons": [
+        "Sin enlace a bases de recompensa en el registro",
+        "Sin descripción explícita de condiciones de pago",
+        "Noticia o recopilación, no una oferta directa",
+        "No cumple los criterios mínimos para priorización"
+      ],
+      "checks": {
+        "eligibility": false,
+        "ownership": false,
+        "payment": false
+      },
+      "published_amount_usd": 100,
+      "monetary_value_received": 0,
+      "verified_payment": false
+    },
     {
       "source": "github",
       "title": "[bounty] recurring-port-factorions",
@@ -2333,14 +2512,15 @@
     },
     {
       "source": "github",
-      "title": "[bounty] SRT subtitle retimer — Python port eligibility",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/2070",
-      "source_created_at": "2026-12-16T21:01:09Z",
-      "first_seen_at": "2026-12-16T21:01:45.747Z",
-      "last_seen_at": "2026-12-16T21:01:45.747Z",
+      "title": "[bounty] Python port — minimum swaps for game roster reordering",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/3659",
+      "source_created_at": "2027-01-02T05:54:35Z",
+      "first_seen_at": "2027-01-02T06:06:24.272Z",
+      "last_seen_at": "2027-01-02T06:06:24.272Z",
       "status": "informativa",
-      "priority": 90,
+      "priority": 85,
       "reasons": [
+        "No aparece un importe publicado en el anuncio",
         "Sin enlace a bases de recompensa en el registro",
         "Sin descripción explícita de condiciones de pago",
         "No cumple los criterios mínimos para priorización"
@@ -2350,7 +2530,7 @@
         "ownership": false,
         "payment": false
       },
-      "published_amount_usd": 25,
+      "published_amount_usd": null,
       "monetary_value_received": 0,
       "verified_payment": false
     },
@@ -3515,200 +3695,6 @@
       "source_created_at": "2026-12-20T17:03:34Z",
       "first_seen_at": "2026-12-20T17:19:20.475Z",
       "last_seen_at": "2026-12-20T17:19:20.475Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[BOUNTY CLAIM] Give contributors working API and database entry points in the community guide",
-      "url": "https://github.com/NoFxAiOS/nofx/issues/1625",
-      "source_created_at": "2026-12-20T12:07:44Z",
-      "first_seen_at": "2026-12-20T12:10:51.445Z",
-      "last_seen_at": "2026-12-20T12:10:51.445Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "🎯 Bounty Alert: 17 New Opportunityies found",
-      "url": "https://github.com/Rohank143/BountyScout/issues/210",
-      "source_created_at": "2026-12-20T11:56:41Z",
-      "first_seen_at": "2026-12-20T12:10:51.445Z",
-      "last_seen_at": "2026-12-20T12:10:51.445Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "Noticia o recopilación, no una oferta directa",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "🎯 Bounty Alert: 21 New Opportunityies found",
-      "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1864",
-      "source_created_at": "2026-12-19T16:42:52Z",
-      "first_seen_at": "2026-12-19T17:01:27.495Z",
-      "last_seen_at": "2026-12-19T17:01:27.495Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "Noticia o recopilación, no una oferta directa",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[bounty] [Bug] PatternParser rejects negative upper bounds in -5..-1 and -5..<-1",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/2462",
-      "source_created_at": "2026-12-19T16:49:43Z",
-      "first_seen_at": "2026-12-19T17:01:27.495Z",
-      "last_seen_at": "2026-12-19T17:01:27.495Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[bounty] Python data.set_intersection returns a different value type when operands are reversed",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/2461",
-      "source_created_at": "2026-12-19T16:43:41Z",
-      "first_seen_at": "2026-12-19T17:01:27.495Z",
-      "last_seen_at": "2026-12-19T17:01:27.495Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[bounty] Notebook.save destroys the previous .ltlnb when JSON serialization fails",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/2456",
-      "source_created_at": "2026-12-19T16:27:12Z",
-      "first_seen_at": "2026-12-19T17:01:27.495Z",
-      "last_seen_at": "2026-12-19T17:01:27.495Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[bounty] Query loses dotted field values across pluck, projection and aggregation",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/2450",
-      "source_created_at": "2026-12-19T15:56:10Z",
-      "first_seen_at": "2026-12-19T17:01:27.495Z",
-      "last_seen_at": "2026-12-19T17:01:27.495Z",
-      "status": "informativa",
-      "priority": 85,
-      "reasons": [
-        "No aparece un importe publicado en el anuncio",
-        "Sin enlace a bases de recompensa en el registro",
-        "Sin descripción explícita de condiciones de pago",
-        "No cumple los criterios mínimos para priorización"
-      ],
-      "checks": {
-        "eligibility": false,
-        "ownership": false,
-        "payment": false
-      },
-      "published_amount_usd": null,
-      "monetary_value_received": 0,
-      "verified_payment": false
-    },
-    {
-      "source": "github",
-      "title": "[bounty] Notebook.author is empty after saving and reopening a notebook",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/2449",
-      "source_created_at": "2026-12-19T15:52:27Z",
-      "first_seen_at": "2026-12-19T17:01:27.495Z",
-      "last_seen_at": "2026-12-19T17:01:27.495Z",
       "status": "informativa",
       "priority": 85,
       "reasons": [
